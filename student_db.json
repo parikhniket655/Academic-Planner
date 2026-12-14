@@ -1,3669 +1,3447 @@
 {
+  "ipm04abhijayaky@iimrohtak.ac.in": {
+    "name": "Abhijaya Kumar Yadav",
+    "courses": [
+      "ACFC",
+      "ILM Sec-A",
+      "MMT Sec-A",
+      "OPC",
+      "P&P",
+      "PF",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04aditib@iimrohtak.ac.in": {
+    "name": "Aditi Badwaya",
+    "courses": [
+      "ACFC",
+      "MITI",
+      "OPC",
+      "PF",
+      "RM",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
   "ipm04adityabs@iimrohtak.ac.in": {
     "name": "Aditya Brijgopal Sarda",
     "courses": [
-      "GSEC",
-      "AAB",
-      "FIS",
-      "IB",
-      "SNCM Sec-A",
-      "MSS Sec-A"
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
-  "ipm04alfredph@iimrohtak.ac.in": {
-    "name": "Alfred Paogunlien Haokip",
+  "ipm04arpitga@iimrohtak.ac.in": {
+    "name": "Arpit Garg",
     "courses": [
-      "GSEC",
-      "AAB",
-      "ENV",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
+      "ACFC",
+      "GFO",
+      "HRA",
+      "ITCM Sec-A",
+      "LD",
+      "SF",
+      "Caps Sec-A"
     ]
   },
-  "ipm04gadeca@iimrohtak.ac.in": {
-    "name": "Gade Chris Anurag",
+  "ipm04mridulu@iimrohtak.ac.in": {
+    "name": "Mridul Upadhyay",
     "courses": [
-      "GSEC",
-      "TM",
-      "SNCM Sec-B",
-      "ENV",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04narishab@iimrohtak.ac.in": {
-    "name": "Narisha Bhawsar",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "FORM",
-      "SNCM Sec-A",
-      "SSM",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04palaky@iimrohtak.ac.in": {
-    "name": "Palak Yadav",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-A",
-      "SSM",
-      "PBM Sec-B",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04rainaa@iimrohtak.ac.in": {
-    "name": "Raina Arjun",
-    "courses": [
-      "GSEC",
-      "AAB",
-      "FIS",
-      "IB",
-      "SNCM Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04rudranshc@iimrohtak.ac.in": {
-    "name": "Rudransh Chaurasia",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-B",
-      "ENV",
-      "NPD",
-      "MSS Sec-B",
-      "Project Course"
-    ]
-  },
-  "ipm04soumyam@iimrohtak.ac.in": {
-    "name": "Soumya Mishra",
-    "courses": [
-      "GSEC",
-      "MBFM",
-      "PFWM",
-      "IMC",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04tanishaj@iimrohtak.ac.in": {
-    "name": "Tanisha Jawarkar",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-A",
-      "ESMM",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04deekshaa@iimrohtak.ac.in": {
-    "name": "Deeksha Agrawal",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "FORM",
-      "SM",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04harshs@iimrohtak.ac.in": {
-    "name": "Harsh Samvedi",
-    "courses": [
-      "GSEC",
-      "FORM",
-      "MBFM",
-      "IMC",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04nihirap@iimrohtak.ac.in": {
-    "name": "Nihira Prakash",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "SNCM Sec-A",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04ritikak@iimrohtak.ac.in": {
-    "name": "Ritika Kanojiya",
-    "courses": [
-      "GSEC",
-      "TM",
-      "IMC",
-      "PBM Sec-B",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04sahily@iimrohtak.ac.in": {
-    "name": "Sahil Yadav",
-    "courses": [
-      "GSEC",
-      "IMC",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp15sonalb@iimrohtak.ac.in": {
-    "name": "Sonal Avinash Bhuyar",
-    "courses": [
-      "GSEC",
-      "FORM",
-      "TM",
-      "ESMM",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16akshitaa@iimrohtak.ac.in": {
-    "name": "Akshita Aggarwal",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "AAB",
-      "IT",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16anchitg@iimrohtak.ac.in": {
-    "name": "Anchit Gupta",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "IMC",
-      "PBM Sec-A",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16apekshan@iimrohtak.ac.in": {
-    "name": "Apeksha Namdeo",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "TM",
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16komala@iimrohtak.ac.in": {
-    "name": "Aseri Komal Rajkumar",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-A",
-      "IMC",
-      "ESMM",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16aswinkumarn@iimrohtak.ac.in": {
-    "name": "Aswinkumar Nattuvally",
-    "courses": [
-      "GSEC",
-      "AAB",
-      "ENV",
-      "TQMS Sec-A",
-      "MSS Sec-C",
-      "Project Course"
-    ]
-  },
-  "pgp16ayushga@iimrohtak.ac.in": {
-    "name": "Ayush Gupta",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "AAB",
-      "IT",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16deepikai@iimrohtak.ac.in": {
-    "name": "Deepika I",
-    "courses": [
-      "GSEC",
-      "FORM",
-      "SNCM Sec-B",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16dhairyaj@iimrohtak.ac.in": {
-    "name": "Dhairya Jain",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "PFWM",
-      "IMC",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16divyanshid@iimrohtak.ac.in": {
-    "name": "Divyanshi Dongre",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "SNCM Sec-A",
-      "IMC",
-      "SM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16harshg@iimrohtak.ac.in": {
-    "name": "Harsh Goyal",
-    "courses": [
-      "GSEC",
-      "MBFM",
-      "NPD",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16nithyaa@iimrohtak.ac.in": {
-    "name": "Nithya Sree Addluri",
-    "courses": [
-      "GSEC",
-      "TM",
-      "IMC",
-      "PBM Sec-A",
-      "MSD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16akritis@iimrohtak.ac.in": {
-    "name": "Akriti Singh",
-    "courses": [
-      "GSEC",
-      "TM",
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16yashaswinik@iimrohtak.ac.in": {
-    "name": "K Yashaswini",
-    "courses": [
-      "GSEC",
-      "PBM Sec-A",
-      "SoM",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16sezals@iimrohtak.ac.in": {
-    "name": "Sezal Sharma",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-B",
-      "SSM",
-      "IMC",
-      "ENV",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16siddhir@iimrohtak.ac.in": {
-    "name": "Siddhi Rai",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "FORM",
-      "PFWM",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16silviyak@iimrohtak.ac.in": {
-    "name": "Silviya Kn",
-    "courses": [
-      "GSEC",
-      "AAB",
-      "TM",
-      "SNCM Sec-A",
-      "IMC",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16deepc@iimrohtak.ac.in": {
-    "name": "Chaudhary Deep Bhikhubhai",
-    "courses": [
-      "GSEC",
-      "MBFM",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16manavg@iimrohtak.ac.in": {
-    "name": "Manav Gupta",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "IMC",
-      "PBM Sec-A",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16manikab@iimrohtak.ac.in": {
-    "name": "Manika Baskey",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "AAB",
-      "IT",
-      "IMC",
-      "MSD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16muskans@iimrohtak.ac.in": {
-    "name": "Muskan Shah",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "FORM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16namank@iimrohtak.ac.in": {
-    "name": "Naman Kaushik",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "FORM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16anils@iimrohtak.ac.in": {
-    "name": "Chitwan Anil Swaraj",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "MBFM",
-      "NPD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16palaka@iimrohtak.ac.in": {
-    "name": "Palak Agrawal",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "TM",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16hemanthr@iimrohtak.ac.in": {
-    "name": "Hemanth Rathod Rathlavath",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-B",
-      "IMC",
-      "SoM",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16hidayrajsinhc@iimrohtak.ac.in": {
-    "name": "Hidayrajsinh Chauhan",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "FORM",
-      "IB",
-      "SNCM Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16prashantt@iimrohtak.ac.in": {
-    "name": "Prashant Thakur",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "PFWM",
-      "IMC",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16adityak@iimrohtak.ac.in": {
-    "name": "Aditya Khandelwal",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "SoM",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16ishikas@iimrohtak.ac.in": {
-    "name": "Ishika Sunam",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "SNCM Sec-B",
-      "ENV",
-      "ESMM",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16aakashm@iimrohtak.ac.in": {
-    "name": "Aakash Malav",
-    "courses": [
-      "GSEC",
-      "AAB",
-      "FIS",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16namanm@iimrohtak.ac.in": {
-    "name": "Naman Markndey",
-    "courses": [
-      "GSEC",
-      "MBFM",
-      "PFWM",
-      "ENV",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16palakk@iimrohtak.ac.in": {
-    "name": "Palak Atul Karwatkar",
-    "courses": [
-      "GSEC",
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "TQMS Sec-A",
-      "MSS Sec-C",
-      "Project Course"
-    ]
-  },
-  "pgp16preranap@iimrohtak.ac.in": {
-    "name": "Prerana Priyadarshini",
-    "courses": [
-      "GSEC",
-      "PBM Sec-A",
-      "ENV",
-      "TQMS Sec-A",
-      "MSS Sec-C",
-      "Project Course"
-    ]
-  },
-  "pgp16rahulp@iimrohtak.ac.in": {
-    "name": "Rahul Pande",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "FIS",
-      "FORM",
-      "PFWM",
-      "ENV",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ranup@iimrohtak.ac.in": {
-    "name": "Ranu Priya",
-    "courses": [
-      "GSEC",
-      "AAB",
-      "SNCM Sec-B",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16rashib@iimrohtak.ac.in": {
-    "name": "Rashi Bagde",
-    "courses": [
-      "GSEC",
-      "TM",
-      "IMC",
-      "PBM Sec-B",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16sakshig@iimrohtak.ac.in": {
-    "name": "Sakshi Vishnu Gaikwad",
-    "courses": [
-      "GSEC",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16udaib@iimrohtak.ac.in": {
-    "name": "Udai Bairaria",
-    "courses": [
-      "GSEC",
-      "AAB",
-      "FIS",
-      "IB",
-      "ENV",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16srishtij@iimrohtak.ac.in": {
-    "name": "Srishti Jain",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "ENV",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16swastikp@iimrohtak.ac.in": {
-    "name": "Swastik Paul",
-    "courses": [
-      "GSEC",
-      "MBFM",
-      "SNCM Sec-B",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16tanishthav@iimrohtak.ac.in": {
-    "name": "Tanishtha Verma",
-    "courses": [
-      "GSEC",
-      "MBFM",
-      "SM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16rupatm@iimrohtak.ac.in": {
-    "name": "TM Rupa",
-    "courses": [
-      "GSEC",
-      "FORM",
-      "IB",
-      "PBM Sec-A",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16vikramadityaj@iimrohtak.ac.in": {
-    "name": "Vikramaditya Anil Jain",
-    "courses": [
-      "GSEC",
-      "CSY",
-      "IT",
-      "MBFM",
-      "PFWM",
-      "SNCM Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16vineetd@iimrohtak.ac.in": {
-    "name": "Vineet Dudeja",
-    "courses": [
-      "GSEC",
-      "MBFM",
-      "SM",
-      "SoM",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16yashikav@iimrohtak.ac.in": {
-    "name": "Yashika Verma",
-    "courses": [
-      "GSEC",
-      "TM",
-      "SNCM Sec-B",
-      "SoM",
-      "NPD",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16kamalp@iimrohtak.ac.in": {
-    "name": "Kamal Pipersaniya",
-    "courses": [
-      "GSEC",
-      "FIS",
-      "FORM",
-      "IB",
-      "PFWM",
-      "TM",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04girisha@iimrohtak.ac.in": {
-    "name": "Girisha",
-    "courses": [
-      "CSY",
-      "IT",
-      "TM",
-      "SM",
-      "SNAB",
-      "TQMS Sec-B",
-      "MSS Sec-A"
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
   "ipm04niketp@iimrohtak.ac.in": {
     "name": "Niket Parikh",
     "courses": [
-      "CSY",
-      "IT",
-      "FORM",
-      "PBM Sec-A",
-      "SNAB",
-      "TQMS Sec-B",
-      "MSS Sec-A"
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
-  "ipm04nirbhaykk@iimrohtak.ac.in": {
-    "name": "Nirbhay Kumar Kushwaha",
+  "ipm04rainaa@iimrohtak.ac.in": {
+    "name": "Raina Arjun",
     "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04shreyaa@iimrohtak.ac.in": {
+    "name": "Shreya Aggarwal",
+    "courses": [
+      "ACFC",
+      "AIBL",
+      "DVM",
+      "GFO",
+      "PF",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04pratyushs@iimrohtak.ac.in": {
+    "name": "Pratyush Singhal",
+    "courses": [
+      "ACFC",
+      "AIBL",
+      "BeF",
+      "DVM",
+      "GFO",
+      "PF",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04prithivit@iimrohtak.ac.in": {
+    "name": "Prithivi Tejeshwar",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-B",
+      "ME",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16manisham@iimrohtak.ac.in": {
+    "name": "Manisha Manaswini",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DM Sec-B",
+      "MMT Sec-A",
+      "OPC",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16ameeshav@iimrohtak.ac.in": {
+    "name": "Ameesha Verma",
+    "courses": [
+      "ACFC",
+      "LD",
+      "MITI",
+      "MMT Sec-A",
+      "P&P",
+      "PF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16avim@iimrohtak.ac.in": {
+    "name": "Avi Mittal",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "PF",
+      "SF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16bhavikj@iimrohtak.ac.in": {
+    "name": "Bhavik Jain",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "ITCM Sec-B",
+      "PF",
+      "SF",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16aditiy@iimrohtak.ac.in": {
+    "name": "Aditi Yadav",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DM Sec-B",
+      "MMT Sec-A",
+      "OPC",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16akshita@iimrohtak.ac.in": {
+    "name": "Akshita",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-B",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16gaurib@iimrohtak.ac.in": {
+    "name": "Gauri Bajaj",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "ITCM Sec-A",
+      "LD",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16hiyas@iimrohtak.ac.in": {
+    "name": "Hiya Singhvi",
+    "courses": [
+      "ACFC",
+      "BeF",
       "CSY",
-      "IT",
-      "FIS",
-      "IB",
-      "IMC",
-      "SoM",
-      "MSS Sec-B"
+      "PF",
+      "SF",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16jating@iimrohtak.ac.in": {
+    "name": "Jatin Goel",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "CGSR",
+      "MMT Sec-B",
+      "PF",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16ishikav@iimrohtak.ac.in": {
+    "name": "Ishika Varshney",
+    "courses": [
+      "ACFC",
+      "AIBL",
+      "BeF",
+      "DVM",
+      "PF",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16kushagrac@iimrohtak.ac.in": {
+    "name": "Kushagra Celly",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "ILM Sec-B",
+      "ITCM Sec-A",
+      "OPC",
+      "SF",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16loveg@iimrohtak.ac.in": {
+    "name": "Love Gupta",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "CGSR",
+      "DM Sec-A",
+      "ITCM Sec-A",
+      "SF",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16mananb@iimrohtak.ac.in": {
+    "name": "Manan Bhargava",
+    "courses": [
+      "ACFC",
+      "LD",
+      "MITI",
+      "MMT Sec-B",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16anils@iimrohtak.ac.in": {
+    "name": "Chitwan Anil Swaraj",
+    "courses": [
+      "ACFC",
+      "ILM Sec-B",
+      "OPC",
+      "RM",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16padamb@iimrohtak.ac.in": {
+    "name": "Padam Kumar Banthia",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "CGSR",
+      "PF",
+      "SF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16hidayrajsinhc@iimrohtak.ac.in": {
+    "name": "Hidayrajsinh Chauhan",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16prashantt@iimrohtak.ac.in": {
+    "name": "Prashant Thakur",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "DM Sec-B",
+      "ITCM Sec-A",
+      "OPC",
+      "SF",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16akshayn@iimrohtak.ac.in": {
+    "name": "Akshay Nair",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "ILM Sec-A",
+      "PF",
+      "SF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16namanm@iimrohtak.ac.in": {
+    "name": "Naman Markndey",
+    "courses": [
+      "ACFC",
+      "LD",
+      "MITI",
+      "RM",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16rahulp@iimrohtak.ac.in": {
+    "name": "Rahul Pande",
+    "courses": [
+      "ACFC",
+      "AIBL",
+      "GFO",
+      "MITI",
+      "SF",
+      "TATS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16raunakh@iimrohtak.ac.in": {
+    "name": "Raunak Halder",
+    "courses": [
+      "ACFC",
+      "ILM Sec-B",
+      "OPC",
+      "PF",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16rejalb@iimrohtak.ac.in": {
+    "name": "Rejal Bhagat",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "MITI",
+      "MMT Sec-B",
+      "RM",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16rozala@iimrohtak.ac.in": {
+    "name": "Rozal Agarwal",
+    "courses": [
+      "ACFC",
+      "ILM Sec-A",
+      "OPC",
+      "RM",
+      "SF",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16sagar@iimrohtak.ac.in": {
+    "name": "Sagar",
+    "courses": [
+      "ACFC",
+      "GFO",
+      "ILM Sec-A",
+      "MMT Sec-A",
+      "SF",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16prarisht@iimrohtak.ac.in": {
+    "name": "Tikhe Pratish Vinayak",
+    "courses": [
+      "ACFC",
+      "AIBL",
+      "ILM Sec-A",
+      "MITI",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16vaibhavm@iimrohtak.ac.in": {
+    "name": "Vaibhav Mittal",
+    "courses": [
+      "ACFC",
+      "CSY",
+      "FOW",
+      "ITCM Sec-B",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16shreeyam@iimrohtak.ac.in": {
+    "name": "Shreeya Modi",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "CSY",
+      "ME",
+      "MMT Sec-B",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16siddharthr@iimrohtak.ac.in": {
+    "name": "Siddharth Ramchandani",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "CGSR",
+      "DM Sec-A",
+      "SF",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16yashs@iimrohtak.ac.in": {
+    "name": "Yash Sharma",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "MITI",
+      "MMT Sec-B",
+      "RM",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16shreyar@iimrohtak.ac.in": {
+    "name": "Shreya Rathore",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "DM Sec-A",
+      "ITCM Sec-A",
+      "LD",
+      "ME",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16swastikp@iimrohtak.ac.in": {
+    "name": "Swastik Paul",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "GFO",
+      "ILM Sec-A",
+      "OPC",
+      "SF",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16swayamg@iimrohtak.ac.in": {
+    "name": "Swayam Gupta",
+    "courses": [
+      "ACFC",
+      "CSY",
+      "PF",
+      "SF",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16tanishthav@iimrohtak.ac.in": {
+    "name": "Tanishtha Verma",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ME",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16vansikap@iimrohtak.ac.in": {
+    "name": "Vansika Pathak",
+    "courses": [
+      "ACFC",
+      "ILM Sec-B",
+      "MITI",
+      "OPC",
+      "RM",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16varshitr@iimrohtak.ac.in": {
+    "name": "Varshit Rathi",
+    "courses": [
+      "ACFC",
+      "CSY",
+      "DM Sec-A",
+      "HRA",
+      "ME",
+      "MMT Sec-B",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16vikramadityaj@iimrohtak.ac.in": {
+    "name": "Vikramaditya Anil Jain",
+    "courses": [
+      "ACFC",
+      "GFO",
+      "MITI",
+      "OPC",
+      "PF",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16mohitr@iimrohtak.ac.in": {
+    "name": "Mohit Rathi",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "ITCM Sec-B",
+      "OPC",
+      "SF",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16kshitijb@iimrohtak.ac.in": {
+    "name": "kshitij Bhargava",
+    "courses": [
+      "ACFC",
+      "CSY",
+      "FOW",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16shikal@iimrohtak.ac.in": {
+    "name": "Shikal",
+    "courses": [
+      "ACFC",
+      "CSY",
+      "ILM Sec-A",
+      "MMT Sec-A",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16gautamdevc@iimrohtak.ac.in": {
+    "name": "Gautamdev Chakaravarty",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "MITI",
+      "SF",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16vaibhavs@iimrohtak.ac.in": {
+    "name": "Vaibhav Srivastava",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "CSY",
+      "ITCM Sec-A",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16gunjits@iimrohtak.ac.in": {
+    "name": "Gunjit Suri",
+    "courses": [
+      "ACFC",
+      "BeF",
+      "FOW",
+      "MITI",
+      "MMT Sec-B",
+      "PF",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04aaditj@iimrohtak.ac.in": {
+    "name": "Aadit Jindal",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "ILM Sec-A",
+      "ITCM Sec-A",
+      "SECS",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04gadeca@iimrohtak.ac.in": {
+    "name": "Gade Chris Anurag",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DVM",
+      "ITCM Sec-A",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04hiteshdb@iimrohtak.ac.in": {
+    "name": "Hitesh Dinkar Bharambe",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DVM",
+      "MMT Sec-A",
+      "PF",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04kotia@iimrohtak.ac.in": {
+    "name": "Koti Ashritha",
+    "courses": [
+      "AIBL",
+      "BeF",
+      "DVM",
+      "ITCM Sec-A",
+      "RM",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04narishab@iimrohtak.ac.in": {
+    "name": "Narisha Bhawsar",
+    "courses": [
+      "AIBL",
+      "DM Sec-B",
+      "MITI",
+      "MMT Sec-A",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04shivanik@iimrohtak.ac.in": {
+    "name": "Shivani Kumbhkar",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "MMT Sec-A",
+      "PF",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04vedp@iimrohtak.ac.in": {
+    "name": "Ved Pandit",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "ILM Sec-B",
+      "PF",
+      "SECS",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04zeeshans@iimrohtak.ac.in": {
+    "name": "Zeeshan Siddiqui",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "HRA",
+      "ILM Sec-B",
+      "MMT Sec-B",
+      "Caps Sec-A"
     ]
   },
   "ipm04avinash@iimrohtak.ac.in": {
     "name": "Avinash",
     "courses": [
+      "AIBL",
       "CSY",
-      "IT",
-      "FORM",
-      "SM",
-      "SNAB",
-      "NPD",
-      "MSS Sec-D"
+      "RM",
+      "SOM",
+      "Caps Sec-C"
     ]
   },
-  "ipm04jatink@iimrohtak.ac.in": {
-    "name": "Jatin Kasaudhan",
+  "ipm04bharathkr@iimrohtak.ac.in": {
+    "name": "Bharath K R",
     "courses": [
-      "CSY",
-      "SNCM Sec-A",
-      "SSM",
-      "ESMM",
-      "SNAB",
-      "TQMS Sec-A",
-      "MSS Sec-D"
+      "AIBL",
+      "GFO",
+      "ITCM Sec-A",
+      "LD",
+      "MITI",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04nihirap@iimrohtak.ac.in": {
+    "name": "Nihira Prakash",
+    "courses": [
+      "AIBL",
+      "DVM",
+      "FOW",
+      "GFO",
+      "MMT Sec-B",
+      "P&P",
+      "SOM",
+      "Caps Sec-D"
     ]
   },
   "ipm04yuvrajk@iimrohtak.ac.in": {
     "name": "Yuvraj Kataria",
     "courses": [
+      "AIBL",
+      "FOW",
+      "GFO",
+      "LD",
+      "MAM",
+      "MMT Sec-B",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp15henna@iimrohtak.ac.in": {
+    "name": "Henna",
+    "courses": [
+      "AIBL",
+      "ILM Sec-B",
+      "LD",
+      "MMT Sec-A",
+      "SECS",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16aadyaa@iimrohtak.ac.in": {
+    "name": "Aadya Agarwal",
+    "courses": [
+      "AIBL",
+      "ILM Sec-B",
+      "LD",
+      "MMT Sec-A",
+      "P&P",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16abhijits@iimrohtak.ac.in": {
+    "name": "Abhijit Singh",
+    "courses": [
+      "AIBL",
+      "BeF",
       "CSY",
-      "IT",
-      "SNCM Sec-A",
-      "SSM",
-      "PBM Sec-B",
-      "ESMM",
-      "MSS Sec-C"
+      "MAM",
+      "PF",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16jaivardhana@iimrohtak.ac.in": {
+    "name": "Agarwal Jaivardhan Anand",
+    "courses": [
+      "AIBL",
+      "DM Sec-B",
+      "DVM",
+      "FOW",
+      "MAM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16akshitaa@iimrohtak.ac.in": {
+    "name": "Akshita Aggarwal",
+    "courses": [
+      "AIBL",
+      "DVM",
+      "FOW",
+      "OPC",
+      "SOM",
+      "WDI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16ananyab@iimrohtak.ac.in": {
+    "name": "Ananya Biswas",
+    "courses": [
+      "AIBL",
+      "DM Sec-B",
+      "MMT Sec-A",
+      "OPC",
+      "RM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16aneesh@iimrohtak.ac.in": {
+    "name": "Aneesh",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "ILM Sec-A",
+      "PF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16anweshas@iimrohtak.ac.in": {
+    "name": "Anwesha Saha",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DM Sec-B",
+      "ITCM Sec-B",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16apekshan@iimrohtak.ac.in": {
+    "name": "Apeksha Namdeo",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DM Sec-B",
+      "HRA",
+      "ITCM Sec-B",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16komala@iimrohtak.ac.in": {
+    "name": "Aseri Komal Rajkumar",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DM Sec-A",
+      "GFO",
+      "MMT Sec-A",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16ashutoshs@iimrohtak.ac.in": {
+    "name": "Ashutosh Sharma",
+    "courses": [
+      "AIBL",
+      "GFO",
+      "ILM Sec-A",
+      "MAM",
+      "ME",
+      "RM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16ashwanis@iimrohtak.ac.in": {
+    "name": "Ashwani Kumar Singh",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DM Sec-B",
+      "MMT Sec-B",
+      "SECS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16ayushga@iimrohtak.ac.in": {
+    "name": "Ayush Gupta",
+    "courses": [
+      "AIBL",
+      "DVM",
+      "FOW",
+      "OPC",
+      "SOM",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16deerajc@iimrohtak.ac.in": {
+    "name": "Deeraj Chenoth",
+    "courses": [
+      "AIBL",
+      "DVM",
+      "ITCM Sec-B",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16harshits@iimrohtak.ac.in": {
+    "name": "Harshit Singh",
+    "courses": [
+      "AIBL",
+      "ITCM Sec-B",
+      "MAM",
+      "MITI",
+      "P&P",
+      "SECS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16jyotishmoyk@iimrohtak.ac.in": {
+    "name": "Jyotishmoy Kakati",
+    "courses": [
+      "AIBL",
+      "DM Sec-A",
+      "GFO",
+      "ITCM Sec-B",
+      "LD",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16yashaswinik@iimrohtak.ac.in": {
+    "name": "K Yashaswini",
+    "courses": [
+      "AIBL",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "MAM",
+      "ME",
+      "OPC",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16khushi@iimrohtak.ac.in": {
+    "name": "Khushi",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DVM",
+      "GFO",
+      "ITCM Sec-A",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16siddhir@iimrohtak.ac.in": {
+    "name": "Siddhi Rai",
+    "courses": [
+      "AIBL",
+      "ILM Sec-A",
+      "ITCM Sec-A",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16muskans@iimrohtak.ac.in": {
+    "name": "Muskan Shah",
+    "courses": [
+      "AIBL",
+      "DVM",
+      "OPC",
+      "SOM",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16namank@iimrohtak.ac.in": {
+    "name": "Naman Kaushik",
+    "courses": [
+      "AIBL",
+      "DVM",
+      "OPC",
+      "SOM",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16nirmanb@iimrohtak.ac.in": {
+    "name": "Nirman Bhowmik",
+    "courses": [
+      "AIBL",
+      "GFO",
+      "ITCM Sec-A",
+      "LD",
+      "MITI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16dhanushp@iimrohtak.ac.in": {
+    "name": "Dhanush Pinninti",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DM Sec-B",
+      "ITCM Sec-B",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16parvanib@iimrohtak.ac.in": {
+    "name": "Parvani Baroi",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "RM",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16ishikas@iimrohtak.ac.in": {
+    "name": "Ishika Sunam",
+    "courses": [
+      "AIBL",
+      "DM Sec-B",
+      "GFO",
+      "HRA",
+      "MAM",
+      "ME",
+      "P&P",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16robing@iimrohtak.ac.in": {
+    "name": "Robin Gautam",
+    "courses": [
+      "AIBL",
+      "GFO",
+      "ITCM Sec-B",
+      "MAM",
+      "ME",
+      "MITI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16rudranshr@iimrohtak.ac.in": {
+    "name": "Rudransh Rastogi",
+    "courses": [
+      "AIBL",
+      "BeF",
+      "CSY",
+      "ITCM Sec-A",
+      "PF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16saurabhs@iimrohtak.ac.in": {
+    "name": "Saurabh Sachdeva",
+    "courses": [
+      "AIBL",
+      "ILM Sec-A",
+      "ITCM Sec-A",
+      "MAM",
+      "SF",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16shivani@iimrohtak.ac.in": {
+    "name": "Shivani",
+    "courses": [
+      "AIBL",
+      "DM Sec-A",
+      "HRA",
+      "MMT Sec-B",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16sifys@iimrohtak.ac.in": {
+    "name": "Sify Singh",
+    "courses": [
+      "AIBL",
+      "DVM",
+      "GFO",
+      "MAM",
+      "ME",
+      "MMT Sec-B",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16shrutike@iimrohtak.ac.in": {
+    "name": "Shruti Kela",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "DM Sec-A",
+      "DVM",
+      "SF",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16sudeekshithag@iimrohtak.ac.in": {
+    "name": "Sudeekshitha G",
+    "courses": [
+      "AIBL",
+      "ITCM Sec-B",
+      "ME",
+      "MITI",
+      "P&P",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16urmikap@iimrohtak.ac.in": {
+    "name": "Urmika Padmanabhan",
+    "courses": [
+      "AIBL",
+      "BeF",
+      "CSY",
+      "ILM Sec-B",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16yashishreev@iimrohtak.ac.in": {
+    "name": "Yashishree Raj Verma",
+    "courses": [
+      "AIBL",
+      "BeF",
+      "CSY",
+      "ME",
+      "P&P",
+      "PF",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16zillaw@iimrohtak.ac.in": {
+    "name": "Zilla Wilson",
+    "courses": [
+      "AIBL",
+      "CSY",
+      "ILM Sec-B",
+      "MMT Sec-B",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16ravalje@iimrohtak.ac.in": {
+    "name": "Raval Jeel Dineshkumar",
+    "courses": [
+      "AIBL",
+      "BeF",
+      "DM Sec-A",
+      "LD",
+      "MITI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16shridharb@iimrohtak.ac.in": {
+    "name": "Shridhar Biju Nair",
+    "courses": [
+      "AIBL",
+      "GFO",
+      "ILM Sec-B",
+      "PF",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16varshinis@iimrohtak.ac.in": {
+    "name": "Varshini S",
+    "courses": [
+      "AIBL",
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "ME",
+      "P&P",
+      "SOM",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04asthav@iimrohtak.ac.in": {
+    "name": "Astha Verma",
+    "courses": [
+      "BeF",
+      "ILM Sec-A",
+      "ME",
+      "MITI",
+      "P&P",
+      "SECS",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04soumyam@iimrohtak.ac.in": {
+    "name": "Soumya Mishra",
+    "courses": [
+      "BeF",
+      "GFO",
+      "ITCM Sec-A",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04anushao@iimrohtak.ac.in": {
+    "name": "Anusha Orea",
+    "courses": [
+      "BeF",
+      "GFO",
+      "ILM Sec-B",
+      "ITCM Sec-A",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04kashisha@iimrohtak.ac.in": {
+    "name": "Kashish Agrawal",
+    "courses": [
+      "BeF",
+      "GFO",
+      "MITI",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04rishin@iimrohtak.ac.in": {
+    "name": "Rishi Nayyar",
+    "courses": [
+      "BeF",
+      "MITI",
+      "PF",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16aanchals@iimrohtak.ac.in": {
+    "name": "Aanchal Sharma",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "ITCM Sec-A",
+      "MAM",
+      "ME",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16alishaa@iimrohtak.ac.in": {
+    "name": "Alisha Ali",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "MMT Sec-B",
+      "OPC",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16anubhava@iimrohtak.ac.in": {
+    "name": "Anubhav Agrawal",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "DM Sec-B",
+      "MAM",
+      "SF",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16aryang@iimrohtak.ac.in": {
+    "name": "Aryan Goyal",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "DM Sec-B",
+      "MAM",
+      "SF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16adityab@iimrohtak.ac.in": {
+    "name": "Aditya Batra",
+    "courses": [
+      "BeF",
+      "CSY",
+      "DVM",
+      "GFO",
+      "TATS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16aryana@iimrohtak.ac.in": {
+    "name": "Aryan Aggarwal",
+    "courses": [
+      "BeF",
+      "CSY",
+      "DM Sec-B",
+      "DVM",
+      "ITCM Sec-A",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16deepikai@iimrohtak.ac.in": {
+    "name": "Deepika I",
+    "courses": [
+      "BeF",
+      "GFO",
+      "ITCM Sec-A",
+      "P&P",
+      "SOM",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16dhairyaj@iimrohtak.ac.in": {
+    "name": "Dhairya Jain",
+    "courses": [
+      "BeF",
+      "DM Sec-B",
+      "GFO",
+      "ITCM Sec-A",
+      "OPC",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16ngunthasuii@iimrohtak.ac.in": {
+    "name": "Ngunthasuii",
+    "courses": [
+      "BeF",
+      "GFO",
+      "LD",
+      "MMT Sec-B",
+      "P&P",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16aryank@iimrohtak.ac.in": {
+    "name": "Kabadi Aryan Vishal",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "ILM Sec-A",
+      "OPC",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16malavikav@iimrohtak.ac.in": {
+    "name": "Malavika K V",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "ILM Sec-A",
+      "MAM",
+      "ME",
+      "OPC",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16anujm@iimrohtak.ac.in": {
+    "name": "Mokashi Anuj Santosh",
+    "courses": [
+      "BeF",
+      "CSY",
+      "ILM Sec-B",
+      "SOM",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16muditj@iimrohtak.ac.in": {
+    "name": "Mudit Jhawar",
+    "courses": [
+      "BeF",
+      "GFO",
+      "MITI",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16devanshun@iimrohtak.ac.in": {
+    "name": "Devanshu Singh Negi",
+    "courses": [
+      "BeF",
+      "ITCM Sec-A",
+      "MITI",
+      "SF",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16pavithran@iimrohtak.ac.in": {
+    "name": "Pavithra N",
+    "courses": [
+      "BeF",
+      "CSY",
+      "ILM Sec-A",
+      "ITCM Sec-A",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16peralad@iimrohtak.ac.in": {
+    "name": "Perala Divya",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "MAM",
+      "ME",
+      "PF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16riddhim@iimrohtak.ac.in": {
+    "name": "Riddhi Mittal",
+    "courses": [
+      "BeF",
+      "CSY",
+      "DM Sec-B",
+      "DVM",
+      "SF",
+      "TATS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16honeyt@iimrohtak.ac.in": {
+    "name": "Honey Tilwani",
+    "courses": [
+      "BeF",
+      "DVM",
+      "ILM Sec-B",
+      "SOM",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16simrank@iimrohtak.ac.in": {
+    "name": "Simran Kaur",
+    "courses": [
+      "BeF",
+      "LD",
+      "ME",
+      "MMT Sec-B",
+      "P&P",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16subhashs@iimrohtak.ac.in": {
+    "name": "Subhash Sourav",
+    "courses": [
+      "BeF",
+      "ILM Sec-A",
+      "ME",
+      "MMT Sec-B",
+      "RM",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16sunjaym@iimrohtak.ac.in": {
+    "name": "Sunjay Murali",
+    "courses": [
+      "BeF",
+      "CSY",
+      "DVM",
+      "ITCM Sec-A",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16rupatm@iimrohtak.ac.in": {
+    "name": "TM Rupa",
+    "courses": [
+      "BeF",
+      "DVM",
+      "ILM Sec-B",
+      "PF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16vanshg@iimrohtak.ac.in": {
+    "name": "Vansh Gupta",
+    "courses": [
+      "BeF",
+      "CSY",
+      "PF",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16vanshikag@iimrohtak.ac.in": {
+    "name": "Vanshika Gupta",
+    "courses": [
+      "BeF",
+      "CSY",
+      "DM Sec-A",
+      "PF",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16venusm@iimrohtak.ac.in": {
+    "name": "Venus Magroliya",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "DM Sec-A",
+      "MMT Sec-B",
+      "SF",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16aayushmaand@iimrohtak.ac.in": {
+    "name": "Aayushmaan Dogra",
+    "courses": [
+      "BeF",
+      "DVM",
+      "FOW",
+      "ITCM Sec-A",
+      "PF",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16vipuls@iimrohtak.ac.in": {
+    "name": "Vipul Singla",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "DM Sec-B",
+      "MAM",
+      "SF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16shrutib@iimrohtak.ac.in": {
+    "name": "Shruti Banthia",
+    "courses": [
+      "BeF",
+      "CGSR",
+      "DM Sec-A",
+      "MMT Sec-B",
+      "PF",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16priyam@iimrohtak.ac.in": {
+    "name": "Priya Mondal",
+    "courses": [
+      "BeF",
+      "DM Sec-A",
+      "MAM",
+      "P&P",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04archanaj@iimrohtak.ac.in": {
+    "name": "Archana Jat",
+    "courses": [
+      "CGSR",
+      "ILM Sec-A",
+      "OPC",
+      "RM",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04nirbhaykk@iimrohtak.ac.in": {
+    "name": "Nirbhay Kumar Kushwaha",
+    "courses": [
+      "CGSR",
+      "DM Sec-B",
+      "ITCM Sec-A",
+      "MAM",
+      "RM",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04sejalt@iimrohtak.ac.in": {
+    "name": "Sejal Trivedi",
+    "courses": [
+      "CGSR",
+      "DM Sec-B",
+      "ITCM Sec-A",
+      "SECS",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04ashmitg@iimrohtak.ac.in": {
+    "name": "Ashmit Gothwal",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ILM Sec-B",
+      "OPC",
+      "Caps Sec-C"
+    ]
+  },
+  "ipm04deekshaa@iimrohtak.ac.in": {
+    "name": "Deeksha Agrawal",
+    "courses": [
+      "CGSR",
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "OPC",
+      "SECS",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "ipm04jatink@iimrohtak.ac.in": {
+    "name": "Jatin Kasaudhan",
+    "courses": [
+      "CGSR",
+      "DVM",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04krishnakants@iimrohtak.ac.in": {
+    "name": "Krishnakant Singh",
+    "courses": [
+      "CGSR",
+      "DM Sec-B",
+      "ITCM Sec-B",
+      "SECS",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "ipm04mahakk@iimrohtak.ac.in": {
+    "name": "Mahak Khabia",
+    "courses": [
+      "CGSR",
+      "DVM",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04rishabhg@iimrohtak.ac.in": {
+    "name": "Rishabh Gupta",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ILM Sec-A",
+      "OPC",
+      "Caps Sec-C"
+    ]
+  },
+  "ipm04sahily@iimrohtak.ac.in": {
+    "name": "Sahil Yadav",
+    "courses": [
+      "CGSR",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "SECS",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "ipm04sakthivs@iimrohtak.ac.in": {
+    "name": "Sakthi Vel S",
+    "courses": [
+      "CGSR",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "OPC",
+      "Caps Sec-C"
+    ]
+  },
+  "ipm04vph@iimrohtak.ac.in": {
+    "name": "V Prannoy Hans",
+    "courses": [
+      "CGSR",
+      "DM Sec-A",
+      "FOW",
+      "ITCM Sec-B",
+      "SECS",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp15khemchandm@iimrohtak.ac.in": {
+    "name": "Khemchand Meena",
+    "courses": [
+      "CGSR",
+      "DVM",
+      "ILM Sec-B",
+      "MAM",
+      "SOM",
+      "TATS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp15aachalw@iimrohtak.ac.in": {
+    "name": "Wadhai Aachal Hanuman",
+    "courses": [
+      "CGSR",
+      "DVM",
+      "ILM Sec-B",
+      "MMT Sec-B",
+      "WDI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16anaghav@iimrohtak.ac.in": {
+    "name": "Anagha Premarajan V",
+    "courses": [
+      "CGSR",
+      "ILM Sec-B",
+      "ME",
+      "MMT Sec-A",
+      "SECS",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16pallaviw@iimrohtak.ac.in": {
+    "name": "Pallavi Hemantkumar Warhatkar",
+    "courses": [
+      "CGSR",
+      "DM Sec-B",
+      "HRA",
+      "ITCM Sec-B",
+      "MAM",
+      "ME",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16ishitg@iimrohtak.ac.in": {
+    "name": "Ishit Gadia",
+    "courses": [
+      "CGSR",
+      "ME",
+      "PF",
+      "SECS",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16rishabhs@iimrohtak.ac.in": {
+    "name": "Rishabh Solanki",
+    "courses": [
+      "CGSR",
+      "DVM",
+      "ITCM Sec-B",
+      "OPC",
+      "RM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16silviyak@iimrohtak.ac.in": {
+    "name": "Silviya Kn",
+    "courses": [
+      "CGSR",
+      "ILM Sec-A",
+      "ITCM Sec-A",
+      "RM",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16mahakv@iimrohtak.ac.in": {
+    "name": "Mahak Verma",
+    "courses": [
+      "CGSR",
+      "DVM",
+      "HRA",
+      "ITCM Sec-B",
+      "ME",
+      "P&P",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16manikab@iimrohtak.ac.in": {
+    "name": "Manika Baskey",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ILM Sec-A",
+      "MMT Sec-A",
+      "OPC",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16meghak@iimrohtak.ac.in": {
+    "name": "Megha Khatri",
+    "courses": [
+      "CGSR",
+      "ILM Sec-A",
+      "MMT Sec-A",
+      "OPC",
+      "RM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16salonik@iimrohtak.ac.in": {
+    "name": "Saloni Kumar",
+    "courses": [
+      "CGSR",
+      "DM Sec-A",
+      "HRA",
+      "ME",
+      "MMT Sec-A",
+      "WDI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16ojasvitas@iimrohtak.ac.in": {
+    "name": "Ojasvita Sikka",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ILM Sec-B",
+      "P&P",
+      "SECS",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16adityak@iimrohtak.ac.in": {
+    "name": "Aditya Khandelwal",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ILM Sec-A",
+      "MMT Sec-B",
+      "OPC",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16amanr@iimrohtak.ac.in": {
+    "name": "Aman Raj",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ITCM Sec-A",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16priyanshua@iimrohtak.ac.in": {
+    "name": "Priyanshu Avi",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "P&P",
+      "SECS",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16raghavendars@iimrohtak.ac.in": {
+    "name": "Raghavendar Srikkanth",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ITCM Sec-A",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16sakshig@iimrohtak.ac.in": {
+    "name": "Sakshi Vishnu Gaikwad",
+    "courses": [
+      "CGSR",
+      "ITCM Sec-B",
+      "OPC",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16sanjanad@iimrohtak.ac.in": {
+    "name": "Sanjana Dagar",
+    "courses": [
+      "CGSR",
+      "ILM Sec-B",
+      "MMT Sec-B",
+      "OPC",
+      "SOM",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16swatip@iimrohtak.ac.in": {
+    "name": "Swati Prajapati",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ILM Sec-B",
+      "MMT Sec-B",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16sanafathima@iimrohtak.ac.in": {
+    "name": "Sana Fathima K M",
+    "courses": [
+      "CGSR",
+      "ILM Sec-B",
+      "ME",
+      "MMT Sec-B",
+      "P&P",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16aarzoos@iimrohtak.ac.in": {
+    "name": "Aarzoo Saini",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ILM Sec-B",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16yashikav@iimrohtak.ac.in": {
+    "name": "Yashika Verma",
+    "courses": [
+      "CGSR",
+      "HRA",
+      "ITCM Sec-B",
+      "P&P",
+      "SECS",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04sparshy@iimrohtak.ac.in": {
+    "name": "Sparsh Yadav",
+    "courses": [
+      "CSY",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "SOM",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp15pakhis@iimrohtak.ac.in": {
+    "name": "Pakhi Sonowal",
+    "courses": [
+      "CSY",
+      "DM Sec-A",
+      "MAM",
+      "ME",
+      "MMT Sec-B",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16khushis@iimrohtak.ac.in": {
+    "name": "Khushi Sinha",
+    "courses": [
+      "CSY",
+      "DM Sec-A",
+      "FOW",
+      "HRA",
+      "MMT Sec-A",
+      "WDI",
+      "Caps Sec-A"
     ]
   },
   "pgp16vishavg@iimrohtak.ac.in": {
     "name": "Vishav Garg",
     "courses": [
       "CSY",
-      "IT",
-      "SM",
-      "SNAB",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16jaivardhana@iimrohtak.ac.in": {
-    "name": "Agarwal Jaivardhan Anand",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "FIS",
-      "IB",
-      "SNAB",
-      "MSS Sec-B"
+      "ILM Sec-A",
+      "MAM",
+      "MMT Sec-A",
+      "SECS",
+      "SF",
+      "Caps Sec-A"
     ]
   },
   "pgp16rainac@iimrohtak.ac.in": {
     "name": "Raina Chakraborty",
     "courses": [
       "CSY",
-      "IT",
-      "TM",
-      "SSM",
-      "PBM Sec-B",
-      "SNAB",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16anubhava@iimrohtak.ac.in": {
-    "name": "Anubhav Agrawal",
-    "courses": [
-      "CSY",
-      "IT",
-      "FIS",
-      "FORM",
-      "M & A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16avim@iimrohtak.ac.in": {
-    "name": "Avi Mittal",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "FIS",
-      "PFWM",
-      "TM",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16bhavikj@iimrohtak.ac.in": {
-    "name": "Bhavik Jain",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "MBFM",
-      "PFWM",
-      "SNCM Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ayushg@iimrohtak.ac.in": {
-    "name": "Ayush Garg",
-    "courses": [
-      "CSY",
-      "IT",
-      "SSM",
-      "SM",
-      "ENV",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16bipashap@iimrohtak.ac.in": {
-    "name": "Bipasha Paul",
-    "courses": [
-      "CSY",
-      "AAB",
-      "PBM Sec-A",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16praisy@iimrohtak.ac.in": {
-    "name": "Praisy",
-    "courses": [
-      "CSY",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16debosmitam@iimrohtak.ac.in": {
-    "name": "Debosmita Mallick",
-    "courses": [
-      "CSY",
-      "IT",
-      "SNCM Sec-B",
-      "SSM",
-      "SM",
-      "ENV",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16deerajc@iimrohtak.ac.in": {
-    "name": "Deeraj Chenoth",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "MBFM",
-      "PFWM",
-      "SNCM Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16divyaj@iimrohtak.ac.in": {
-    "name": "Divya Jyoti",
-    "courses": [
-      "CSY",
-      "IT",
-      "IB",
-      "TM",
-      "PBM Sec-B",
-      "ESMM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16gaurib@iimrohtak.ac.in": {
-    "name": "Gauri Bajaj",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "SNCM Sec-B",
-      "ESMM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16jating@iimrohtak.ac.in": {
-    "name": "Jatin Goel",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "MBFM",
-      "PFWM",
-      "SNCM Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16rishabhs@iimrohtak.ac.in": {
-    "name": "Rishabh Solanki",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "IMC",
-      "PBM Sec-B",
-      "NPD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16kushagrac@iimrohtak.ac.in": {
-    "name": "Kushagra Celly",
-    "courses": [
-      "CSY",
-      "AAB",
-      "FIS",
-      "MBFM",
-      "PFWM",
-      "SNCM Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16loveg@iimrohtak.ac.in": {
-    "name": "Love Gupta",
-    "courses": [
-      "CSY",
-      "IT",
-      "MBFM",
-      "PFWM",
-      "SNAB",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16mahakv@iimrohtak.ac.in": {
-    "name": "Mahak Verma",
-    "courses": [
-      "CSY",
-      "TM",
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "SNAB",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16manishaa@iimrohtak.ac.in": {
-    "name": "Manisha Anand",
-    "courses": [
-      "CSY",
-      "IT",
-      "SSM",
-      "SM",
-      "ENV",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16monalk@iimrohtak.ac.in": {
-    "name": "Monal Kala",
-    "courses": [
-      "CSY",
-      "AAB",
-      "TM",
-      "SNCM Sec-A",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16nirmanb@iimrohtak.ac.in": {
-    "name": "Nirman Bhowmik",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "SNCM Sec-B",
-      "M & A",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16parvanib@iimrohtak.ac.in": {
-    "name": "Parvani Baroi",
-    "courses": [
-      "CSY",
-      "IT",
-      "FORM",
-      "SM",
-      "SNAB",
-      "NPD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16prachik@iimrohtak.ac.in": {
-    "name": "Prachi Kumari",
-    "courses": [
-      "CSY",
-      "IT",
-      "FORM",
-      "PBM Sec-A",
-      "ENV",
-      "MSD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16vatsalg@iimrohtak.ac.in": {
-    "name": "Vatsal Gupta",
-    "courses": [
-      "CSY",
-      "IT",
-      "FORM",
-      "TM",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16raunakh@iimrohtak.ac.in": {
-    "name": "Raunak Halder",
-    "courses": [
-      "CSY",
-      "FIS",
-      "FORM",
-      "IB",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16rejalb@iimrohtak.ac.in": {
-    "name": "Rejal Bhagat",
-    "courses": [
-      "CSY",
-      "IT",
-      "MBFM",
-      "TM",
-      "ESMM",
-      "SNAB",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16rudranshr@iimrohtak.ac.in": {
-    "name": "Rudransh Rastogi",
-    "courses": [
-      "CSY",
-      "IT",
-      "FIS",
-      "FORM",
-      "IB",
-      "PBM Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16prarisht@iimrohtak.ac.in": {
-    "name": "Tikhe Pratish Vinayak",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "SoM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16shivani@iimrohtak.ac.in": {
-    "name": "Shivani",
-    "courses": [
-      "CSY",
-      "IT",
-      "TM",
-      "IMC",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16siddharthr@iimrohtak.ac.in": {
-    "name": "Siddharth Ramchandani",
-    "courses": [
-      "CSY",
-      "IT",
-      "FORM",
-      "PFWM",
-      "M & A",
-      "ENV",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16shreyar@iimrohtak.ac.in": {
-    "name": "Shreya Rathore",
-    "courses": [
-      "CSY",
-      "IB",
-      "TM",
-      "PBM Sec-A",
-      "ENV",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16shrutike@iimrohtak.ac.in": {
-    "name": "Shruti Kela",
-    "courses": [
-      "CSY",
-      "IT",
-      "PBM Sec-A",
-      "NPD",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16sudeekshithag@iimrohtak.ac.in": {
-    "name": "Sudeekshitha G",
-    "courses": [
-      "CSY",
-      "IT",
-      "PFWM",
-      "IMC",
-      "SNAB",
-      "MSD",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16venusm@iimrohtak.ac.in": {
-    "name": "Venus Magroliya",
-    "courses": [
-      "CSY",
-      "IT",
-      "MBFM",
-      "PFWM",
-      "M & A",
-      "MSD",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16aayushmaand@iimrohtak.ac.in": {
-    "name": "Aayushmaan Dogra",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "IB",
-      "SSM",
-      "M & A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16kshitijb@iimrohtak.ac.in": {
-    "name": "kshitij Bhargava",
-    "courses": [
-      "CSY",
-      "IT",
-      "ENV",
-      "ESMM",
-      "SNAB",
-      "MSD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16gautamdevc@iimrohtak.ac.in": {
-    "name": "Gautamdev Chakaravarty",
-    "courses": [
-      "CSY",
-      "IT",
-      "FIS",
-      "FORM",
-      "MBFM",
-      "PFWM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16shridharb@iimrohtak.ac.in": {
-    "name": "Shridhar Biju Nair",
-    "courses": [
-      "CSY",
-      "AAB",
-      "IT",
-      "M & A",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16gunjits@iimrohtak.ac.in": {
-    "name": "Gunjit Suri",
-    "courses": [
-      "CSY",
-      "IT",
-      "SSM",
-      "ENV",
-      "ESMM",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04aaditj@iimrohtak.ac.in": {
-    "name": "Aadit Jindal",
-    "courses": [
-      "AAB",
-      "PBM Sec-A",
-      "SoM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04arpitga@iimrohtak.ac.in": {
-    "name": "Arpit Garg",
-    "courses": [
-      "AAB",
-      "FIS",
-      "IB",
-      "PFWM",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04mridulu@iimrohtak.ac.in": {
-    "name": "Mridul Upadhyay",
-    "courses": [
-      "AAB",
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SoM",
-      "MSS Sec-B",
-      "Project Course"
-    ]
-  },
-  "ipm04pranavg@iimrohtak.ac.in": {
-    "name": "Pranav Gupta",
-    "courses": [
-      "AAB",
-      "FIS",
-      "IB",
-      "PFWM",
-      "NPD",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04shreyaa@iimrohtak.ac.in": {
-    "name": "Shreya Aggarwal",
-    "courses": [
-      "AAB",
-      "MBFM",
-      "PBM Sec-B",
-      "SoM",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04sejalt@iimrohtak.ac.in": {
-    "name": "Sejal Trivedi",
-    "courses": [
-      "AAB",
-      "TM",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "ENV",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04vedp@iimrohtak.ac.in": {
-    "name": "Ved Pandit",
-    "courses": [
-      "AAB",
-      "IB",
-      "PBM Sec-A",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04krishnakants@iimrohtak.ac.in": {
-    "name": "Krishnakant Singh",
-    "courses": [
-      "AAB",
-      "TM",
-      "SSM",
-      "IMC",
-      "PBM Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04mahakk@iimrohtak.ac.in": {
-    "name": "Mahak Khabia",
-    "courses": [
-      "AAB",
-      "IMC",
-      "PBM Sec-A",
-      "ENV",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04pranjals@iimrohtak.ac.in": {
-    "name": "Pranjal Srivastava",
-    "courses": [
-      "AAB",
-      "IB",
-      "IMC",
-      "M & A",
-      "ENV",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04sparshy@iimrohtak.ac.in": {
-    "name": "Sparsh Yadav",
-    "courses": [
-      "AAB",
-      "TM",
-      "SNAB",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04tanmays@iimrohtak.ac.in": {
-    "name": "Tanmay Sharma",
-    "courses": [
-      "AAB",
-      "SNCM Sec-B",
-      "IMC",
-      "ENV",
-      "ESMM",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04vph@iimrohtak.ac.in": {
-    "name": "V Prannoy Hans",
-    "courses": [
-      "AAB",
-      "IMC",
-      "ENV",
-      "ESMM",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04vatsalm@iimrohtak.ac.in": {
-    "name": "Vatsal Mishra",
-    "courses": [
-      "AAB",
-      "MBFM",
-      "SNCM Sec-A",
-      "IMC",
-      "NPD",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04176@iimrohtak.ac.in": {
-    "name": "IPM04176",
-    "courses": [
-      "AAB",
-      "IMC",
-      "ENV",
-      "ESMM",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16aanchals@iimrohtak.ac.in": {
-    "name": "Aanchal Sharma",
-    "courses": [
-      "AAB",
-      "MBFM",
-      "IMC",
-      "PBM Sec-A",
-      "ENV",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16abhijits@iimrohtak.ac.in": {
-    "name": "Abhijit Singh",
-    "courses": [
-      "AAB",
-      "MBFM",
-      "PFWM",
-      "IMC",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16priyas@iimrohtak.ac.in": {
-    "name": "Priya Singh",
-    "courses": [
-      "AAB",
-      "SSM",
-      "SoM",
-      "NPD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16aneesh@iimrohtak.ac.in": {
-    "name": "Aneesh",
-    "courses": [
-      "AAB",
-      "FIS",
-      "MBFM",
-      "IB",
-      "M & A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16anushkag@iimrohtak.ac.in": {
-    "name": "Anushka Gehlot",
-    "courses": [
-      "AAB",
-      "PBM Sec-B",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16ashutoshs@iimrohtak.ac.in": {
-    "name": "Ashutosh Sharma",
-    "courses": [
-      "AAB",
-      "M & A",
-      "SoM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16bazilm@iimrohtak.ac.in": {
-    "name": "Bazil Mehdi",
-    "courses": [
-      "AAB",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "SoM",
-      "TQMS Sec-B",
-      "MSS Sec-B"
+      "DM Sec-A",
+      "FOW",
+      "MMT Sec-A",
+      "RM",
+      "WDI",
+      "Caps Sec-C"
     ]
   },
   "pgp16bhaveshs@iimrohtak.ac.in": {
     "name": "Bhavesh Shukla",
     "courses": [
-      "AAB",
-      "FIS",
-      "ENV",
-      "SNAB",
-      "TQMS Sec-A",
-      "MSS Sec-A"
+      "CSY",
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "SOM",
+      "TATS",
+      "Caps Sec-A"
     ]
   },
   "pgp16dhawalj@iimrohtak.ac.in": {
     "name": "Dhawal Jain",
     "courses": [
-      "AAB",
-      "PBM Sec-A",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16joeg@iimrohtak.ac.in": {
-    "name": "Joe George",
-    "courses": [
-      "AAB",
-      "PBM Sec-A",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ishikav@iimrohtak.ac.in": {
-    "name": "Ishika Varshney",
-    "courses": [
-      "AAB",
-      "MBFM",
-      "PFWM",
-      "SSM",
-      "ENV",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16dhanushp@iimrohtak.ac.in": {
-    "name": "Dhanush Pinninti",
-    "courses": [
-      "AAB",
-      "MBFM",
-      "PFWM",
-      "MSD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16pavithran@iimrohtak.ac.in": {
-    "name": "Pavithra N",
-    "courses": [
-      "AAB",
-      "FIS",
-      "PFWM",
-      "IMC",
-      "ENV",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16amanr@iimrohtak.ac.in": {
-    "name": "Aman Raj",
-    "courses": [
-      "AAB",
-      "FIS",
-      "PFWM",
-      "IMC",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16rishabhg@iimrohtak.ac.in": {
-    "name": "Rishabh Grover",
-    "courses": [
-      "AAB",
-      "ENV",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16robing@iimrohtak.ac.in": {
-    "name": "Robin Gautam",
-    "courses": [
-      "AAB",
-      "ENV",
-      "SoM",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16sagar@iimrohtak.ac.in": {
-    "name": "Sagar",
-    "courses": [
-      "AAB",
-      "FIS",
-      "PFWM",
-      "IMC",
-      "SoM",
-      "MSD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16setuj@iimrohtak.ac.in": {
-    "name": "Setu Jain",
-    "courses": [
-      "AAB",
-      "MBFM",
-      "IB",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16honeyt@iimrohtak.ac.in": {
-    "name": "Honey Tilwani",
-    "courses": [
-      "AAB",
-      "SSM",
-      "PBM Sec-B",
-      "SoM",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16tanishac@iimrohtak.ac.in": {
-    "name": "Tanisha Choudhary",
-    "courses": [
-      "AAB",
-      "TM",
-      "SNCM Sec-B",
-      "ENV",
-      "SNAB",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16akshayn@iimrohtak.ac.in": {
-    "name": "Akshay Nair",
-    "courses": [
-      "IT",
-      "FIS",
-      "FORM",
-      "MBFM",
-      "PFWM",
-      "M & A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16sunjaym@iimrohtak.ac.in": {
-    "name": "Sunjay Murali",
-    "courses": [
-      "IT",
-      "MBFM",
-      "SNCM Sec-B",
-      "SSM",
-      "SNAB",
-      "NPD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16urmikap@iimrohtak.ac.in": {
-    "name": "Urmika Padmanabhan",
-    "courses": [
-      "IT",
-      "FIS",
-      "PFWM",
-      "PBM Sec-B",
-      "ENV",
-      "NPD",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16vansikap@iimrohtak.ac.in": {
-    "name": "Vansika Pathak",
-    "courses": [
-      "IT",
-      "FIS",
-      "FORM",
-      "PBM Sec-B",
-      "ESMM",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16shikal@iimrohtak.ac.in": {
-    "name": "Shikal",
-    "courses": [
-      "IT",
-      "MBFM",
-      "IB",
-      "ESMM",
-      "SoM",
-      "MSD",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04abhijayaky@iimrohtak.ac.in": {
-    "name": "Abhijaya Kumar Yadav",
-    "courses": [
-      "FIS",
-      "FORM",
-      "MBFM",
-      "M & A",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04heets@iimrohtak.ac.in": {
-    "name": "Heet Sarvaiya",
-    "courses": [
-      "FIS",
-      "PFWM",
-      "SNCM Sec-A",
-      "M & A",
-      "SNAB",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16khushis@iimrohtak.ac.in": {
-    "name": "Khushi Sinha",
-    "courses": [
-      "FIS",
-      "FORM",
-      "PBM Sec-B",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16anshikaj@iimrohtak.ac.in": {
-    "name": "Anshika Jaiswal",
-    "courses": [
-      "FIS",
-      "PFWM",
-      "TM",
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16aryang@iimrohtak.ac.in": {
-    "name": "Aryan Goyal",
-    "courses": [
-      "FIS",
-      "MBFM",
-      "PFWM",
-      "M & A",
-      "ENV",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16adityab@iimrohtak.ac.in": {
-    "name": "Aditya Batra",
-    "courses": [
-      "FIS",
-      "PFWM",
-      "IMC",
-      "M & A",
-      "ESMM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16harshits@iimrohtak.ac.in": {
-    "name": "Harshit Singh",
-    "courses": [
-      "FIS",
-      "PFWM",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16pallaviw@iimrohtak.ac.in": {
-    "name": "Pallavi Hemantkumar Warhatkar",
-    "courses": [
-      "FIS",
-      "PFWM",
-      "SNCM Sec-A",
-      "M & A",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16hiyas@iimrohtak.ac.in": {
-    "name": "Hiya Singhvi",
-    "courses": [
-      "FIS",
-      "FORM",
-      "PFWM",
-      "M & A",
-      "SNAB",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ishitg@iimrohtak.ac.in": {
-    "name": "Ishit Gadia",
-    "courses": [
-      "FIS",
-      "PFWM",
-      "PBM Sec-B",
-      "M & A",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16muditj@iimrohtak.ac.in": {
-    "name": "Mudit Jhawar",
-    "courses": [
-      "FIS",
-      "IB",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "NPD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16padamb@iimrohtak.ac.in": {
-    "name": "Padam Kumar Banthia",
-    "courses": [
-      "FIS",
-      "FORM",
-      "IB",
-      "M & A",
-      "MSS Sec-D",
-      "Project Course"
-    ]
-  },
-  "pgp16peralad@iimrohtak.ac.in": {
-    "name": "Perala Divya",
-    "courses": [
-      "FIS",
-      "FORM",
-      "IB",
-      "ESMM",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16vanshikag@iimrohtak.ac.in": {
-    "name": "Vanshika Gupta",
-    "courses": [
-      "FIS",
-      "FORM",
-      "PBM Sec-B",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16mohitr@iimrohtak.ac.in": {
-    "name": "Mohit Rathi",
-    "courses": [
-      "FIS",
-      "PFWM",
-      "M & A",
-      "SNAB",
-      "MSD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16vipuls@iimrohtak.ac.in": {
-    "name": "Vipul Singla",
-    "courses": [
-      "FIS",
-      "MBFM",
-      "PFWM",
-      "M & A",
-      "ENV",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16shrutib@iimrohtak.ac.in": {
-    "name": "Shruti Banthia",
-    "courses": [
-      "FIS",
-      "FORM",
-      "IB",
-      "M & A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16mumukshan@iimrohtak.ac.in": {
-    "name": "Mumuksha Nagotia",
-    "courses": [
-      "FIS",
-      "TM",
-      "IMC",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04archanaj@iimrohtak.ac.in": {
-    "name": "Archana Jat",
-    "courses": [
-      "FORM",
-      "MBFM",
-      "ENV",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04kushagrak@iimrohtak.ac.in": {
-    "name": "Kushagra Kumar",
-    "courses": [
-      "FORM",
-      "IB",
-      "SSM",
-      "PBM Sec-B",
-      "M & A",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04prithivit@iimrohtak.ac.in": {
-    "name": "Prithivi Tejeshwar",
-    "courses": [
-      "FORM",
-      "IB",
-      "PFWM",
-      "PBM Sec-A",
-      "MSS Sec-C",
-      "Project Course"
-    ]
-  },
-  "ipm04rishin@iimrohtak.ac.in": {
-    "name": "Rishi Nayyar",
-    "courses": [
-      "FORM",
-      "MBFM",
-      "IB",
-      "PFWM",
-      "M & A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp15khemchandm@iimrohtak.ac.in": {
-    "name": "Khemchand Meena",
-    "courses": [
-      "FORM",
-      "MBFM",
-      "PFWM",
-      "PBM Sec-B",
-      "NPD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16bharatd@iimrohtak.ac.in": {
-    "name": "Bharat Didwania",
-    "courses": [
-      "FORM",
-      "PFWM",
-      "SSM",
-      "NPD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16karnikad@iimrohtak.ac.in": {
-    "name": "Karnika Dungrakoti",
-    "courses": [
-      "FORM",
-      "MBFM",
-      "M & A",
-      "SoM",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16ngunthasuii@iimrohtak.ac.in": {
-    "name": "Ngunthasuii",
-    "courses": [
-      "FORM",
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "SM",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16hardika@iimrohtak.ac.in": {
-    "name": "Hardik Agarwal",
-    "courses": [
-      "FORM",
-      "MBFM",
-      "M & A",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16khushi@iimrohtak.ac.in": {
-    "name": "Khushi",
-    "courses": [
-      "FORM",
-      "IB",
-      "PBM Sec-B",
-      "SNAB",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16vaishnavim@iimrohtak.ac.in": {
-    "name": "M Vaishnavi",
-    "courses": [
-      "FORM",
-      "PBM Sec-B",
-      "SM",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16sudharshanaap@iimrohtak.ac.in": {
-    "name": "P Sudharshanaa",
-    "courses": [
-      "FORM",
-      "PBM Sec-A",
-      "SM",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16riddhim@iimrohtak.ac.in": {
-    "name": "Riddhi Mittal",
-    "courses": [
-      "FORM",
-      "IB",
-      "SNCM Sec-A",
-      "M & A",
-      "SNAB",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16rozala@iimrohtak.ac.in": {
-    "name": "Rozal Agarwal",
-    "courses": [
-      "FORM",
-      "SM",
-      "M & A",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16vanshg@iimrohtak.ac.in": {
-    "name": "Vansh Gupta",
-    "courses": [
-      "FORM",
-      "MBFM",
-      "PFWM",
-      "M & A",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16yashishreev@iimrohtak.ac.in": {
-    "name": "Yashishree Raj Verma",
-    "courses": [
-      "FORM",
-      "PFWM",
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16swayamg@iimrohtak.ac.in": {
-    "name": "Swayam Gupta",
-    "courses": [
-      "MBFM",
-      "SNCM Sec-A",
-      "M & A",
-      "SoM",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04kotia@iimrohtak.ac.in": {
-    "name": "Koti Ashritha",
-    "courses": [
-      "MBFM",
-      "PFWM",
-      "IMC",
-      "PBM Sec-A",
-      "SM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16aadityat@iimrohtak.ac.in": {
-    "name": "Aaditya Thamman",
-    "courses": [
-      "MBFM",
-      "IMC",
-      "PBM Sec-A",
-      "SM",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16devanshun@iimrohtak.ac.in": {
-    "name": "Devanshu Singh Negi",
-    "courses": [
-      "MBFM",
-      "PFWM",
-      "M & A",
-      "SoM",
-      "MSS Sec-D",
-      "Project Course"
-    ]
-  },
-  "pgp16alishaa@iimrohtak.ac.in": {
-    "name": "Alisha Ali",
-    "courses": [
-      "MBFM",
-      "PFWM",
-      "SM",
-      "NPD",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04asthav@iimrohtak.ac.in": {
-    "name": "Astha Verma",
-    "courses": [
-      "MBFM",
-      "PFWM",
-      "SNCM Sec-A",
-      "NPD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16manisham@iimrohtak.ac.in": {
-    "name": "Manisha Manaswini",
-    "courses": [
-      "MBFM",
-      "PFWM",
-      "SM",
-      "ENV",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16vaibhavs@iimrohtak.ac.in": {
-    "name": "Vaibhav Srivastava",
-    "courses": [
-      "MBFM",
-      "PFWM",
-      "M & A",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04pratyushs@iimrohtak.ac.in": {
-    "name": "Pratyush Singhal",
-    "courses": [
-      "MBFM",
-      "TM",
-      "SSM",
-      "IMC",
-      "ENV",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16yashs@iimrohtak.ac.in": {
-    "name": "Yash Sharma",
-    "courses": [
-      "MBFM",
-      "PFWM",
-      "TM",
-      "ESMM",
-      "SNAB",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ananyab@iimrohtak.ac.in": {
-    "name": "Ananya Biswas",
-    "courses": [
-      "MBFM",
-      "SNCM Sec-A",
-      "IMC",
-      "PBM Sec-B",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16anujm@iimrohtak.ac.in": {
-    "name": "Mokashi Anuj Santosh",
-    "courses": [
-      "MBFM",
-      "M & A",
-      "ENV",
-      "SNAB",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16varshitr@iimrohtak.ac.in": {
-    "name": "Varshit Rathi",
-    "courses": [
-      "MBFM",
-      "TM",
-      "PBM Sec-A",
-      "SM",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16bhavnak@iimrohtak.ac.in": {
-    "name": "Bhavna Kapoor",
-    "courses": [
-      "MBFM",
-      "SNCM Sec-B",
-      "M & A",
-      "ESMM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16rahulpr@iimrohtak.ac.in": {
-    "name": "Rahul Prabhu",
-    "courses": [
-      "MBFM",
-      "SNCM Sec-B",
-      "M & A",
-      "ESMM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16priyankas@iimrohtak.ac.in": {
-    "name": "Priyanka",
-    "courses": [
-      "MBFM",
-      "TM",
-      "SSM",
-      "PBM Sec-B",
-      "SM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16shreeyam@iimrohtak.ac.in": {
-    "name": "Shreeya Modi",
-    "courses": [
-      "MBFM",
-      "SNCM Sec-B",
-      "M & A",
-      "ENV",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16malavikav@iimrohtak.ac.in": {
-    "name": "Malavika K V",
-    "courses": [
-      "MBFM",
-      "SSM",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04kallemh@iimrohtak.ac.in": {
-    "name": "Kallem Harathi",
-    "courses": [
-      "MBFM",
-      "IMC",
-      "SM",
-      "M & A",
-      "SNAB",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ameeshav@iimrohtak.ac.in": {
-    "name": "Ameesha Verma",
-    "courses": [
-      "MBFM",
-      "SNCM Sec-B",
-      "SM",
-      "M & A",
-      "ENV",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16yugantarv@iimrohtak.ac.in": {
-    "name": "Yugantar Vyas",
-    "courses": [
-      "MBFM",
-      "SNAB",
-      "NPD",
-      "MSD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16sahilb@iimrohtak.ac.in": {
-    "name": "Sahil Bhalla",
-    "courses": [
-      "MBFM",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "SM",
-      "ENV",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04aditib@iimrohtak.ac.in": {
-    "name": "Aditi Badwaya",
-    "courses": [
-      "IB",
-      "PBM Sec-A",
-      "SM",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04hiteshdb@iimrohtak.ac.in": {
-    "name": "Hitesh Dinkar Bharambe",
-    "courses": [
-      "IB",
-      "SNCM Sec-A",
-      "IMC",
-      "PBM Sec-B",
-      "M & A",
-      "MSS Sec-A"
-    ]
-  },
-  "ipm04shivanik@iimrohtak.ac.in": {
-    "name": "Shivani Kumbhkar",
-    "courses": [
-      "IB",
-      "SNCM Sec-A",
-      "M & A",
-      "SNAB",
-      "MSS Sec-B",
-      "Project Course"
-    ]
-  },
-  "ipm04anushao@iimrohtak.ac.in": {
-    "name": "Anusha Orea",
-    "courses": [
-      "IB",
-      "M & A",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "ipm04rudrakshps@iimrohtak.ac.in": {
-    "name": "Rudraksh Pratap Singh",
-    "courses": [
-      "IB",
-      "SSM",
-      "M & A",
-      "SNAB",
-      "MSS Sec-C",
-      "Project Course"
-    ]
-  },
-  "pgp16aryana@iimrohtak.ac.in": {
-    "name": "Aryan Aggarwal",
-    "courses": [
-      "IB",
-      "PFWM",
-      "IMC",
-      "PBM Sec-A",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16hetakship@iimrohtak.ac.in": {
-    "name": "Patel Hetakshi Kishorbhai",
-    "courses": [
-      "IB",
-      "SM",
-      "M & A",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ekanshk@iimrohtak.ac.in": {
-    "name": "Ekansh Khandelwal",
-    "courses": [
-      "IB",
-      "PBM Sec-A",
-      "M & A",
-      "ENV",
-      "SoM",
-      "MSS Sec-B"
+      "CSY",
+      "DVM",
+      "FOW",
+      "ILM Sec-B",
+      "ITCM Sec-A",
+      "WDI",
+      "Caps Sec-B"
     ]
   },
   "pgp16faisalr@iimrohtak.ac.in": {
     "name": "Faisal Rahman",
     "courses": [
-      "IB",
-      "PBM Sec-B",
-      "SM",
-      "SoM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16mananb@iimrohtak.ac.in": {
-    "name": "Manan Bhargava",
-    "courses": [
-      "IB",
-      "SNCM Sec-A",
-      "SSM",
-      "PBM Sec-B",
-      "M & A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16aayakshc@iimrohtak.ac.in": {
-    "name": "Aayaksh Chadha",
-    "courses": [
-      "IB",
-      "TM",
-      "IMC",
-      "ESMM",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16shivanga@iimrohtak.ac.in": {
-    "name": "Shivang Agrawal",
-    "courses": [
-      "IB",
-      "PFWM",
-      "TM",
-      "PBM Sec-A",
-      "SM",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16ravalje@iimrohtak.ac.in": {
-    "name": "Raval Jeel Dineshkumar",
-    "courses": [
-      "IB",
-      "SNCM Sec-A",
-      "IMC",
-      "PBM Sec-B",
-      "MSS Sec-D",
-      "Project Course"
-    ]
-  },
-  "ipm04bharathkr@iimrohtak.ac.in": {
-    "name": "Bharath K R",
-    "courses": [
-      "PFWM",
-      "SNCM Sec-A",
-      "IMC",
-      "SM",
-      "SNAB",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16shreyap@iimrohtak.ac.in": {
-    "name": "Shreya Prasad",
-    "courses": [
-      "PFWM",
-      "TM",
-      "SNCM Sec-A",
-      "SSM",
-      "SM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16aditiy@iimrohtak.ac.in": {
-    "name": "Aditi Yadav",
-    "courses": [
-      "PFWM",
-      "SM",
-      "NPD",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16aryank@iimrohtak.ac.in": {
-    "name": "Kabadi Aryan Vishal",
-    "courses": [
-      "PFWM",
-      "M & A",
-      "ESMM",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16simrank@iimrohtak.ac.in": {
-    "name": "Simran Kaur",
-    "courses": [
-      "PFWM",
-      "SNCM Sec-B",
-      "IMC",
-      "PBM Sec-A",
-      "ENV",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16saisoumyas@iimrohtak.ac.in": {
-    "name": "Saisoumya Sahu",
-    "courses": [
-      "PFWM",
-      "TM",
-      "PBM Sec-A",
-      "M & A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16priyam@iimrohtak.ac.in": {
-    "name": "Priya Mondal",
-    "courses": [
-      "PFWM",
-      "TM",
-      "SNCM Sec-A",
-      "IMC",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04ashmitg@iimrohtak.ac.in": {
-    "name": "Ashmit Gothwal",
-    "courses": [
-      "TM",
-      "SM",
-      "M & A",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04dikshar@iimrohtak.ac.in": {
-    "name": "Diksha Raj",
-    "courses": [
-      "TM",
-      "SSM",
-      "PBM Sec-B",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04estherhh@iimrohtak.ac.in": {
-    "name": "Esther Hatneikim Haokip",
-    "courses": [
-      "TM",
-      "SSM",
-      "IMC",
-      "PBM Sec-B",
-      "ESMM",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp15ngarik@iimrohtak.ac.in": {
-    "name": "Ngari Kena",
-    "courses": [
-      "TM",
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "ENV",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16aadyaa@iimrohtak.ac.in": {
-    "name": "Aadya Agarwal",
-    "courses": [
-      "TM",
-      "PBM Sec-A",
-      "SM",
-      "NPD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16anaghav@iimrohtak.ac.in": {
-    "name": "Anagha Premarajan V",
-    "courses": [
-      "TM",
-      "PBM Sec-B",
-      "M & A",
-      "NPD",
-      "MSD",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16anweshas@iimrohtak.ac.in": {
-    "name": "Anwesha Saha",
-    "courses": [
-      "TM",
-      "ESMM",
-      "SNAB",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16ayushiv@iimrohtak.ac.in": {
-    "name": "Ayushi Verma",
-    "courses": [
-      "TM",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "SNAB",
-      "TQMS Sec-B",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16bhargavit@iimrohtak.ac.in": {
-    "name": "Bhargavi Taparia",
-    "courses": [
-      "TM",
-      "SSM",
-      "SM",
-      "ENV",
-      "ESMM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16deepikac@iimrohtak.ac.in": {
-    "name": "Chorotiya Deepika Kanhaiyalal",
-    "courses": [
-      "TM",
-      "PBM Sec-A",
-      "SM",
-      "ENV",
-      "TQMS Sec-B",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16kajals@iimrohtak.ac.in": {
-    "name": "Kajal Somani",
-    "courses": [
-      "TM",
-      "PBM Sec-A",
-      "SM",
-      "NPD",
-      "MSD",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16ojasvitas@iimrohtak.ac.in": {
-    "name": "Ojasvita Sikka",
-    "courses": [
-      "TM",
-      "SM",
-      "M & A",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16richab@iimrohtak.ac.in": {
-    "name": "Richa Boro",
-    "courses": [
-      "TM",
-      "SNCM Sec-B",
-      "IMC",
-      "PBM Sec-A",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16ridhik@iimrohtak.ac.in": {
-    "name": "Ridhi Kalshan",
-    "courses": [
-      "TM",
-      "SSM",
-      "IMC",
-      "PBM Sec-B",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16rifas@iimrohtak.ac.in": {
-    "name": "Rifa Shereef",
-    "courses": [
-      "TM",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16shrutik@iimrohtak.ac.in": {
-    "name": "Shruti Kumari",
-    "courses": [
-      "TM",
-      "SNCM Sec-A",
-      "SSM",
-      "PBM Sec-B",
-      "ESMM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16sifys@iimrohtak.ac.in": {
-    "name": "Sify Singh",
-    "courses": [
-      "TM",
-      "SNCM Sec-B",
-      "PBM Sec-B",
-      "M & A",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16sanjanad@iimrohtak.ac.in": {
-    "name": "Sanjana Dagar",
-    "courses": [
-      "TM",
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SM",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16shreyas@iimrohtak.ac.in": {
-    "name": "Shreya Sarkar",
-    "courses": [
-      "TM",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "SoM",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16prachis@iimrohtak.ac.in": {
-    "name": "Singhaniya Prachi Mukeshkumar",
-    "courses": [
-      "TM",
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "ENV",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16aarzoos@iimrohtak.ac.in": {
-    "name": "Aarzoo Saini",
-    "courses": [
-      "TM",
-      "SNCM Sec-A",
-      "SM",
-      "M & A",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "ipm04kashisha@iimrohtak.ac.in": {
-    "name": "Kashish Agrawal",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "M & A",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp15khushis@iimrohtak.ac.in": {
-    "name": "Khushi Sharma",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "SM",
-      "SoM",
-      "NPD",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp15nishitac@iimrohtak.ac.in": {
-    "name": "Nishita Chaudhary",
-    "courses": [
-      "SNCM Sec-A",
-      "SM",
-      "SoM",
-      "NPD",
-      "MSS Sec-D",
-      "Project Course"
-    ]
-  },
-  "pgp15aachalw@iimrohtak.ac.in": {
-    "name": "Wadhai Aachal Hanuman",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "SM",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16achrajm@iimrohtak.ac.in": {
-    "name": "Achraj Mishra",
-    "courses": [
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "SM",
-      "SoM",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16amritac@iimrohtak.ac.in": {
-    "name": "Amrita Choudhary",
-    "courses": [
-      "SNCM Sec-A",
-      "SM",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-C",
-      "Project Course"
-    ]
-  },
-  "pgp16akshita@iimrohtak.ac.in": {
-    "name": "Akshita",
-    "courses": [
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16jyotsnam@iimrohtak.ac.in": {
-    "name": "Jyotsna Mishra",
-    "courses": [
-      "SNCM Sec-A",
-      "IMC",
-      "PBM Sec-B",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16shreyae@iimrohtak.ac.in": {
-    "name": "Shreya Prashansa Ekka",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "M & A",
-      "SoM",
-      "SNAB",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16adityag@iimrohtak.ac.in": {
-    "name": "Aditya Gupta",
-    "courses": [
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "SoM",
-      "SNAB",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16mallikam@iimrohtak.ac.in": {
-    "name": "Mallika Mansinghka",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "PBM Sec-B",
-      "ESMM",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16manalr@iimrohtak.ac.in": {
-    "name": "Manal Raval",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "IMC",
-      "PBM Sec-B",
-      "SM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16meghak@iimrohtak.ac.in": {
-    "name": "Megha Khatri",
-    "courses": [
-      "SNCM Sec-A",
-      "PBM Sec-A",
-      "M & A",
-      "SoM",
-      "TQMS Sec-A",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16priyanshua@iimrohtak.ac.in": {
-    "name": "Priyanshu Avi",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "SM",
-      "ESMM",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16raghavendars@iimrohtak.ac.in": {
-    "name": "Raghavendar Srikkanth",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "M & A",
-      "ESMM",
-      "TQMS Sec-B",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16khyatik@iimrohtak.ac.in": {
-    "name": "Khyati Kuthare",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "PBM Sec-B",
-      "ESMM",
-      "SoM",
-      "MSS Sec-B"
-    ]
-  },
-  "pgp16krishikad@iimrohtak.ac.in": {
-    "name": "Krishika Dagar",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "SM",
-      "ESMM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16sagars@iimrohtak.ac.in": {
-    "name": "Solanki Sagar Dhanjibhai",
-    "courses": [
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16unnatip@iimrohtak.ac.in": {
-    "name": "Unnati Gowardhan Patil",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "M & A",
-      "SoM",
-      "NPD",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16varsha@iimrohtak.ac.in": {
-    "name": "Varsha",
-    "courses": [
-      "SNCM Sec-A",
-      "IMC",
-      "SM",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16saumyav@iimrohtak.ac.in": {
-    "name": "saumya verma",
-    "courses": [
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SM",
-      "NPD",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16drishtis@iimrohtak.ac.in": {
-    "name": "Drishti Singh",
-    "courses": [
-      "SNCM Sec-A",
-      "SSM",
-      "M & A",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16mosesi@iimrohtak.ac.in": {
-    "name": "Moses Inbuon",
-    "courses": [
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "ESMM",
-      "SoM",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16muhammadt@iimrohtak.ac.in": {
-    "name": "Muhammad Taha",
-    "courses": [
-      "SNCM Sec-A",
-      "IMC",
-      "PBM Sec-B",
-      "ESMM",
-      "SoM",
-      "MSS Sec-D"
-    ]
-  },
-  "ipm04devanj@iimrohtak.ac.in": {
-    "name": "Deva Nanda J S",
-    "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "ENV",
-      "ESMM",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp15henna@iimrohtak.ac.in": {
-    "name": "Henna",
-    "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "ENV",
-      "ESMM",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp15pakhis@iimrohtak.ac.in": {
-    "name": "Pakhi Sonowal",
-    "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "ENV",
-      "ESMM",
-      "MSS Sec-C"
-    ]
-  },
-  "pgp16ammus@iimrohtak.ac.in": {
-    "name": "Ammu S",
-    "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "ENV",
-      "ESMM",
-      "TQMS Sec-A",
-      "MSS Sec-A"
-    ]
-  },
-  "pgp16madhumitha@iimrohtak.ac.in": {
-    "name": "Madhumitha",
-    "courses": [
-      "SNCM Sec-B",
-      "PBM Sec-B",
-      "SoM",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
+      "CSY",
+      "ILM Sec-A",
+      "ME",
+      "P&P",
+      "PF",
+      "TATS",
+      "Caps Sec-A"
     ]
   },
   "pgp16garima@iimrohtak.ac.in": {
     "name": "Garima",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "M & A",
-      "TQMS Sec-B",
-      "MSS Sec-B"
+      "CSY",
+      "ILM Sec-A",
+      "ME",
+      "MMT Sec-A",
+      "P&P",
+      "SECS",
+      "Caps Sec-A"
     ]
   },
-  "pgp16jyotishmoyk@iimrohtak.ac.in": {
-    "name": "Jyotishmoy Kakati",
+  "pgp16joeg@iimrohtak.ac.in": {
+    "name": "Joe George",
     "courses": [
-      "SNCM Sec-B",
-      "IMC",
-      "PBM Sec-A",
-      "SoM",
-      "SNAB",
-      "MSS Sec-B"
+      "CSY",
+      "DVM",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
-  "pgp16nehas@iimrohtak.ac.in": {
-    "name": "Neha Singh",
+  "pgp16kajals@iimrohtak.ac.in": {
+    "name": "Kajal Somani",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "IMC",
-      "PBM Sec-B",
-      "SM",
-      "MSS Sec-D"
+      "CSY",
+      "ILM Sec-A",
+      "ME",
+      "MMT Sec-B",
+      "RM",
+      "SOM",
+      "Caps Sec-A"
     ]
   },
-  "pgp16salonik@iimrohtak.ac.in": {
-    "name": "Saloni Kumar",
+  "pgp16mallikam@iimrohtak.ac.in": {
+    "name": "Mallika Mansinghka",
     "courses": [
-      "SNCM Sec-B",
-      "ENV",
-      "ESMM",
-      "SoM",
-      "MSS Sec-B"
+      "CSY",
+      "DM Sec-A",
+      "ME",
+      "MMT Sec-A",
+      "SOM",
+      "WDI",
+      "Caps Sec-A"
     ]
   },
-  "pgp16vishwah@iimrohtak.ac.in": {
-    "name": "Rami Vishwa Hiteshbhai",
+  "pgp16manavg@iimrohtak.ac.in": {
+    "name": "Manav Gupta",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "ENV",
-      "ESMM",
-      "MSS Sec-A"
+      "CSY",
+      "DVM",
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "SOM",
+      "Caps Sec-D"
     ]
   },
-  "pgp16riyab@iimrohtak.ac.in": {
-    "name": "Riya Burman",
+  "pgp16sudharshanaap@iimrohtak.ac.in": {
+    "name": "P Sudharshanaa",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "SM",
-      "ENV",
-      "MSS Sec-A"
+      "CSY",
+      "DM Sec-A",
+      "MMT Sec-A",
+      "P&P",
+      "SOM",
+      "WDI",
+      "Caps Sec-C"
     ]
   },
-  "pgp16shikha@iimrohtak.ac.in": {
-    "name": "Shikha",
+  "pgp16rifas@iimrohtak.ac.in": {
+    "name": "Rifa Shereef",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "SM",
-      "ESMM",
-      "MSS Sec-A"
+      "CSY",
+      "HRA",
+      "ILM Sec-A",
+      "MAM",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
-  "pgp16riddhip@iimrohtak.ac.in": {
-    "name": "Riddhi Pal",
+  "pgp16rishabhg@iimrohtak.ac.in": {
+    "name": "Rishabh Grover",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "ESMM",
-      "SoM",
-      "MSS Sec-D"
+      "CSY",
+      "DM Sec-A",
+      "ITCM Sec-B",
+      "MAM",
+      "ME",
+      "SOM",
+      "Caps Sec-A"
     ]
   },
-  "pgp16swatip@iimrohtak.ac.in": {
-    "name": "Swati Prajapati",
+  "pgp16udaib@iimrohtak.ac.in": {
+    "name": "Udai Bairaria",
     "courses": [
-      "SNCM Sec-B",
-      "IMC",
-      "PBM Sec-A",
-      "SNAB",
-      "NPD",
-      "MSS Sec-D"
+      "CSY",
+      "HRA",
+      "ITCM Sec-A",
+      "MAM",
+      "ME",
+      "TATS",
+      "Caps Sec-B"
     ]
   },
-  "pgp16sweta@iimrohtak.ac.in": {
-    "name": "Sweta",
+  "pgp16srishtij@iimrohtak.ac.in": {
+    "name": "Srishti Jain",
     "courses": [
-      "SNCM Sec-B",
-      "IMC",
-      "PBM Sec-A",
-      "SM",
-      "NPD",
-      "MSS Sec-C"
+      "CSY",
+      "DM Sec-A",
+      "DVM",
+      "ME",
+      "SECS",
+      "SOM",
+      "Caps Sec-D"
     ]
   },
-  "pgp16sanafathima@iimrohtak.ac.in": {
-    "name": "Sana Fathima K M",
+  "pgp16unnatip@iimrohtak.ac.in": {
+    "name": "Unnati Gowardhan Patil",
     "courses": [
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "ENV",
-      "ESMM",
-      "TQMS Sec-A",
-      "MSS Sec-C"
+      "CSY",
+      "DM Sec-A",
+      "MMT Sec-B",
+      "SECS",
+      "Caps Sec-D"
     ]
   },
-  "pgp16dakshitab@iimrohtak.ac.in": {
-    "name": "Dakshita Bhanarkar",
+  "pgp16varsha@iimrohtak.ac.in": {
+    "name": "Varsha",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "ESMM",
-      "TQMS Sec-B",
-      "MSS Sec-C"
+      "CSY",
+      "HRA",
+      "ILM Sec-B",
+      "P&P",
+      "SECS",
+      "WDI",
+      "Caps Sec-D"
     ]
   },
   "pgp16yogitab@iimrohtak.ac.in": {
     "name": "Yogita Baishya",
     "courses": [
-      "SNCM Sec-B",
-      "SSM",
-      "PBM Sec-B",
-      "SoM",
-      "TQMS Sec-A",
-      "MSS Sec-D"
+      "CSY",
+      "ILM Sec-B",
+      "MMT Sec-B",
+      "RM",
+      "SOM",
+      "Caps Sec-D"
     ]
   },
-  "pgp16zillaw@iimrohtak.ac.in": {
-    "name": "Zilla Wilson",
+  "pgp16saumyav@iimrohtak.ac.in": {
+    "name": "saumya verma",
     "courses": [
-      "SNCM Sec-B",
-      "PBM Sec-A",
-      "ENV",
-      "ESMM",
-      "TQMS Sec-A",
-      "MSS Sec-C"
+      "CSY",
+      "ILM Sec-B",
+      "ME",
+      "P&P",
+      "RM",
+      "SOM",
+      "Caps Sec-C"
     ]
   },
-  "ipm04rishabhg@iimrohtak.ac.in": {
-    "name": "Rishabh Gupta",
+  "pgp16aadityat@iimrohtak.ac.in": {
+    "name": "Aaditya Thamman",
     "courses": [
-      "SSM",
-      "M & A",
-      "ESMM",
-      "MSD",
-      "MSS Sec-C"
+      "CSY",
+      "ILM Sec-B",
+      "MMT Sec-A",
+      "RM",
+      "SOM",
+      "Caps Sec-C"
     ]
   },
-  "ipm04sundars@iimrohtak.ac.in": {
-    "name": "Sundar Suman",
+  "ipm04estherhh@iimrohtak.ac.in": {
+    "name": "Esther Hatneikim Haokip",
     "courses": [
-      "SSM",
-      "SM",
-      "ESMM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-C"
+      "DM Sec-A",
+      "GFO",
+      "HRA",
+      "ITCM Sec-B",
+      "P&P",
+      "WDI",
+      "Caps Sec-C"
     ]
   },
-  "pgp16devvrat@iimrohtak.ac.in": {
-    "name": "Devvrat",
+  "pgp16shreyae@iimrohtak.ac.in": {
+    "name": "Shreya Prashansa Ekka",
     "courses": [
-      "SSM",
-      "IMC",
-      "PBM Sec-B",
-      "ESMM",
-      "MSD",
-      "MSS Sec-B"
+      "DM Sec-A",
+      "FOW",
+      "ITCM Sec-A",
+      "LD",
+      "MAM",
+      "P&P",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16manalr@iimrohtak.ac.in": {
+    "name": "Manal Raval",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "GFO",
+      "MAM",
+      "RM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16manishaa@iimrohtak.ac.in": {
+    "name": "Manisha Anand",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "HRA",
+      "MAM",
+      "MMT Sec-A",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16nehas@iimrohtak.ac.in": {
+    "name": "Neha Singh",
+    "courses": [
+      "DM Sec-A",
+      "LD",
+      "MMT Sec-A",
+      "RM",
+      "SOM",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16ridhik@iimrohtak.ac.in": {
+    "name": "Ridhi Kalshan",
+    "courses": [
+      "DM Sec-A",
+      "GFO",
+      "HRA",
+      "ITCM Sec-A",
+      "P&P",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16riyab@iimrohtak.ac.in": {
+    "name": "Riya Burman",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "HRA",
+      "LD",
+      "MITI",
+      "P&P",
+      "WDI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16shikha@iimrohtak.ac.in": {
+    "name": "Shikha",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "HRA",
+      "LD",
+      "MMT Sec-B",
+      "P&P",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16shrutik@iimrohtak.ac.in": {
+    "name": "Shruti Kumari",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "LD",
+      "MMT Sec-B",
+      "P&P",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16krishikad@iimrohtak.ac.in": {
+    "name": "Krishika Dagar",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "HRA",
+      "LD",
+      "MMT Sec-B",
+      "P&P",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16riddhip@iimrohtak.ac.in": {
+    "name": "Riddhi Pal",
+    "courses": [
+      "DM Sec-A",
+      "GFO",
+      "MAM",
+      "MITI",
+      "MMT Sec-B",
+      "P&P",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16sweta@iimrohtak.ac.in": {
+    "name": "Sweta",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "GFO",
+      "MAM",
+      "RM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16tanishac@iimrohtak.ac.in": {
+    "name": "Tanisha Choudhary",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "ITCM Sec-B",
+      "MAM",
+      "MITI",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16dakshitab@iimrohtak.ac.in": {
+    "name": "Dakshita Bhanarkar",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "MAM",
+      "MMT Sec-B",
+      "SECS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16aayakshc@iimrohtak.ac.in": {
+    "name": "Aayaksh Chadha",
+    "courses": [
+      "DM Sec-A",
+      "GFO",
+      "ITCM Sec-B",
+      "P&P",
+      "RM",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16kamalp@iimrohtak.ac.in": {
+    "name": "Kamal Pipersaniya",
+    "courses": [
+      "DM Sec-A",
+      "ME",
+      "OPC",
+      "PF",
+      "TATS",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16rahulpr@iimrohtak.ac.in": {
+    "name": "Rahul Prabhu",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "LD",
+      "MMT Sec-A",
+      "SF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16mosesi@iimrohtak.ac.in": {
+    "name": "Moses Inbuon",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "MMT Sec-A",
+      "OPC",
+      "P&P",
+      "SOM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16muhammadt@iimrohtak.ac.in": {
+    "name": "Muhammad Taha",
+    "courses": [
+      "DM Sec-A",
+      "DVM",
+      "LD",
+      "MMT Sec-A",
+      "P&P",
+      "SOM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16priyankas@iimrohtak.ac.in": {
+    "name": "Priyanka",
+    "courses": [
+      "DM Sec-A",
+      "FOW",
+      "HRA",
+      "MMT Sec-B",
+      "P&P",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04alfredph@iimrohtak.ac.in": {
+    "name": "Alfred Paogunlien Haokip",
+    "courses": [
+      "DM Sec-B",
+      "GFO",
+      "ITCM Sec-A",
+      "MITI",
+      "OPC",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04heets@iimrohtak.ac.in": {
+    "name": "Heet Sarvaiya",
+    "courses": [
+      "DM Sec-B",
+      "ITCM Sec-B",
+      "MAM",
+      "ME",
+      "PF",
+      "TATS",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04tanishaj@iimrohtak.ac.in": {
+    "name": "Tanisha Jawarkar",
+    "courses": [
+      "DM Sec-B",
+      "DVM",
+      "FOW",
+      "ITCM Sec-A",
+      "P&P",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04rudrakshps@iimrohtak.ac.in": {
+    "name": "Rudraksh Pratap Singh",
+    "courses": [
+      "DM Sec-B",
+      "MITI",
+      "MMT Sec-B",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp15ngarik@iimrohtak.ac.in": {
+    "name": "Ngari Kena",
+    "courses": [
+      "DM Sec-B",
+      "FOW",
+      "LD",
+      "MAM",
+      "MMT Sec-A",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16anshikaj@iimrohtak.ac.in": {
+    "name": "Anshika Jaiswal",
+    "courses": [
+      "DM Sec-B",
+      "LD",
+      "MAM",
+      "P&P",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16bazilm@iimrohtak.ac.in": {
+    "name": "Bazil Mehdi",
+    "courses": [
+      "DM Sec-B",
+      "DVM",
+      "FOW",
+      "GFO",
+      "MAM",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16bharatd@iimrohtak.ac.in": {
+    "name": "Bharat Didwania",
+    "courses": [
+      "DM Sec-B",
+      "FOW",
+      "MAM",
+      "MITI",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16bhargavit@iimrohtak.ac.in": {
+    "name": "Bhargavi Taparia",
+    "courses": [
+      "DM Sec-B",
+      "FOW",
+      "LD",
+      "MMT Sec-A",
+      "P&P",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16bhavnak@iimrohtak.ac.in": {
+    "name": "Bhavna Kapoor",
+    "courses": [
+      "DM Sec-B",
+      "FOW",
+      "LD",
+      "MMT Sec-A",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16bipashap@iimrohtak.ac.in": {
+    "name": "Bipasha Paul",
+    "courses": [
+      "DM Sec-B",
+      "DVM",
+      "ITCM Sec-B",
+      "OPC",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16praisy@iimrohtak.ac.in": {
+    "name": "Praisy",
+    "courses": [
+      "DM Sec-B",
+      "GFO",
+      "ITCM Sec-B",
+      "OPC",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16debosmitam@iimrohtak.ac.in": {
+    "name": "Debosmita Mallick",
+    "courses": [
+      "DM Sec-B",
+      "FOW",
+      "HRA",
+      "MAM",
+      "MMT Sec-A",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16divyaj@iimrohtak.ac.in": {
+    "name": "Divya Jyoti",
+    "courses": [
+      "DM Sec-B",
+      "DVM",
+      "FOW",
+      "GFO",
+      "LD",
+      "MAM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16nithyaa@iimrohtak.ac.in": {
+    "name": "Nithya Sree Addluri",
+    "courses": [
+      "DM Sec-B",
+      "GFO",
+      "HRA",
+      "ITCM Sec-A",
+      "MAM",
+      "ME",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16akritis@iimrohtak.ac.in": {
+    "name": "Akriti Singh",
+    "courses": [
+      "DM Sec-B",
+      "LD",
+      "ME",
+      "MMT Sec-A",
+      "P&P",
+      "RM",
+      "Caps Sec-A"
     ]
   },
   "pgp16nadiak@iimrohtak.ac.in": {
     "name": "Nadia Kalra",
     "courses": [
-      "SSM",
-      "IMC",
-      "PBM Sec-B",
-      "ESMM",
-      "SoM",
-      "MSS Sec-B"
+      "DM Sec-B",
+      "ITCM Sec-A",
+      "MAM",
+      "ME",
+      "OPC",
+      "SOM",
+      "Caps Sec-B"
     ]
   },
-  "pgp16shreyasa@iimrohtak.ac.in": {
-    "name": "Shreya Samantaray",
+  "pgp16hemanthr@iimrohtak.ac.in": {
+    "name": "Hemanth Rathod Rathlavath",
     "courses": [
-      "SSM",
-      "PBM Sec-B",
-      "ESMM",
-      "TQMS Sec-A",
-      "MSS Sec-A"
+      "DM Sec-B",
+      "GFO",
+      "MITI",
+      "OPC",
+      "Caps Sec-B"
     ]
   },
-  "pgp16ashwanis@iimrohtak.ac.in": {
-    "name": "Ashwani Kumar Singh",
+  "pgp16vishwah@iimrohtak.ac.in": {
+    "name": "Rami Vishwa Hiteshbhai",
     "courses": [
-      "IMC",
-      "PBM Sec-A",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-B"
+      "DM Sec-B",
+      "FOW",
+      "MITI",
+      "MMT Sec-A",
+      "P&P",
+      "SOM",
+      "Caps Sec-B"
     ]
   },
-  "pgp16varshinis@iimrohtak.ac.in": {
-    "name": "Varshini S",
+  "pgp16rashib@iimrohtak.ac.in": {
+    "name": "Rashi Bagde",
     "courses": [
-      "PBM Sec-A",
-      "M & A",
-      "SoM",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
+      "DM Sec-B",
+      "GFO",
+      "HRA",
+      "ITCM Sec-A",
+      "MAM",
+      "P&P",
+      "Caps Sec-A"
     ]
   },
-  "pgp16vaibhavm@iimrohtak.ac.in": {
-    "name": "Vaibhav Mittal",
+  "pgp16richab@iimrohtak.ac.in": {
+    "name": "Richa Boro",
     "courses": [
-      "PBM Sec-A",
-      "ENV",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
+      "DM Sec-B",
+      "HRA",
+      "LD",
+      "MMT Sec-B",
+      "RM",
+      "Caps Sec-B"
     ]
   },
-  "pgp16deepakk@iimrohtak.ac.in": {
-    "name": "Deepak Kalyani",
+  "ipm04kallemh@iimrohtak.ac.in": {
+    "name": "Kallem Harathi",
     "courses": [
-      "PBM Sec-A",
-      "SM",
-      "SoM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-B"
+      "DVM",
+      "GFO",
+      "ITCM Sec-B",
+      "OPC",
+      "SOM",
+      "Caps Sec-B"
     ]
   },
-  "pgp16saurabhs@iimrohtak.ac.in": {
-    "name": "Saurabh Sachdeva",
+  "ipm04pranavg@iimrohtak.ac.in": {
+    "name": "Pranav Gupta",
     "courses": [
-      "PBM Sec-B",
-      "ENV",
-      "ESMM",
-      "SoM",
-      "TQMS Sec-B",
-      "MSS Sec-D"
+      "DVM",
+      "GFO",
+      "ITCM Sec-A",
+      "PF",
+      "TATS",
+      "Caps Sec-B"
     ]
   },
-  "ipm04zeeshans@iimrohtak.ac.in": {
-    "name": "Zeeshan Siddiqui",
+  "ipm04rudranshc@iimrohtak.ac.in": {
+    "name": "Rudransh Chaurasia",
     "courses": [
-      "PBM Sec-B",
-      "SM",
-      "SNAB",
-      "TQMS Sec-A",
-      "MSS Sec-B"
+      "DVM",
+      "ITCM Sec-A",
+      "LD",
+      "ME",
+      "P&P",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16anushkag@iimrohtak.ac.in": {
+    "name": "Anushka Gehlot",
+    "courses": [
+      "DVM",
+      "ILM Sec-B",
+      "MAM",
+      "ME",
+      "MMT Sec-A",
+      "OPC",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16aswinkumarn@iimrohtak.ac.in": {
+    "name": "Aswinkumar Nattuvally",
+    "courses": [
+      "DVM",
+      "FOW",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "MAM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16aakashm@iimrohtak.ac.in": {
+    "name": "Aakash Malav",
+    "courses": [
+      "DVM",
+      "HRA",
+      "ILM Sec-A",
+      "ITCM Sec-A",
+      "OPC",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16ranup@iimrohtak.ac.in": {
+    "name": "Ranu Priya",
+    "courses": [
+      "DVM",
+      "HRA",
+      "MMT Sec-B",
+      "OPC",
+      "RM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16setuj@iimrohtak.ac.in": {
+    "name": "Setu Jain",
+    "courses": [
+      "DVM",
+      "GFO",
+      "ILM Sec-B",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "ipm04devanj@iimrohtak.ac.in": {
+    "name": "Deva Nanda J S",
+    "courses": [
+      "FOW",
+      "HRA",
+      "LD",
+      "MMT Sec-A",
+      "RM",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04kushagrak@iimrohtak.ac.in": {
+    "name": "Kushagra Kumar",
+    "courses": [
+      "FOW",
+      "MITI",
+      "MMT Sec-A",
+      "P&P",
+      "PF",
+      "RM",
+      "Caps Sec-B"
     ]
   },
   "ipm04harminm@iimrohtak.ac.in": {
     "name": "Harmin Mody",
     "courses": [
-      "SM",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-D"
+      "FOW",
+      "GFO",
+      "ITCM Sec-B",
+      "LD",
+      "MAM",
+      "Caps Sec-C"
     ]
   },
-  "ipm04sakthivs@iimrohtak.ac.in": {
-    "name": "Sakthi Vel S",
+  "ipm04harshs@iimrohtak.ac.in": {
+    "name": "Harsh Samvedi",
     "courses": [
-      "SM",
-      "ENV",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-B",
-      "MSS Sec-C"
+      "FOW",
+      "GFO",
+      "ITCM Sec-B",
+      "MAM",
+      "MITI",
+      "OPC",
+      "Caps Sec-D"
     ]
   },
-  "pgp16kalpanav@iimrohtak.ac.in": {
-    "name": "Kalpana Verma",
+  "ipm04sundars@iimrohtak.ac.in": {
+    "name": "Sundar Suman",
     "courses": [
-      "SM",
-      "SoM",
-      "NPD",
-      "MSD",
-      "MSS Sec-B"
+      "FOW",
+      "GFO",
+      "ILM Sec-B",
+      "MAM",
+      "MITI",
+      "OPC",
+      "Caps Sec-D"
     ]
   },
-  "pgp16chaudharim@iimrohtak.ac.in": {
-    "name": "Chaudhari Nareshkumar Mangaram",
+  "ipm04tanmays@iimrohtak.ac.in": {
+    "name": "Tanmay Sharma",
     "courses": [
-      "SM",
-      "ESMM",
-      "SNAB",
-      "MSD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
+      "FOW",
+      "GFO",
+      "ILM Sec-B",
+      "MITI",
+      "MMT Sec-B",
+      "P&P",
+      "Caps Sec-D"
     ]
   },
-  "pgp16subhashs@iimrohtak.ac.in": {
-    "name": "Subhash Sourav",
+  "ipm04vatsalm@iimrohtak.ac.in": {
+    "name": "Vatsal Mishra",
     "courses": [
-      "SNAB",
-      "NPD",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
-    ]
-  },
-  "pgp16079@iimrohtak.ac.in": {
-    "name": "Dr. Abhishek Yadav",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16053@iimrohtak.ac.in": {
-    "name": "Dr. Amit Pandey",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16241@iimrohtak.ac.in": {
-    "name": "Dr. Anand Kumar Mishra",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16015@iimrohtak.ac.in": {
-    "name": "Dr. Ankit Kesharwani",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16245@iimrohtak.ac.in": {
-    "name": "Dr. Ankit Kesharwani",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16013@iimrohtak.ac.in": {
-    "name": "Dr. Anurag Kulshrestha",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16040@iimrohtak.ac.in": {
-    "name": "Dr. Anurag Kulshrestha",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16161@iimrohtak.ac.in": {
-    "name": "Dr. Anurag Kulshrestha",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16094@iimrohtak.ac.in": {
-    "name": "Dr. Anurag Tiwari",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04152@iimrohtak.ac.in": {
-    "name": "Dr. Anurag Tiwari",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16250@iimrohtak.ac.in": {
-    "name": "Dr. Anurag Tiwari",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16028@iimrohtak.ac.in": {
-    "name": "Dr. Ashwani Kumar",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04123@iimrohtak.ac.in": {
-    "name": "Dr. Ashwani Kumar",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16093@iimrohtak.ac.in": {
-    "name": "Dr. C.P. Garg",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16183@iimrohtak.ac.in": {
-    "name": "Dr. C.P. Garg",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16131@iimrohtak.ac.in": {
-    "name": "Dr Deepali Dhingra",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16177@iimrohtak.ac.in": {
-    "name": "Dr Deepali Dhingra",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04117@iimrohtak.ac.in": {
-    "name": "Dr Deepali Dhingra",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16108@iimrohtak.ac.in": {
-    "name": "Dr Harmanjit Singh",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16170@iimrohtak.ac.in": {
-    "name": "Dr Harmanjit Singh",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04089@iimrohtak.ac.in": {
-    "name": "Dr. Lubna Rashid Malik",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04082@iimrohtak.ac.in": {
-    "name": "Dr. Lubna Rashid Malik",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16002@iimrohtak.ac.in": {
-    "name": "Dr. Madhurima Mishra",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16189@iimrohtak.ac.in": {
-    "name": "Dr. Madhurima Mishra",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16111@iimrohtak.ac.in": {
-    "name": "Dr. Madhurima Mishra",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16129@iimrohtak.ac.in": {
-    "name": "Dr. Mihir Kushwah",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16263@iimrohtak.ac.in": {
-    "name": "Prof. Peeyush Pandey",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16056@iimrohtak.ac.in": {
-    "name": "Prof. Peeyush Pandey",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16149@iimrohtak.ac.in": {
-    "name": "Prof. Peeyush Pandey",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16171@iimrohtak.ac.in": {
-    "name": "Dr. Piyali Majumder",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16130@iimrohtak.ac.in": {
-    "name": "Dr. Piyali Majumder",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16090@iimrohtak.ac.in": {
-    "name": "Dr. Pranav Dharmani",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16036@iimrohtak.ac.in": {
-    "name": "Dr Rama Shankar Yadav",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16194@iimrohtak.ac.in": {
-    "name": "Dr Rama Shankar Yadav",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16072@iimrohtak.ac.in": {
-    "name": "Dr. Rubina Chakma",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16137@iimrohtak.ac.in": {
-    "name": "Dr. Rubina Chakma",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16043@iimrohtak.ac.in": {
-    "name": "Dr. Sarit Biswas",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04023@iimrohtak.ac.in": {
-    "name": "Dr. Sarit Biswas",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16027@iimrohtak.ac.in": {
-    "name": "Dr. Sarit Biswas",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04029@iimrohtak.ac.in": {
-    "name": "Dr. Shatrughan Yadav",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16100@iimrohtak.ac.in": {
-    "name": "Dr. Shatrughan Yadav",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16186@iimrohtak.ac.in": {
-    "name": "Dr. Shatrughan Yadav",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16049@iimrohtak.ac.in": {
-    "name": "Dr. Shweta Bahl",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16001@iimrohtak.ac.in": {
-    "name": "Dr. Shweta Bahl",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16257@iimrohtak.ac.in": {
-    "name": "Dr. Surbhi Verma",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16047@iimrohtak.ac.in": {
-    "name": "Dr. Surbhi Verma",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "ipm04018@iimrohtak.ac.in": {
-    "name": "Dr. Surbhi Verma",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16168@iimrohtak.ac.in": {
-    "name": "Dr Ujjwal Nag",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16208@iimrohtak.ac.in": {
-    "name": "Dr. Ujjawal Sawarn",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16118@iimrohtak.ac.in": {
-    "name": "Dr. Ujjawal Sawarn",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16115@iimrohtak.ac.in": {
-    "name": "Dr. Ujjawal Sawarn",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16246@iimrohtak.ac.in": {
-    "name": "Dr. Vaneet Bhatia",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16141@iimrohtak.ac.in": {
-    "name": "Dr. Vaneet Bhatia",
-    "courses": [
-      "Project Course"
-    ]
-  },
-  "pgp16264@iimrohtak.ac.in": {
-    "name": "Prof Praveen Ranjan Srivastava",
-    "courses": [
-      "Project Course"
+      "FOW",
+      "GFO",
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "LD",
+      "P&P",
+      "Caps Sec-C"
     ]
   },
   "ipm04yash@iimrohtak.ac.in": {
     "name": "Yash",
     "courses": [
-      "B2B",
-      "BA Sec-B",
-      "DBM",
-      "IBS",
-      "MBPET",
-      "PWMP",
-      "GBS Sec-C",
-      "CW Sec-C"
+      "FOW",
+      "GFO",
+      "ITCM Sec-B",
+      "MAM",
+      "MITI",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp15khushis@iimrohtak.ac.in": {
+    "name": "Khushi Sharma",
+    "courses": [
+      "FOW",
+      "ILM Sec-A",
+      "MITI",
+      "MMT Sec-A",
+      "P&P",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp15nishitac@iimrohtak.ac.in": {
+    "name": "Nishita Chaudhary",
+    "courses": [
+      "FOW",
+      "ILM Sec-B",
+      "LD",
+      "MITI",
+      "P&P",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp15sonalb@iimrohtak.ac.in": {
+    "name": "Sonal Avinash Bhuyar",
+    "courses": [
+      "FOW",
+      "GFO",
+      "ILM Sec-B",
+      "MMT Sec-B",
+      "P&P",
+      "RM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16ayushiv@iimrohtak.ac.in": {
+    "name": "Ayushi Verma",
+    "courses": [
+      "FOW",
+      "ILM Sec-B",
+      "LD",
+      "P&P",
+      "RM",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16ayushg@iimrohtak.ac.in": {
+    "name": "Ayush Garg",
+    "courses": [
+      "FOW",
+      "HRA",
+      "ILM Sec-A",
+      "MAM",
+      "OPC",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16deepikac@iimrohtak.ac.in": {
+    "name": "Chorotiya Deepika Kanhaiyalal",
+    "courses": [
+      "FOW",
+      "ILM Sec-B",
+      "LD",
+      "MITI",
+      "SECS",
+      "WDI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16hardika@iimrohtak.ac.in": {
+    "name": "Hardik Agarwal",
+    "courses": [
+      "FOW",
+      "MITI",
+      "OPC",
+      "SF",
+      "TATS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16jyotsnam@iimrohtak.ac.in": {
+    "name": "Jyotsna Mishra",
+    "courses": [
+      "FOW",
+      "ILM Sec-A",
+      "MITI",
+      "MMT Sec-A",
+      "P&P",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16kalpanav@iimrohtak.ac.in": {
+    "name": "Kalpana Verma",
+    "courses": [
+      "FOW",
+      "ILM Sec-B",
+      "MITI",
+      "MMT Sec-A",
+      "P&P",
+      "RM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16chaudharim@iimrohtak.ac.in": {
+    "name": "Chaudhari Nareshkumar Mangaram",
+    "courses": [
+      "FOW",
+      "ILM Sec-B",
+      "MAM",
+      "MITI",
+      "OPC",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16sezals@iimrohtak.ac.in": {
+    "name": "Sezal Sharma",
+    "courses": [
+      "FOW",
+      "GFO",
+      "HRA",
+      "ITCM Sec-A",
+      "P&P",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16vatsalg@iimrohtak.ac.in": {
+    "name": "Vatsal Gupta",
+    "courses": [
+      "FOW",
+      "LD",
+      "PF",
+      "TATS",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16preranap@iimrohtak.ac.in": {
+    "name": "Prerana Priyadarshini",
+    "courses": [
+      "FOW",
+      "ILM Sec-B",
+      "ITCM Sec-A",
+      "LD",
+      "SECS",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16khyatik@iimrohtak.ac.in": {
+    "name": "Khyati Kuthare",
+    "courses": [
+      "FOW",
+      "LD",
+      "MITI",
+      "MMT Sec-B",
+      "SECS",
+      "WDI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16shreyasa@iimrohtak.ac.in": {
+    "name": "Shreya Samantaray",
+    "courses": [
+      "FOW",
+      "ILM Sec-A",
+      "LD",
+      "MAM",
+      "MMT Sec-B",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16shreyas@iimrohtak.ac.in": {
+    "name": "Shreya Sarkar",
+    "courses": [
+      "FOW",
+      "ILM Sec-B",
+      "MITI",
+      "OPC",
+      "P&P",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04girisha@iimrohtak.ac.in": {
+    "name": "Girisha",
+    "courses": [
+      "GFO",
+      "HRA",
+      "ITCM Sec-B",
+      "LD",
+      "MAM",
+      "SF",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04palaky@iimrohtak.ac.in": {
+    "name": "Palak Yadav",
+    "courses": [
+      "GFO",
+      "ILM Sec-A",
+      "LD",
+      "MAM",
+      "ME",
+      "MMT Sec-A",
+      "Caps Sec-A"
+    ]
+  },
+  "ipm04pranjals@iimrohtak.ac.in": {
+    "name": "Pranjal Srivastava",
+    "courses": [
+      "GFO",
+      "ITCM Sec-B",
+      "MITI",
+      "OPC",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04ritikak@iimrohtak.ac.in": {
+    "name": "Ritika Kanojiya",
+    "courses": [
+      "GFO",
+      "ILM Sec-A",
+      "LD",
+      "MAM",
+      "ME",
+      "MMT Sec-B",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16devvrat@iimrohtak.ac.in": {
+    "name": "Devvrat",
+    "courses": [
+      "GFO",
+      "HRA",
+      "ILM Sec-B",
+      "ITCM Sec-A",
+      "OPC",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16harshg@iimrohtak.ac.in": {
+    "name": "Harsh Goyal",
+    "courses": [
+      "GFO",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "OPC",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16deepc@iimrohtak.ac.in": {
+    "name": "Chaudhary Deep Bhikhubhai",
+    "courses": [
+      "GFO",
+      "ITCM Sec-A",
+      "MITI",
+      "OPC",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16monalk@iimrohtak.ac.in": {
+    "name": "Monal Kala",
+    "courses": [
+      "GFO",
+      "ILM Sec-B",
+      "ITCM Sec-A",
+      "LD",
+      "P&P",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16palaka@iimrohtak.ac.in": {
+    "name": "Palak Agrawal",
+    "courses": [
+      "GFO",
+      "ITCM Sec-B",
+      "LD",
+      "MAM",
+      "ME",
+      "MITI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16madhumitha@iimrohtak.ac.in": {
+    "name": "Madhumitha",
+    "courses": [
+      "HRA",
+      "ILM Sec-A",
+      "ITCM Sec-B",
+      "LD",
+      "ME",
+      "P&P",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16yugantarv@iimrohtak.ac.in": {
+    "name": "Yugantar Vyas",
+    "courses": [
+      "HRA",
+      "ITCM Sec-B",
+      "SECS",
+      "SF",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16drishtis@iimrohtak.ac.in": {
+    "name": "Drishti Singh",
+    "courses": [
+      "HRA",
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "ME",
+      "SECS",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16mumukshan@iimrohtak.ac.in": {
+    "name": "Mumuksha Nagotia",
+    "courses": [
+      "HRA",
+      "ILM Sec-B",
+      "LD",
+      "MITI",
+      "SECS",
+      "Caps Sec-D"
+    ]
+  },
+  "ipm04dikshar@iimrohtak.ac.in": {
+    "name": "Diksha Raj",
+    "courses": [
+      "ILM Sec-A",
+      "LD",
+      "MAM",
+      "ME",
+      "MMT Sec-B",
+      "RM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16achrajm@iimrohtak.ac.in": {
+    "name": "Achraj Mishra",
+    "courses": [
+      "ILM Sec-A",
+      "LD",
+      "MMT Sec-A",
+      "SECS",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16priyas@iimrohtak.ac.in": {
+    "name": "Priya Singh",
+    "courses": [
+      "ILM Sec-A",
+      "LD",
+      "MITI",
+      "MMT Sec-A",
+      "SECS",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16anchitg@iimrohtak.ac.in": {
+    "name": "Anchit Gupta",
+    "courses": [
+      "ILM Sec-A",
+      "MAM",
+      "OPC",
+      "P&P",
+      "RM",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16karnikad@iimrohtak.ac.in": {
+    "name": "Karnika Dungrakoti",
+    "courses": [
+      "ILM Sec-A",
+      "MITI",
+      "OPC",
+      "SECS",
+      "SOM",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16hetakship@iimrohtak.ac.in": {
+    "name": "Patel Hetakshi Kishorbhai",
+    "courses": [
+      "ILM Sec-A",
+      "LD",
+      "MMT Sec-A",
+      "PF",
+      "RM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16deepakk@iimrohtak.ac.in": {
+    "name": "Deepak Kalyani",
+    "courses": [
+      "ILM Sec-A",
+      "MITI",
+      "MMT Sec-B",
+      "OPC",
+      "PF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16adityag@iimrohtak.ac.in": {
+    "name": "Aditya Gupta",
+    "courses": [
+      "ILM Sec-A",
+      "MAM",
+      "MMT Sec-A",
+      "P&P",
+      "RM",
+      "SOM",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16vaishnavim@iimrohtak.ac.in": {
+    "name": "M Vaishnavi",
+    "courses": [
+      "ILM Sec-A",
+      "MAM",
+      "ME",
+      "MITI",
+      "SOM",
+      "TATS",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16prachik@iimrohtak.ac.in": {
+    "name": "Prachi Kumari",
+    "courses": [
+      "ILM Sec-A",
+      "OPC",
+      "PF",
+      "TATS",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16palakk@iimrohtak.ac.in": {
+    "name": "Palak Atul Karwatkar",
+    "courses": [
+      "ILM Sec-A",
+      "ITCM Sec-A",
+      "LD",
+      "RM",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16ammus@iimrohtak.ac.in": {
+    "name": "Ammu S",
+    "courses": [
+      "ILM Sec-B",
+      "LD",
+      "ME",
+      "MMT Sec-A",
+      "SECS",
+      "WDI",
+      "Caps Sec-A"
+    ]
+  },
+  "pgp16amritac@iimrohtak.ac.in": {
+    "name": "Amrita Choudhary",
+    "courses": [
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "LD",
+      "SECS",
+      "SF",
+      "WDI",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16shreyap@iimrohtak.ac.in": {
+    "name": "Shreya Prasad",
+    "courses": [
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "LD",
+      "MITI",
+      "SF",
+      "WDI",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16prachis@iimrohtak.ac.in": {
+    "name": "Singhaniya Prachi Mukeshkumar",
+    "courses": [
+      "ILM Sec-B",
+      "LD",
+      "ME",
+      "MMT Sec-B",
+      "P&P",
+      "SOM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16sagars@iimrohtak.ac.in": {
+    "name": "Solanki Sagar Dhanjibhai",
+    "courses": [
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "MITI",
+      "SF",
+      "SOM",
+      "WDI",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16vineetd@iimrohtak.ac.in": {
+    "name": "Vineet Dudeja",
+    "courses": [
+      "ILM Sec-B",
+      "ITCM Sec-B",
+      "OPC",
+      "PF",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16shivanga@iimrohtak.ac.in": {
+    "name": "Shivang Agrawal",
+    "courses": [
+      "ILM Sec-B",
+      "LD",
+      "ME",
+      "MMT Sec-B",
+      "P&P",
+      "RM",
+      "Caps Sec-C"
+    ]
+  },
+  "pgp16divyanshid@iimrohtak.ac.in": {
+    "name": "Divyanshi Dongre",
+    "courses": [
+      "ITCM Sec-A",
+      "ME",
+      "MITI",
+      "SECS",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16sahilb@iimrohtak.ac.in": {
+    "name": "Sahil Bhalla",
+    "courses": [
+      "LD",
+      "ME",
+      "MITI",
+      "MMT Sec-A",
+      "RM",
+      "SF",
+      "Caps Sec-B"
+    ]
+  },
+  "pgp16saisoumyas@iimrohtak.ac.in": {
+    "name": "Saisoumya Sahu",
+    "courses": [
+      "LD",
+      "MAM",
+      "MITI",
+      "MMT Sec-B",
+      "RM",
+      "Caps Sec-D"
+    ]
+  },
+  "pgp16ekanshk@iimrohtak.ac.in": {
+    "name": "Ekansh Khandelwal",
+    "courses": [
+      "MITI",
+      "MMT Sec-B",
+      "PF",
+      "TATS",
+      "Caps Sec-B"
     ]
   }
 }

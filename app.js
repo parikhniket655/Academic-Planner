@@ -87,198 +87,144 @@ const SUPABASE_URL = "https://frnyuuywkteqiyinlrmp.supabase.co";  // Paste your 
 const SUPABASE_KEY = "sb_publishable_dfysjA_5CU1AmweExgrmiA_FD0AS34o";  // Paste your Supabase Anon/Public Key here
 
 // Term Configuration
-const TERM_START_DATE = new Date("2026-09-12"); // Academic Term Start Date
+const TERM_START_DATE = new Date("2026-12-14"); // Academic Term VI Start Date
 
-// Mock Subject Names
+// Official Term VI Subject Names (PGP 16)
 const COURSE_NAMES = {
-  "BA": "Business Analytics",
-  "AIDMD": "AI-Driven Marketing Decision Making",
-  "GBS": "Global Business Simulation",
-  "B2B": "B2B Marketing",
-  "CW": "Communication Workshop",
-  "CV": "Corporate Valuation",
-  "IBS": "International Business Strategies",
-  "PFM": "Python for Managers",
-  "DBM": "Database Management",
-  "AIDMD Sec-A": "AI-Driven Marketing Sec A",
-  "BA Sec-A": "Business Analytics Sec A",
-  "BA Sec-B": "Business Analytics Sec B",
-  "CV Sec-A": "Corporate Valuation Sec A",
-  "CV Sec-B": "Corporate Valuation Sec B",
-  "GBS Sec-B": "Global Business Simulation Sec B",
-  "CW Sec-B": "Communication Workshop Sec B",
-
-  // Term V Official Subjects
-  "GSEC": "Growth Strategies for E-Commerce",
-  "CSY": "Cyber Security",
-  "AAB": "Agentic AI for Business (AAB)",
-  "IT": "International Trade",
-  "FIS": "Fixed Income Securities",
-  "FORM": "Futures, Options & Risk Management",
-  "MBFM": "Money, Banking, and Financial Markets",
-  "IB": "Investment Banking",
-  "PFWM": "Personal Finance & Wealth Management",
-  "TM": "Talent Management",
-  "SNCM": "Strategies for Negotiation & Conflict Management",
-  "SNCM Sec-A": "Strategies for Negotiation & Conflict Management Sec-A",
-  "SNCM Sec-B": "Strategies for Negotiation & Conflict Management Sec-B",
-  "SSM": "Strategic Storytelling for Managers",
-  "MSS": "Markstrat Simulations (Core)",
-  "MSS Sec-A": "Markstrat Simulations (Core) Sec-A",
-  "MSS Sec-B": "Markstrat Simulations (Core) Sec-B",
-  "MSS Sec-C": "Markstrat Simulations (Core) Sec-C",
-  "MSS Sec-D": "Markstrat Simulations (Core) Sec-D",
-  "IMC": "Integrated Marketing Communication",
-  "PBM": "Product & Brand Management",
-  "PBM Sec-A": "Product & Brand Management Sec-A",
-  "PBM Sec-B": "Product & Brand Management Sec-B",
-  "SM": "Service Marketing",
-  "M&A": "Mergers and Acquisitions",
-  "M & A": "Mergers and Acquisitions",
-  "ENV": "Entrepreneurship and New Ventures",
-  "ESMM": "Entertainment, Sports and Media Marketing",
-  "SoM": "Social Marketing",
-  "SNAB": "Strategies for New Age Businesses",
-  "NPD": "New Product Development",
-  "MSD": "Manufacturing System Design",
-  "TQMS": "Total Quality Management & Six Sigma",
-  "TQMS Sec-A": "Total Quality Management & Six Sigma Sec-A",
-  "TQMS Sec-B": "Total Quality Management & Six Sigma Sec-B",
+  "ACFC": "Applied Corporate Finance and Professional Communication",
+  "AIBL": "AI for Business Leaders",
+  "AI": "AI for Business Leaders",
+  "BeF": "Behavioural Finance",
+  "CGSR": "Corporate Governance & Social Responsibility",
+  "CSY": "Competitive Strategy",
+  "DM": "Digital Marketing",
+  "DM Sec-A": "Digital Marketing Sec-A",
+  "DM Sec-B": "Digital Marketing Sec-B",
+  "DVM": "Data Visualization for Managers",
+  "FOW": "Future of Work",
+  "GFO": "Gamification for Organizations",
+  "HRA": "HR Analytics",
+  "ILM": "International Logistics Management",
+  "ILM Sec-A": "International Logistics Management Sec-A",
+  "ILM Sec-B": "International Logistics Management Sec-B",
+  "ITCM": "IT Consulting Management",
+  "ITCM Sec-A": "IT Consulting Management Sec-A",
+  "ITCM Sec-B": "IT Consulting Management Sec-B",
+  "LD": "Leadership Development",
+  "MAM": "Marketing Analytics and Metrics",
+  "ME": "Marketing Ethics",
+  "MITI": "Managing International Trade, Industrial Policy, and Investment in Emerging Economies",
+  "MITI+": "Managing International Trade, Industrial Policy, and Investment in Emerging Economies",
+  "MMT": "Making and Managing Teams",
+  "MMT Sec-A": "Making and Managing Teams Sec-A",
+  "MMT Sec-B": "Making and Managing Teams Sec-B",
+  "OPC": "Operation Planning and Control",
+  "P&P": "Power & Politics",
+  "PF": "Project Finance",
+  "RM": "Rural Marketing",
+  "SECS": "Sharing Economy and Circular Supply Chain",
+  "SF": "Sustainable Finance",
+  "SOM": "Service Operation Management",
+  "TATS": "Technical Analysis for Trading Strategies - Using TradingView",
+  "WDI": "Workforce Diversity and Inclusion",
+  "Caps": "Capstone Simulation (Core)",
+  "Caps Sec-A": "Capstone Simulation (Core) Sec-A",
+  "Caps Sec-B": "Capstone Simulation (Core) Sec-B",
+  "Caps Sec-C": "Capstone Simulation (Core) Sec-C",
+  "Caps Sec-D": "Capstone Simulation (Core) Sec-D",
   "Project Course": "Project Course"
 };
 
-// Course Credit Weights (matches 6.5 credits for 9 scheduled courses in screenshot)
+// Official Term VI Course Credit Weights
 const COURSE_CREDITS = {
-  "BA": 1.0,
-  "BA Sec-A": 1.0,
-  "BA Sec-B": 1.0,
-  "AIDMD": 1.0,
-  "GBS": 1.0,
-  "GBS Sec-A": 1.0,
-  "GBS Sec-B": 1.0,
-  "GBS Sec-C": 1.0,
-  "GBS Sec-D": 1.0,
-  "B2B": 1.0,
-  "CW": 0.0,
-  "CW Sec-A": 0.0,
-  "CW Sec-B": 0.0,
-  "CW Sec-C": 0.0,
-  "CW Sec-D": 0.0,
-  "CV": 1.0,
-  "CV Sec-A": 1.0,
-  "CV Sec-B": 1.0,
-  "IBS": 1.0,
-  "PFM": 0.5,
-  "DBM": 1.0,
-  "FM": 0.75,
-  "FSA": 1.0,
-  "GFMG": 0.5,
-  "IMDM": 1.0,
-
-  // Term V Official Credits Table
-  "GSEC": 1.0,
-  "CSY": 0.5,
-  "AAB": 1.0,
-  "IT": 0.5,
-  "FIS": 1.0,
-  "FORM": 1.0,
-  "MBFM": 1.0,
-  "IB": 1.0,
-  "PFWM": 1.0,
-  "TM": 1.0,
-  "SNCM": 1.0,
-  "SNCM Sec-A": 1.0,
-  "SNCM Sec-B": 1.0,
-  "SSM": 1.0,
-  "MSS": 1.0,
-  "MSS Sec-A": 1.0,
-  "MSS Sec-B": 1.0,
-  "MSS Sec-C": 1.0,
-  "MSS Sec-D": 1.0,
-  "IMC": 1.0,
-  "PBM": 1.0,
-  "PBM Sec-A": 1.0,
-  "PBM Sec-B": 1.0,
-  "SM": 1.0,
-  "M & A": 1.0,
-  "M&A": 1.0,
-  "ENV": 1.0,
-  "ESMM": 1.0,
-  "SoM": 1.0,
-  "SNAB": 1.0,
-  "NPD": 1.0,
-  "MSD": 1.0,
-  "TQMS": 1.0,
-  "TQMS Sec-A": 1.0,
-  "TQMS Sec-B": 1.0,
+  "ACFC": 0.5,
+  "AIBL": 1.0,
+  "AI": 1.0,
+  "BeF": 1.0,
+  "CGSR": 1.0,
+  "CSY": 1.0,
+  "DM": 1.0,
+  "DM Sec-A": 1.0,
+  "DM Sec-B": 1.0,
+  "DVM": 1.0,
+  "FOW": 0.5,
+  "GFO": 1.0,
+  "HRA": 1.0,
+  "ILM": 1.0,
+  "ILM Sec-A": 1.0,
+  "ILM Sec-B": 1.0,
+  "ITCM": 1.0,
+  "ITCM Sec-A": 1.0,
+  "ITCM Sec-B": 1.0,
+  "LD": 1.0,
+  "MAM": 0.5,
+  "ME": 0.5,
+  "MITI": 1.0,
+  "MITI+": 1.0,
+  "MMT": 1.0,
+  "MMT Sec-A": 1.0,
+  "MMT Sec-B": 1.0,
+  "OPC": 1.0,
+  "P&P": 0.5,
+  "PF": 1.0,
+  "RM": 1.0,
+  "SECS": 1.0,
+  "SF": 0.5,
+  "SOM": 1.0,
+  "TATS": 1.0,
+  "WDI": 0.5,
+  "Caps": 1.0,
+  "Caps Sec-A": 1.0,
+  "Caps Sec-B": 1.0,
+  "Caps Sec-C": 1.0,
+  "Caps Sec-D": 1.0,
   "Project Course": 1.0
 };
 
-// Course Total Scheduled Sessions count in syllabus
+// Official Term VI Scheduled Sessions count in syllabus (1.0 cr = 20, 0.5 cr = 10)
 const COURSE_TOTAL_SESSIONS = {
-  "BA": 20,
-  "BA Sec-A": 20,
-  "BA Sec-B": 20,
-  "AIDMD": 20,
-  "GBS": 20,
-  "GBS Sec-A": 20,
-  "GBS Sec-B": 20,
-  "GBS Sec-C": 20,
-  "GBS Sec-D": 20,
-  "B2B": 20,
-  "CW": 7,
-  "CW Sec-A": 7,
-  "CW Sec-B": 7,
-  "CW Sec-C": 7,
-  "CW Sec-D": 7,
-  "CV": 20,
-  "CV Sec-A": 20,
-  "CV Sec-B": 20,
-  "IBS": 20,
-  "PFM": 10,
-  "DBM": 20,
-  "FM": 14,
-  "FSA": 20,
-  "GFMG": 10,
-  "IMDM": 20,
-
-  // Term V Total Sessions
-  "CSY": 10,
-  "IT": 10,
-  "FORM": 20,
-  "PBM": 20,
-  "PBM Sec-A": 20,
-  "PBM Sec-B": 20,
-  "SNAB": 20,
-  "TQMS": 20,
-  "TQMS Sec-A": 20,
-  "TQMS Sec-B": 20,
-  "MSS": 20,
-  "MSS Sec-A": 20,
-  "MSS Sec-B": 20,
-  "MSS Sec-C": 20,
-  "MSS Sec-D": 20,
-  "GSEC": 20,
-  "FIS": 20,
-  "IB": 20,
-  "SNCM": 20,
-  "SNCM Sec-A": 20,
-  "SNCM Sec-B": 20,
-  "AAB": 20,
-  "PFWM": 20,
-  "Project Course": 20,
-  "MBFM": 20,
-  "SM": 20,
-  "MSD": 20,
-  "NPD": 20,
-  "SoM": 20,
-  "IMC": 20,
-  "SSM": 20,
-  "ESMM": 20,
-  "TM": 20,
-  "M&A": 20,
-  "M & A": 20,
-  "ENV": 20
+  "ACFC": 10,
+  "AIBL": 20,
+  "AI": 20,
+  "BeF": 20,
+  "CGSR": 20,
+  "CSY": 20,
+  "DM": 20,
+  "DM Sec-A": 20,
+  "DM Sec-B": 20,
+  "DVM": 20,
+  "FOW": 10,
+  "GFO": 20,
+  "HRA": 20,
+  "ILM": 20,
+  "ILM Sec-A": 20,
+  "ILM Sec-B": 20,
+  "ITCM": 20,
+  "ITCM Sec-A": 20,
+  "ITCM Sec-B": 20,
+  "LD": 20,
+  "MAM": 10,
+  "ME": 10,
+  "MITI": 20,
+  "MITI+": 20,
+  "MMT": 20,
+  "MMT Sec-A": 20,
+  "MMT Sec-B": 20,
+  "OPC": 20,
+  "P&P": 10,
+  "PF": 20,
+  "RM": 20,
+  "SECS": 20,
+  "SF": 10,
+  "SOM": 20,
+  "TATS": 20,
+  "WDI": 10,
+  "Caps": 20,
+  "Caps Sec-A": 20,
+  "Caps Sec-B": 20,
+  "Caps Sec-C": 20,
+  "Caps Sec-D": 20,
+  "Project Course": 20
 };
 
 function getCourseCredits(courseId) {
@@ -307,86 +253,67 @@ function getCourseTotalSessions(courseId, fallbackVal) {
 }
 
 const COURSE_FACULTY_MAP = {
-  "GSEC": "Dr. Ashwani Kumar",
-  "CSY": "Dr. Ankit Chaudhary",
-  "AAB": "Dr. Anurag Kulshrestha",
-  "IT": "Dr. Deepabali Bhattacharjee",
-  "FIS": "Dr. Amit Pandey",
-  "FORM": "Dr. Ujjwal Sawarn",
-  "MBFM": "Dr. Charan Singh",
-  "IB": "Dr. Vaneet Bhatia",
-  "PFWM": "Dr Surbhi Verma",
-  "TM": "Dr. Lubna Rashid Malik",
-  "SNCM": "Dr. Madhurima Mishra",
-  "SNCM Sec-A": "Dr. Madhurima Mishra",
-  "SNCM Sec-B": "Dr. Madhurima Mishra",
-  "SSM": "Prof. Koustab Ghosh",
-  "MSS": "Dr. Abhishek Yadav",
-  "MSS Sec-A": "Dr. Abhishek Yadav",
-  "MSS Sec-B": "Dr. Archit V. Tapar",
-  "MSS Sec-C": "Dr. Harmanjit Singh",
-  "MSS Sec-D": "Dr. Abhishek Yadav",
-  "IMC": "Dr. Garima Ranga",
-  "PBM": "Dr. Archit V. Tapar",
-  "PBM Sec-A": "Dr. Archit V. Tapar",
-  "PBM Sec-B": "Dr. Harmanjit Singh",
-  "SM": "Dr. Harmanjit Singh",
-  "M&A": "Dr. Deepali Dhingra",
-  "M & A": "Dr. Deepali Dhingra",
-  "ENV": "Dr. Rubina Chakma",
-  "ESMM": "Dr. Abhishek Yadav",
-  "SoM": "Dr. Mihir Kushwah",
-  "SNAB": "Dr. Pranav Dharmani",
-  "NPD": "Dr. Anurag Tiwari",
-  "MSD": "Dr. Anurag Tiwari",
-  "TQMS": "Dr. C.P. Garg",
-  "TQMS Sec-A": "Dr. C.P. Garg",
-  "TQMS Sec-B": "Dr. C.P. Garg"
+  "ITCM": "Dr. Ayushi Agarwal",
+  "ITCM Sec-A": "Dr. Ayushi Agarwal",
+  "ITCM Sec-B": "Dr. Ayushi Agarwal",
+  "DVM": "Dr. Sumeet Sharma",
+  "GFO": "Visiting Faculty (GFO)",
+  "AIBL": "Dr. Sumeet Sharma",
+  "AI": "Dr. Sumeet Sharma",
+  "MITI": "Dr. Rupika Khanna",
+  "MITI+": "Dr. Rupika Khanna",
+  "BeF": "Dr. Amit Pandey",
+  "PF": "Dr. Anamika Rana",
+  "SF": "Dr Surbhi Verma",
+  "TATS": "Dr Anand Kumar Mishra",
+  "ACFC": "Kyle S. Wells",
+  "HRA": "Dr. Rama Shankar Yadav",
+  "LD": "Dr. Lubna Rashid Malik",
+  "P&P": "Dr. Madhurima Mishra",
+  "MMT": "Dr. Shatrughan Yadav",
+  "MMT Sec-A": "Dr. Shatrughan Yadav",
+  "MMT Sec-B": "Dr. Shatrughan Yadav",
+  "WDI": "Dr. Lubna Rashid Malik",
+  "FOW": "Prof. Koustab Ghosh",
+  "Caps": "Dr. Harmanjit Singh",
+  "Caps Sec-A": "Dr. Harmanjit Singh",
+  "Caps Sec-B": "Dr. Ankit Kesharwani",
+  "Caps Sec-C": "Dr. Ankit Kesharwani",
+  "Caps Sec-D": "Dr. Harmanjit Singh",
+  "RM": "Dr. Mihir Kushwah",
+  "CGSR": "Dr. Rubina Chakma",
+  "MAM": "Visiting Faculty (MAM)",
+  "ME": "Dr. Archit V. Tapar",
+  "DM": "Dr. Ankit Kesharwani",
+  "DM Sec-A": "Dr. Ankit Kesharwani",
+  "DM Sec-B": "Dr. Ankit Kesharwani",
+  "CSY": "Dr. Pranav Dharmani",
+  "ILM": "Dr. Anurag Tiwari",
+  "ILM Sec-A": "Dr. Anurag Tiwari",
+  "ILM Sec-B": "Dr. Anurag Tiwari",
+  "SOM": "Dr. Peeyush Pandey",
+  "OPC": "Dr. Ashwani Kumar",
+  "SECS": "Dr. Nitin Sahu"
 };
 
 function getInstructorName(instructorStr, courseId, lecture) {
   if (!courseId && lecture && lecture.courseId) {
     courseId = lecture.courseId;
   }
-  
+
   let res = instructorStr;
   if (instructorStr && instructorStr.includes('|')) {
     res = instructorStr.split('|')[0];
   }
 
-  // Authoritative course-level overrides matching official Term V directory
+  // Authoritative course-level overrides matching official Term VI directory
   if (courseId) {
     const norm = normalizeCourseId(courseId);
-    if (norm === 'IB' || norm.startsWith('IB')) return 'Dr. Vaneet Bhatia';
-    if (norm === 'MBFM' || norm.startsWith('MBFM')) return 'Dr. Charan Singh';
-    if (norm === 'SSM' || norm.startsWith('SSM')) return 'Prof. Koustab Ghosh';
-    if (norm === 'IMC' || norm.startsWith('IMC')) return 'Dr. Garima Ranga';
-    if (norm === 'SM' || norm.startsWith('SM')) return 'Dr. Harmanjit Singh';
-    if (norm === 'ENV' || norm.startsWith('ENV')) return 'Dr. Rubina Chakma';
-    if (norm === 'ESMM' || norm.startsWith('ESMM')) return 'Dr. Abhishek Yadav';
-    if (norm === 'SOM' || norm.startsWith('SOM')) return 'Dr. Mihir Kushwah';
-    if (norm === 'NPD' || norm.startsWith('NPD')) return 'Dr. Anurag Tiwari';
-    if (norm === 'MSD' || norm.startsWith('MSD')) return 'Dr. Anurag Tiwari';
-    if (norm.startsWith('TQMS')) return 'Dr. C.P. Garg';
-    if (norm === 'PBMSEC-A') return 'Dr. Archit V. Tapar';
-    if (norm === 'PBMSEC-B') return 'Dr. Harmanjit Singh';
-    if (norm === 'MSSSEC-B') return 'Dr. Archit V. Tapar';
-    if (norm === 'MSSSEC-C') return 'Dr. Harmanjit Singh';
-    if (norm === 'MSSSEC-A' || norm === 'MSSSEC-D') return 'Dr. Abhishek Yadav';
+    if (norm === 'CAPSSEC-A' || norm === 'CAPSSECA' || norm === 'CAPSSEC-D' || norm === 'CAPSSECD') return 'Dr. Harmanjit Singh';
+    if (norm === 'CAPSSEC-B' || norm === 'CAPSSECB' || norm === 'CAPSSEC-C' || norm === 'CAPSSECC') return 'Dr. Ankit Kesharwani';
     if (COURSE_FACULTY_MAP[courseId]) return COURSE_FACULTY_MAP[courseId];
     const base = courseId.split(' ')[0];
     if (COURSE_FACULTY_MAP[base]) return COURSE_FACULTY_MAP[base];
-  }
-
-  // Fallback string replacements if legacy/incorrect names are present in instructorStr
-  if (res) {
-    if (res.includes('Varun Dawar') || res === 'VB') return 'Dr. Vaneet Bhatia';
-    if (res.includes('Gupta') || res.includes('VKG') || res.includes('C.P. Garg') || res.includes('CPG')) return 'Dr. C.P. Garg';
-    if (res.includes('K.K. Garg') || res === 'KG') return 'Prof. Koustab Ghosh';
-    if (res.includes('Garima Sharma') || res === 'GRVF') return 'Dr. Garima Ranga';
-    if (res.includes('Rupesh Chandra') || res === 'RC') return 'Dr. Rubina Chakma';
-    if (res.includes('Manish Kumar') || res === 'MK') return 'Dr. Mihir Kushwah';
-    if (res.includes('P.K. Sharma') || res === 'AY') return 'Dr. Abhishek Yadav';
   }
 
   if (!res || res === 'Faculty' || res === 'EXAM') {
@@ -472,46 +399,35 @@ function deduplicateTimetable(list) {
 function isStudentEnrolled(studentCourses, courseId, lecture) {
   if (!studentCourses || !courseId) return false;
   const normId = normalizeCourseId(courseId);
-  const subjStr = String(lecture ? (lecture.subject || "") : "").toUpperCase();
-  const instStr = String(lecture ? (lecture.instructor || "") : "").toUpperCase();
-  
+
+  const baseCodes = [
+    "ITCM", "DVM", "GFO", "AIBL", "MITI", "BEF", "PF", "SF", "TATS", "ACFC",
+    "HRA", "LD", "P&P", "MMT", "WDI", "FOW", "CAPS", "RM", "CGSR", "MAM",
+    "ME", "DM", "CSY", "ILM", "SOM", "OPC", "SECS", "PROJECTCOURSE"
+  ];
+
   for (let uCourse of studentCourses) {
     const normUser = normalizeCourseId(uCourse);
     if (normUser === normId) return true;
-    
-    const baseCodes = ["CW", "GBS", "BA", "CV", "AIDMD", "B2B", "IBS", "PFM", "DBM", "MSS", "SNCM", "PBM", "TQMS", "CSY", "IT", "FORM", "SNAB", "FIS", "IB", "AAB", "PFWM", "MBFM", "SM", "MSD", "NPD", "SOM", "IMC", "SSM", "GSEC", "TM", "ENV", "ESMM", "M & A", "M&A"];
-    
+
+    // Cross-map Term VI Excel vs Schedule aliases (AI <-> AIBL, MITI+ <-> MITI)
+    if ((normUser === "AI" && normId === "AIBL") || (normUser === "AIBL" && normId === "AI")) return true;
+    if ((normUser === "MITI+" && normId === "MITI") || (normUser === "MITI" && normId === "MITI+")) return true;
+
     const uBase = baseCodes.find(b => normUser.startsWith(normalizeCourseId(b)));
     const lBase = baseCodes.find(b => normId.startsWith(normalizeCourseId(b)));
 
     if (uBase && lBase && normalizeCourseId(uBase) === normalizeCourseId(lBase)) {
-      if (normUser.includes("SEC")) {
-        const uSecMatch = normUser.match(/SEC[\-]*([A-D])/);
-        const uSec = uSecMatch ? uSecMatch[1] : "";
-        
-        if (normId.includes("SEC")) {
-          const lSecMatch = normId.match(/SEC[\-]*([A-D])/);
-          const lSec = lSecMatch ? lSecMatch[1] : "";
-          if (uSec && lSec && uSec !== lSec) return false;
-        }
-        
-        if (normUser.includes("PBMSEC-A") && (subjStr.includes("HS") || instStr.includes("HS"))) {
-          return false;
-        }
-        if (normUser.includes("PBMSEC-B") && (subjStr.includes("AVT") || instStr.includes("AVT"))) {
-          return false;
-        }
-        if (normUser.includes("MSSSEC-A") && (subjStr.includes("AVT") || subjStr.includes("HS"))) {
-          return false;
-        }
-        if (normUser.includes("MSSSEC-B") && (subjStr.includes("AY") || subjStr.includes("HS"))) {
-          return false;
-        }
-        if (normUser.includes("MSSSEC-C") && (subjStr.includes("AY") || subjStr.includes("AVT"))) {
-          return false;
-        }
+      const uSecMatch = normUser.match(/SEC[\-]*([A-D])$/);
+      const lSecMatch = normId.match(/SEC[\-]*([A-D])$/);
+      if (uSecMatch && lSecMatch) {
+        if (uSecMatch[1] !== lSecMatch[1]) return false;
         return true;
-      } else {
+      }
+      if (uSecMatch && !lSecMatch) {
+        return true;
+      }
+      if (!uSecMatch && !lSecMatch) {
         return true;
       }
     }
@@ -547,6135 +463,1349 @@ function isDateKeyMatch(lecture, targetDateKey) {
   return false;
 }
 
-// Mock Student Database Defaults
+// Mock Student Database Defaults (Term VI Wazir + Arjun)
 const DEFAULT_STUDENT_DB = {
   "ipm04niketp@iimrohtak.ac.in": {
-    name: "Niket Parikh",
-    courses: [
-      "CSY",
-      "IT",
-      "FORM",
-      "PBM Sec-A",
-      "SNAB",
-      "TQMS Sec-B",
-      "MSS Sec-A"
+    "name": "Niket Parikh",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
   "pgp16hidayrajsinhc@iimrohtak.ac.in": {
-    name: "Hidayrajsinh Chauhan",
-    courses: [
-      "GSEC",
-      "FIS",
-      "FORM",
-      "IB",
-      "SNCM Sec-B",
-      "MSS Sec-C"
+    "name": "Hidayrajsinh Chauhan",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-D"
     ]
   },
   "ipm04adityabs@iimrohtak.ac.in": {
-    name: "Aditya Brijgopal Sarda",
-    courses: [
-      "GSEC",
-      "AAB",
-      "FIS",
-      "IB",
-      "SNCM Sec-A",
-      "MSS Sec-A"
+    "name": "Aditya Brijgopal Sarda",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
   "ipm04prithivit@iimrohtak.ac.in": {
-    name: "Prithivi Tejeshwar",
-    courses: [
-      "FORM",
-      "IB",
-      "PFWM",
-      "PBM Sec-A",
-      "MSS Sec-C",
-      "Project Course"
+    "name": "Prithivi Tejeshwar",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-B",
+      "ME",
+      "SECS",
+      "Caps Sec-D"
     ]
   },
   "pgp16tanishthav@iimrohtak.ac.in": {
-    name: "Tanishtha Verma",
-    courses: [
-      "GSEC",
-      "MBFM",
-      "SM",
-      "MSD",
-      "TQMS Sec-B",
-      "MSS Sec-D"
+    "name": "Tanishtha Verma",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ME",
+      "SECS",
+      "Caps Sec-D"
     ]
   },
   "pgp16akshita@iimrohtak.ac.in": {
-    name: "Akshita",
-    courses: [
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SNAB",
-      "NPD",
-      "TQMS Sec-A",
-      "MSS Sec-A"
+    "name": "Akshita",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-B",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
   "ipm04mridulu@iimrohtak.ac.in": {
-    name: "Mridul Upadhyay",
-    courses: [
-      "AAB",
-      "SNCM Sec-A",
-      "PBM Sec-B",
-      "SoM",
-      "MSS Sec-B",
-      "Project Course"
+    "name": "Mridul Upadhyay",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   },
   "pgp16divyanshid@iimrohtak.ac.in": {
-    name: "Divyanshi Dongre",
-    courses: [
-      "GSEC",
-      "CSY",
-      "IT",
-      "SNCM Sec-A",
-      "IMC",
-      "SM",
-      "MSS Sec-B"
+    "name": "Divyanshi Dongre",
+    "courses": [
+      "ITCM Sec-A",
+      "ME",
+      "MITI",
+      "SECS",
+      "SF",
+      "Caps Sec-B"
     ]
   },
   "ipm04rainaa@iimrohtak.ac.in": {
-    name: "Raina Arjun",
-    courses: [
-      "GSEC",
-      "AAB",
-      "FIS",
-      "IB",
-      "SNCM Sec-A",
-      "MSS Sec-A"
+    "name": "Raina Arjun",
+    "courses": [
+      "ACFC",
+      "CGSR",
+      "DVM",
+      "ITCM Sec-A",
+      "ME",
+      "SECS",
+      "Caps Sec-B"
     ]
   }
 };
 
-// Official Term V End-Term Examination Schedule (December 2026)
-const EXAMS_TIMETABLE = [
-  {
-    "dateKey": "2026-12-01",
-    "day": "Tuesday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "IMC",
-    "subject": "EXAM: Integrated Marketing Communication (IMC)",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-01",
-    "day": "Tuesday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "MBFM",
-    "subject": "EXAM: Money, Banking, and Financial Markets (MBFM)",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-02",
-    "day": "Wednesday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "SoM",
-    "subject": "EXAM: Social Marketing (SoM)",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-02",
-    "day": "Wednesday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "FIS",
-    "subject": "EXAM: Fixed Income Securities",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-02",
-    "day": "Wednesday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "SM",
-    "subject": "EXAM: Service Marketing",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-03",
-    "day": "Thursday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "SSM",
-    "subject": "EXAM: Strategic Storytelling for Managers",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-03",
-    "day": "Thursday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "AAB",
-    "subject": "EXAM: Agentic AI for Business (AAB)",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-03",
-    "day": "Thursday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "FORM",
-    "subject": "EXAM: Futures, Options & Risk Management",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-04",
-    "day": "Friday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "SNAB",
-    "subject": "EXAM: Strategies for New Age Businesses",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-04",
-    "day": "Friday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "PFWM",
-    "subject": "EXAM: Personal Finance & Wealth Management",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-04",
-    "day": "Friday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "TQMS",
-    "subject": "EXAM: Total Quality Management & Six Sigma",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-05",
-    "day": "Saturday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "GSEC",
-    "subject": "EXAM: Growth Strategies for E-Commerce",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-05",
-    "day": "Saturday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "M & A",
-    "subject": "EXAM: Mergers and Acquisitions",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-07",
-    "day": "Monday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "IB",
-    "subject": "EXAM: Investment Banking",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-07",
-    "day": "Monday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "MSS",
-    "subject": "EXAM: Markstrat Simulations (Core)",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-08",
-    "day": "Tuesday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "TM",
-    "subject": "EXAM: Talent Management",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-08",
-    "day": "Tuesday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "ENV",
-    "subject": "EXAM: Entrepreneurship and New Ventures",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-09",
-    "day": "Wednesday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "PBM",
-    "subject": "EXAM: Product & Brand Management",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-09",
-    "day": "Wednesday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "ESMM",
-    "subject": "EXAM: Entertainment, Sports and Media Marketing",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-09",
-    "day": "Wednesday",
-    "slot": "02:30 PM - 04:30 PM",
-    "courseId": "NPD",
-    "subject": "EXAM: New Product Development",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-10",
-    "day": "Thursday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "SNCM",
-    "subject": "EXAM: Strategies for Negotiation & Conflict Management",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  },
-  {
-    "dateKey": "2026-12-10",
-    "day": "Thursday",
-    "slot": "10:30 AM - 12:30 PM",
-    "courseId": "MSD",
-    "subject": "EXAM: Manufacturing System Design",
-    "room": "Exam Hall",
-    "instructor": "EXAM",
-    "section": "All"
-  }
-];
+// Term VI End-Term Examinations begin 20-Feb-2027 (schedule will be populated when published)
+const EXAMS_TIMETABLE = [];
 
 const DEFAULT_TIMETABLE = [
   {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IT",
-    "subject": "IT 1(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 1(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "PFWM",
-    "subject": "PFWM 1(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "GSEC",
-    "subject": "GSEC 1(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "AAB",
-    "subject": "AAB 1(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "FIS",
-    "subject": "FIS 1(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 1(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "M&A",
-    "subject": "M&A 1(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "FORM",
-    "subject": "FORM 1(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-12",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SM",
-    "subject": "SM 1(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "08:45 - 10:00",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 2(CPG)",
+    "courseId": "PF",
+    "subject": "PF 1 A (AR)",
     "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
+    "instructor": "Dr. Anamika Rana",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "14:30 - 15:45",
-    "courseId": "PFWM",
-    "subject": "PFWM 2(SV)",
+    "courseId": "RM",
+    "subject": "RM 1 A (MK)",
     "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
+    "instructor": "Dr. Mihir Kushwah",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "16:05 - 17:20",
-    "courseId": "GSEC",
-    "subject": "GSEC 2(AK1)",
+    "courseId": "CGSR",
+    "subject": "CGSR 1 A (RC)",
     "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
+    "instructor": "Dr. Rubina Chakma",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "17:40 - 18:55",
-    "courseId": "AAB",
-    "subject": "AAB 2(AK3)",
+    "courseId": "ILM Sec-A",
+    "subject": "ILM 1 A (AT)",
     "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
+    "instructor": "Dr. Anurag Tiwari",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "19:15 - 20:30",
-    "courseId": "FIS",
-    "subject": "FIS 2(AP2)",
+    "courseId": "DM Sec-A",
+    "subject": "DM 1 A (AK2)",
     "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
+    "instructor": "Dr. Ankit Kesharwani",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 1(AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
+    "slot": "08:45 - 10:00",
+    "courseId": "HRA",
+    "subject": "HRA 1 B (RSY)",
+    "room": "LR 07",
+    "instructor": "Dr. Rama Shankar Yadav",
+    "section": "B"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "14:30 - 15:45",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 2(CPG)",
+    "courseId": "TATS",
+    "subject": "TATS 1 B (AKM)",
     "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
+    "instructor": "Dr Anand Kumar Mishra",
     "section": "B"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "16:05 - 17:20",
-    "courseId": "M&A",
-    "subject": "M&A 2(DD)",
+    "courseId": "AIBL",
+    "subject": "AIBL 1 B (SS)",
     "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
+    "instructor": "Dr. Sumeet Sharma",
     "section": "B"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "17:40 - 18:55",
-    "courseId": "FORM",
-    "subject": "FORM 2(US)",
+    "courseId": "DM Sec-B",
+    "subject": "DM 1 B (AK2)",
     "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
+    "instructor": "Dr. Ankit Kesharwani",
     "section": "B"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
     "slot": "19:15 - 20:30",
-    "courseId": "SM",
-    "subject": "SM 2(HS)",
+    "courseId": "ILM Sec-B",
+    "subject": "ILM 1 B (AT)",
     "room": "LR 07",
-    "instructor": "HS",
+    "instructor": "Dr. Anurag Tiwari",
     "section": "B"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SoM",
-    "subject": "SoM 1(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-14",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 1(AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-14",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 1(HS)",
+    "slot": "08:45 - 10:00",
+    "courseId": "SOM",
+    "subject": "SOM 1 C (PP)",
     "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Peeyush Pandey",
     "section": "C"
   },
   {
-    "dateKey": "2026-09-14",
+    "dateKey": "2026-12-14",
     "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 1(AY)",
+    "slot": "14:30 - 15:45",
+    "courseId": "SECS",
+    "subject": "SECS 1 C (NS1)",
     "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
+    "instructor": "Dr. Nitin Sahu",
+    "section": "C"
   },
   {
-    "dateKey": "2026-09-15",
+    "dateKey": "2026-12-14",
+    "day": "Monday",
+    "slot": "17:40 - 18:55",
+    "courseId": "WDI",
+    "subject": "WDI 1 C (LRM)",
+    "room": "LR 06",
+    "instructor": "Dr. Lubna Rashid Malik",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-15",
     "day": "Tuesday",
     "slot": "08:45 - 10:00",
-    "courseId": "IB",
-    "subject": "IB 1(VB)",
+    "courseId": "RM",
+    "subject": "RM 2 A (MK)",
     "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
+    "instructor": "Dr. Mihir Kushwah",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-15",
+    "dateKey": "2026-12-15",
     "day": "Tuesday",
     "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 1 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "ENV",
-    "subject": "ENV 1(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "NPD",
-    "subject": "NPD 1(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSD",
-    "subject": "MSD 1(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 1(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SSM",
-    "subject": "SSM 1(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 1 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ESMM",
-    "subject": "ESMM 1(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-15",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 1(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 2(AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FIS",
-    "subject": "FIS 3(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "PFWM",
-    "subject": "PFWM 3(SV)",
+    "courseId": "SF",
+    "subject": "SF 1 A (SV)",
     "room": "LR 02",
     "instructor": "Dr Surbhi Verma",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 3(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "GSEC",
-    "subject": "GSEC 3(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "AAB",
-    "subject": "AAB 3(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SoM",
-    "subject": "SoM 2(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 2 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SM",
-    "subject": "SM 3(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
     "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 3(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "M&A",
-    "subject": "M&A 3(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "FORM",
-    "subject": "FORM 3(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 2 (HS)",
-    "room": "LR 06",
+    "courseId": "Caps Sec-A",
+    "subject": "Caps 1 A (HS)",
+    "room": "LR 02",
     "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-09-16",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 2 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "ENV",
-    "subject": "ENV 2(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNAB",
-    "subject": "SNAB 1(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "IT",
-    "subject": "IT 2(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 3(AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IB",
-    "subject": "IB 2(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "TM",
-    "subject": "TM 1(LRM)",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
+    "slot": "19:15 - 20:30",
+    "courseId": "LD",
+    "subject": "LD 1 A (LRM)",
     "room": "LR 02",
     "instructor": "Dr. Lubna Rashid Malik",
     "section": "A"
   },
   {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SoM",
-    "subject": "SoM 3(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 3 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 3 (AVT)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-09-17",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 3 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
     "slot": "08:45 - 10:00",
-    "courseId": "IT",
-    "subject": "IT 3(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
+    "courseId": "TATS",
+    "subject": "TATS 2 B (AKM)",
+    "room": "LR 07",
+    "instructor": "Dr Anand Kumar Mishra",
+    "section": "B"
   },
   {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
     "slot": "14:30 - 15:45",
-    "courseId": "AAB",
-    "subject": "AAB 4(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
+    "courseId": "P&P",
+    "subject": "P&P 1 B (MM)",
+    "room": "LR 07",
+    "instructor": "Dr. Madhurima Mishra",
+    "section": "B"
   },
   {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
+    "slot": "16:05 - 17:20",
+    "courseId": "Caps Sec-B",
+    "subject": "Caps 1 B (AK2)",
+    "room": "LR 07",
+    "instructor": "Dr. Ankit Kesharwani",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
     "slot": "17:40 - 18:55",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 2 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
+    "courseId": "DVM",
+    "subject": "DVM 1 B (SS)",
+    "room": "LR 07",
+    "instructor": "Dr. Sumeet Sharma",
+    "section": "B"
   },
   {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
     "slot": "19:15 - 20:30",
-    "courseId": "FIS",
-    "subject": "FIS 4(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "NPD",
-    "subject": "NPD 2(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "GSEC",
-    "subject": "GSEC 4(AK1)",
-    "room": "LR 02",
+    "courseId": "OPC",
+    "subject": "OPC 1 B (AK1)",
+    "room": "LR 07",
     "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "FORM",
-    "subject": "FORM 4(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
     "section": "B"
   },
   {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 2 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SSM",
-    "subject": "SSM 2(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SM",
-    "subject": "SM 4(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "ESMM",
-    "subject": "ESMM 2(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-18",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "M&A",
-    "subject": "M&A 4(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
     "slot": "08:45 - 10:00",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 2(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSD",
-    "subject": "MSD 2(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 4 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "PFWM",
-    "subject": "PFWM 4(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 4(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "TM",
-    "subject": "TM 2(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 2(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SoM",
-    "subject": "SoM 4(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 4 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 4(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 4 (HS)",
+    "courseId": "SECS",
+    "subject": "SECS 2 C (NS1)",
     "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Nitin Sahu",
     "section": "C"
   },
   {
-    "dateKey": "2026-09-19",
-    "day": "Saturday",
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
     "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 4 (AY)",
+    "courseId": "Caps Sec-C",
+    "subject": "Caps 1 C (AK2)",
     "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 5 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FIS",
-    "subject": "FIS 5(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "PFWM",
-    "subject": "PFWM 5(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 5(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 3 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SoM",
-    "subject": "SoM 5(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 5 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SM",
-    "subject": "SM 5(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 5(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SSM",
-    "subject": "SSM 3(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 3 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 5 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Ankit Kesharwani",
     "section": "C"
   },
   {
-    "dateKey": "2026-09-21",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 5 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-09-22",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "GSEC",
-    "subject": "GSEC 5(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-22",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "AAB",
-    "subject": "AAB 5(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-22",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 3(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-22",
+    "dateKey": "2026-12-15",
     "day": "Tuesday",
     "slot": "19:15 - 20:30",
-    "courseId": "SNAB",
-    "subject": "SNAB 2(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-22",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 6(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-22",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 3(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-22",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 6(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "PFWM",
-    "subject": "PFWM 6 (SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSD",
-    "subject": "MSD 3(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FIS",
-    "subject": "FIS 6(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNAB",
-    "subject": "SNAB 3(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IT",
-    "subject": "IT 4(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SM",
-    "subject": "SM 6(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "ESMM",
-    "subject": "ESMM 3(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-23",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "FORM",
-    "subject": "FORM 5(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 4 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "AAB",
-    "subject": "AAB 6(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 4(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SSM",
-    "subject": "SSM 4(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 4 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 6 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "M&A",
-    "subject": "M&A 5(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 4(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-24",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 6 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SNAB",
-    "subject": "SNAB 4(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "GSEC",
-    "subject": "GSEC 6(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FIS",
-    "subject": "FIS 7(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "PFWM",
-    "subject": "PFWM 7(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "NPD",
-    "subject": "NPD 3(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 6 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSD",
-    "subject": "MSD 4(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SM",
-    "subject": "SM 7(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ESMM",
-    "subject": "ESMM 4(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SoM",
-    "subject": "SoM 6(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-25",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 6 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-09-26",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 5 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-26",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "AAB",
-    "subject": "AAB 7(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-26",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 5(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-26",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PFWM",
-    "subject": "PFWM 8(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-26",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 5 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-26",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SSM",
-    "subject": "SSM 5(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-26",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 5(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-27",
-    "day": "Sunday",
-    "slot": "08:45 - 10:00",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 7(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-27",
-    "day": "Sunday",
-    "slot": "10:20 - 11:35",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 7(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IB",
-    "subject": "IB 3(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "ENV",
-    "subject": "ENV 3(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TM",
-    "subject": "TM 3(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNAB",
-    "subject": "SNAB 5(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "FIS",
-    "subject": "FIS 8(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IT",
-    "subject": "IT 5(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 4(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-28",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SM",
-    "subject": "SM 8(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "AAB",
-    "subject": "AAB 8(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 8(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PFWM",
-    "subject": "PFWM 9(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "GSEC",
-    "subject": "GSEC 7(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ENV",
-    "subject": "ENV 4(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSD",
-    "subject": "MSD 5(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 5(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "FORM",
-    "subject": "FORM 6(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 8(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-29",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "M&A",
-    "subject": "M&A 6(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IT",
-    "subject": "IT 6(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNAB",
-    "subject": "SNAB 6(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "IB",
-    "subject": "IB 4(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "FIS",
-    "subject": "FIS 9(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TM",
-    "subject": "TM 4(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 7 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SM",
-    "subject": "SM 9(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SoM",
-    "subject": "SoM 7(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 7 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 7 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-09-30",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 7 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-01",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 9(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-01",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 6 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-01",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "M&A",
-    "subject": "M&A 7(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-01",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SSM",
-    "subject": "SSM 6(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-01",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 9(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-01",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "FORM",
-    "subject": "FORM 7(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-01",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 6 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "NPD",
-    "subject": "NPD 6(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 8 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "IMC",
-    "subject": "IMC 1(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IMC",
-    "subject": "IMC 2(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SNAB",
-    "subject": "SNAB 7(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 8 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SoM",
-    "subject": "SoM 8(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "FORM",
-    "subject": "FORM 8(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 8 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-10-03",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 8 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-04",
-    "day": "Sunday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IMC",
-    "subject": "IMC 3(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-04",
-    "day": "Sunday",
-    "slot": "10:20 - 11:35",
-    "courseId": "IMC",
-    "subject": "IMC 4(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 9 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "AAB",
-    "subject": "AAB 9(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "IB",
-    "subject": "IB 5(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "IMC",
-    "subject": "IMC 5(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IMC",
-    "subject": "IMC 6(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 7(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 9 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SoM",
-    "subject": "SoM 9(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FORM",
-    "subject": "FORM 9(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 9 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-10-05",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 9 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IT",
-    "subject": "IT 7(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "ENV",
-    "subject": "ENV 5(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "GSEC",
-    "subject": "GSEC 8(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 7 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "NPD",
-    "subject": "NPD 8(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSD",
-    "subject": "MSD 6(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "M&A",
-    "subject": "M&A 8(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SSM",
-    "subject": "SSM 7(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 7 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-06",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "ESMM",
-    "subject": "ESMM 5(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SNAB",
-    "subject": "SNAB 8(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FIS",
-    "subject": "FIS 10(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSD",
-    "subject": "MSD 7(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 6(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IB",
-    "subject": "IB 6(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SM",
-    "subject": "SM 10(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 6(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 10 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-07",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 10 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "PFWM",
-    "subject": "PFWM 10(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 10(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TM",
-    "subject": "TM 5(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "IT",
-    "subject": "IT 8(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ENV",
-    "subject": "ENV 6(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "NPD",
-    "subject": "NPD 9(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 10(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "ESMM",
-    "subject": "ESMM 6(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-08",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 8 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 10 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 8 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "AAB",
-    "subject": "AAB 10(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "GSEC",
-    "subject": "GSEC 9(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TM",
-    "subject": "TM 6(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MBFM",
-    "subject": "MBFM 1(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MBFM",
-    "subject": "MBFM 2(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SoM",
-    "subject": "SoM 10(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SSM",
-    "subject": "SSM 8(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FORM",
-    "subject": "FORM 10(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "M&A",
-    "subject": "M&A 9(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-09",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 10 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "FIS",
-    "subject": "FIS 11(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MBFM",
-    "subject": "MBFM 3(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MBFM",
-    "subject": "MBFM 4(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSD",
-    "subject": "MSD 8(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 7(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IT",
-    "subject": "IT 9(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "IB",
-    "subject": "IB 7(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SM",
-    "subject": "SM 11(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-10",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 7(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IT",
-    "subject": "IT 10(DB)",
-    "room": "LR 02",
-    "instructor": "Dr. Deepabali Bhattacharjee",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 11 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "IMC",
-    "subject": "IMC 7(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "IMC",
-    "subject": "IMC 8(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 11(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PFWM",
-    "subject": "PFWM 11(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SoM",
-    "subject": "SoM 11(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 11 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 11(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 11 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-10-12",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 11 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "AAB",
-    "subject": "AAB 11(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IMC",
-    "subject": "IMC 9(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "IMC",
-    "subject": "IMC 10(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 8(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 9 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "FORM",
-    "subject": "FORM 11(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 8(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 9 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-13",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SSM",
-    "subject": "SSM 9(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IMC",
-    "subject": "IMC 11(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "GSEC",
-    "subject": "GSEC 10(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FIS",
-    "subject": "FIS 12(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "ENV",
-    "subject": "ENV 7(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TM",
-    "subject": "TM 7(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SNAB",
-    "subject": "SNAB 9(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 10(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "M&A",
-    "subject": "M&A 10(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SM",
-    "subject": "SM 12(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-14",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "ESMM",
-    "subject": "ESMM 7(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 12 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PFWM",
-    "subject": "PFWM 12(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 12(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "FIS",
-    "subject": "FIS 13(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SoM",
-    "subject": "SoM 12(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 12(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SSM",
-    "subject": "SSM 10 (KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SM",
-    "subject": "SM 13(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 12 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-10-15",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 12 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "GSEC",
-    "subject": "GSEC 11(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSD",
-    "subject": "MSD 9 (AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 9(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "IB",
-    "subject": "IB 8(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "AAB",
-    "subject": "AAB 12(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MBFM",
-    "subject": "MBFM 5(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MBFM",
-    "subject": "MBFM 6(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "M&A",
-    "subject": "M&A 11(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 9(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-16",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "FORM",
-    "subject": "FORM 12(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "NPD",
-    "subject": "NPD 11(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MBFM",
-    "subject": "MBFM 7(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "ENV",
-    "subject": "ENV 8(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 13(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 10 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "ESMM",
-    "subject": "ESMM 8(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 13(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-17",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 10 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-18",
-    "day": "Sunday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 12 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "GSEC",
-    "subject": "GSEC 12(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNAB",
-    "subject": "SNAB 10(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 13 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSD",
-    "subject": "MSD 10(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 10(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "FORM",
-    "subject": "FORM 13(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 13 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SoM",
-    "subject": "SoM 13(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 10(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 13 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-10-19",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 13 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "TM",
-    "subject": "TM 8(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IB",
-    "subject": "IB 9(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "AAB",
-    "subject": "AAB 13(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 14(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PFWM",
-    "subject": "PFWM 13(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "ESMM",
-    "subject": "ESMM 9(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SSM",
-    "subject": "SSM 11(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-21",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 14(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SNAB",
-    "subject": "SNAB 11(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 14 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "AAB",
-    "subject": "AAB 14(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 11 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 14 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SoM",
-    "subject": "SoM 14(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "FORM",
-    "subject": "FORM 14(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SSM",
-    "subject": "SSM 12(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 11 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "M&A",
-    "subject": "M&A 12(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 14 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "C"
-  },
-  {
-    "dateKey": "2026-10-22",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 14 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-23",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "FIS",
-    "subject": "FIS 14(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-23",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "ENV",
-    "subject": "ENV 9(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-23",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "GSEC",
-    "subject": "GSEC 13(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-23",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MBFM",
-    "subject": "MBFM 8(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-23",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MBFM",
-    "subject": "MBFM 9(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-23",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
     "courseId": "CSY",
-    "subject": "CSY 1(ACVF)",
+    "subject": "CSY 1 C (PD)",
+    "room": "LR 06",
+    "instructor": "Dr. Pranav Dharmani",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
+    "slot": "16:05 - 17:20",
+    "courseId": "Caps Sec-D",
+    "subject": "Caps 1 D (HS)",
+    "room": "LR 06",
+    "instructor": "Dr. Harmanjit Singh",
+    "section": "D"
+  },
+  {
+    "dateKey": "2026-12-15",
+    "day": "Tuesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "MITI",
+    "subject": "MITI 1 D (RK)",
+    "room": "LR 05",
+    "instructor": "Dr. Rupika Khanna",
+    "section": "D"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "08:45 - 10:00",
+    "courseId": "PF",
+    "subject": "PF 2 A (AR)",
     "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
+    "instructor": "Dr. Anamika Rana",
     "section": "A"
   },
   {
-    "dateKey": "2026-10-23",
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "14:30 - 15:45",
+    "courseId": "DM Sec-A",
+    "subject": "DM 2 A (AK2)",
+    "room": "LR 02",
+    "instructor": "Dr. Ankit Kesharwani",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "16:05 - 17:20",
+    "courseId": "ILM Sec-A",
+    "subject": "ILM 2 A (AT)",
+    "room": "LR 02",
+    "instructor": "Dr. Anurag Tiwari",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "MMT Sec-A",
+    "subject": "MMT 1 A (SY)",
+    "room": "LR 02",
+    "instructor": "Dr. Shatrughan Yadav",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "19:15 - 20:30",
+    "courseId": "ITCM Sec-A",
+    "subject": "ITCM 1 A (AA)",
+    "room": "LR 02",
+    "instructor": "Dr. Ayushi Agarwal",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "08:45 - 10:00",
+    "courseId": "HRA",
+    "subject": "HRA 2 B (RSY)",
+    "room": "LR 07",
+    "instructor": "Dr. Rama Shankar Yadav",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "14:30 - 15:45",
+    "courseId": "ILM Sec-B",
+    "subject": "ILM 2 B (AT)",
+    "room": "LR 07",
+    "instructor": "Dr. Anurag Tiwari",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "16:05 - 17:20",
+    "courseId": "DM Sec-B",
+    "subject": "DM 2 B (AK2)",
+    "room": "LR 07",
+    "instructor": "Dr. Ankit Kesharwani",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "ITCM Sec-B",
+    "subject": "ITCM 1 B (AA)",
+    "room": "LR 07",
+    "instructor": "Dr. Ayushi Agarwal",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "19:15 - 20:30",
+    "courseId": "MMT Sec-B",
+    "subject": "MMT 1 B (SY)",
+    "room": "LR 07",
+    "instructor": "Dr. Shatrughan Yadav",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "08:45 - 10:00",
+    "courseId": "SOM",
+    "subject": "SOM 2 C (PP)",
+    "room": "LR 06",
+    "instructor": "Dr. Peeyush Pandey",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "16:05 - 17:20",
+    "courseId": "WDI",
+    "subject": "WDI 2 C (LRM)",
+    "room": "LR 06",
+    "instructor": "Dr. Lubna Rashid Malik",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-16",
+    "day": "Wednesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "BeF",
+    "subject": "BeF 1 C (AP2)",
+    "room": "LR 06",
+    "instructor": "Dr. Amit Pandey",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "08:45 - 10:00",
+    "courseId": "FOW",
+    "subject": "FOW 1 A (KG)",
+    "room": "LR 02",
+    "instructor": "Prof. Koustab Ghosh",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "14:30 - 15:45",
+    "courseId": "RM",
+    "subject": "RM 3 A (MK)",
+    "room": "LR 02",
+    "instructor": "Dr. Mihir Kushwah",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "16:05 - 17:20",
+    "courseId": "LD",
+    "subject": "LD 2 A (LRM)",
+    "room": "LR 02",
+    "instructor": "Dr. Lubna Rashid Malik",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "17:40 - 18:55",
+    "courseId": "GFO",
+    "subject": "GFO 1 A (SDVF)",
+    "room": "LR 02",
+    "instructor": "Visiting Faculty (GFO)",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "19:15 - 20:30",
+    "courseId": "GFO",
+    "subject": "GFO 2 A (SDVF)",
+    "room": "LR 02",
+    "instructor": "Visiting Faculty (GFO)",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "08:45 - 10:00",
+    "courseId": "ME",
+    "subject": "ME 1 B (AVT)",
+    "room": "LR 07",
+    "instructor": "Dr. Archit V. Tapar",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "14:30 - 15:45",
+    "courseId": "TATS",
+    "subject": "TATS 3 B (AKM)",
+    "room": "LR 07",
+    "instructor": "Dr Anand Kumar Mishra",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "16:05 - 17:20",
+    "courseId": "OPC",
+    "subject": "OPC 2 B (AK1)",
+    "room": "LR 07",
+    "instructor": "Dr. Ashwani Kumar",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "14:30 - 15:45",
+    "courseId": "SECS",
+    "subject": "SECS 3 C (NS1)",
+    "room": "LR 06",
+    "instructor": "Dr. Nitin Sahu",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-17",
+    "day": "Thursday",
+    "slot": "16:05 - 17:20",
+    "courseId": "CSY",
+    "subject": "CSY 2 C (PD)",
+    "room": "LR 06",
+    "instructor": "Dr. Pranav Dharmani",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-18",
     "day": "Friday",
     "slot": "08:45 - 10:00",
-    "courseId": "ESMM",
-    "subject": "ESMM 10(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
+    "courseId": "ITCM Sec-A",
+    "subject": "ITCM 2 A (AA)",
+    "room": "LR 02",
+    "instructor": "Dr. Ayushi Agarwal",
+    "section": "A"
   },
   {
-    "dateKey": "2026-10-23",
+    "dateKey": "2026-12-18",
     "day": "Friday",
     "slot": "14:30 - 15:45",
-    "courseId": "SM",
-    "subject": "SM 14(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
+    "courseId": "MMT Sec-A",
+    "subject": "MMT 2 A (SY)",
+    "room": "LR 02",
+    "instructor": "Dr. Shatrughan Yadav",
+    "section": "A"
   },
   {
-    "dateKey": "2026-10-23",
+    "dateKey": "2026-12-18",
+    "day": "Friday",
+    "slot": "16:05 - 17:20",
+    "courseId": "PF",
+    "subject": "PF 3 A (AR)",
+    "room": "LR 02",
+    "instructor": "Dr. Anamika Rana",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-18",
     "day": "Friday",
     "slot": "17:40 - 18:55",
-    "courseId": "M&A",
-    "subject": "M&A 13(DD)",
+    "courseId": "GFO",
+    "subject": "GFO 3 A (SDVF)",
+    "room": "LR 02",
+    "instructor": "Visiting Faculty (GFO)",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-18",
+    "day": "Friday",
+    "slot": "19:15 - 20:30",
+    "courseId": "GFO",
+    "subject": "GFO 4 A (SDVF)",
+    "room": "LR 02",
+    "instructor": "Visiting Faculty (GFO)",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-18",
+    "day": "Friday",
+    "slot": "08:45 - 10:00",
+    "courseId": "MMT Sec-B",
+    "subject": "MMT 2 B (SY)",
     "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
+    "instructor": "Dr. Shatrughan Yadav",
     "section": "B"
   },
   {
-    "dateKey": "2026-10-24",
+    "dateKey": "2026-12-18",
+    "day": "Friday",
+    "slot": "14:30 - 15:45",
+    "courseId": "ITCM Sec-B",
+    "subject": "ITCM 2 B (AA)",
+    "room": "LR 07",
+    "instructor": "Dr. Ayushi Agarwal",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-18",
+    "day": "Friday",
+    "slot": "16:05 - 17:20",
+    "courseId": "HRA",
+    "subject": "HRA 3 B (RSY)",
+    "room": "LR 07",
+    "instructor": "Dr. Rama Shankar Yadav",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-18",
+    "day": "Friday",
+    "slot": "14:30 - 15:45",
+    "courseId": "BeF",
+    "subject": "BeF 2 C (AP2)",
+    "room": "LR 06",
+    "instructor": "Dr. Amit Pandey",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-18",
+    "day": "Friday",
+    "slot": "16:05 - 17:20",
+    "courseId": "SOM",
+    "subject": "SOM 3 C (PP)",
+    "room": "LR 06",
+    "instructor": "Dr. Peeyush Pandey",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "08:45 - 10:00",
+    "courseId": "LD",
+    "subject": "LD 3 A (LRM)",
+    "room": "LR 02",
+    "instructor": "Dr. Lubna Rashid Malik",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "14:30 - 15:45",
+    "courseId": "GFO",
+    "subject": "GFO 5 A (SDVF)",
+    "room": "LR 02",
+    "instructor": "Visiting Faculty (GFO)",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "16:05 - 17:20",
+    "courseId": "SF",
+    "subject": "SF 2 A (SV)",
+    "room": "LR 02",
+    "instructor": "Dr Surbhi Verma",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "19:15 - 20:30",
+    "courseId": "Caps Sec-A",
+    "subject": "Caps 2 A (HS)",
+    "room": "LR 02",
+    "instructor": "Dr. Harmanjit Singh",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "08:45 - 10:00",
+    "courseId": "OPC",
+    "subject": "OPC 3 B (AK1)",
+    "room": "LR 07",
+    "instructor": "Dr. Ashwani Kumar",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "16:05 - 17:20",
+    "courseId": "P&P",
+    "subject": "P&P 2 B (MM)",
+    "room": "LR 07",
+    "instructor": "Dr. Madhurima Mishra",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "17:40 - 18:55",
+    "courseId": "Caps Sec-B",
+    "subject": "Caps 2 B (AK2)",
+    "room": "LR 07",
+    "instructor": "Dr. Ankit Kesharwani",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
+    "slot": "19:15 - 20:30",
+    "courseId": "DVM",
+    "subject": "DVM 2 B (SS)",
+    "room": "LR 07",
+    "instructor": "Dr. Sumeet Sharma",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-19",
     "day": "Saturday",
     "slot": "08:45 - 10:00",
     "courseId": "CSY",
-    "subject": "CSY 2(ACVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MBFM",
-    "subject": "MBFM 10(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "CSY",
-    "subject": "CSY 3(ACVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "IB",
-    "subject": "IB 10(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TM",
-    "subject": "TM 9(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 15 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 15 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SoM",
-    "subject": "SoM 15(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-24",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 15 (HS)",
+    "subject": "CSY 3 C (PD)",
     "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Pranav Dharmani",
     "section": "C"
   },
   {
-    "dateKey": "2026-10-24",
+    "dateKey": "2026-12-19",
     "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 15 (AY)",
+    "slot": "19:15 - 20:30",
+    "courseId": "Caps Sec-C",
+    "subject": "Caps 2 C (AK2)",
     "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 11(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNAB",
-    "subject": "SNAB 12(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "AAB",
-    "subject": "AAB 15(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "FIS",
-    "subject": "FIS 15(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "ENV",
-    "subject": "ENV 10(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 11(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "FORM",
-    "subject": "FORM 15(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ESMM",
-    "subject": "ESMM 11(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-26",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SM",
-    "subject": "SM 15(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 12 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PFWM",
-    "subject": "PFWM 14(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 15(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "TM",
-    "subject": "TM 10(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "GSEC",
-    "subject": "GSEC 14(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "IB",
-    "subject": "IB 11(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 12 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SSM",
-    "subject": "SSM 13(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 15(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-27",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "M&A",
-    "subject": "M&A 14(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "FIS",
-    "subject": "FIS 16(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "ENV",
-    "subject": "ENV 11(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 12(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SNAB",
-    "subject": "SNAB 13(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "PFWM",
-    "subject": "PFWM 15(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SM",
-    "subject": "SM 16(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "ESMM",
-    "subject": "ESMM 13(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-28",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 12(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "TM",
-    "subject": "TM 11(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "AAB",
-    "subject": "AAB 16(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 16 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "IB",
-    "subject": "IB 12(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "ENV",
-    "subject": "ENV 12(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MSD",
-    "subject": "MSD 11 (AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "FORM",
-    "subject": "FORM 16(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SoM",
-    "subject": "SoM 16(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 16 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 16 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Ankit Kesharwani",
     "section": "C"
   },
   {
-    "dateKey": "2026-10-29",
-    "day": "Thursday",
+    "dateKey": "2026-12-19",
+    "day": "Saturday",
     "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 16 (AY)",
+    "courseId": "Caps Sec-D",
+    "subject": "Caps 2 D (HS)",
     "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
+    "instructor": "Dr. Harmanjit Singh",
     "section": "D"
   },
   {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 13 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "GSEC",
-    "subject": "GSEC 15(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "FIS",
-    "subject": "FIS 17(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSD",
-    "subject": "MSD 12(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MBFM",
-    "subject": "MBFM 11(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MBFM",
-    "subject": "MBFM 12(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SSM",
-    "subject": "SSM 14(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 13 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "M&A",
-    "subject": "M&A 15(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-30",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SM",
-    "subject": "SM 17(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-10-31",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IMC",
-    "subject": "IMC 12(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-31",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IMC",
-    "subject": "IMC 13(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-31",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MBFM",
-    "subject": "MBFM 14(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-31",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MBFM",
-    "subject": "MBFM 13(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-31",
+    "dateKey": "2026-12-19",
     "day": "Saturday",
     "slot": "19:15 - 20:30",
-    "courseId": "SNAB",
-    "subject": "SNAB 14(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
+    "courseId": "MITI",
+    "subject": "MITI 2 D (RK)",
+    "room": "LR 05",
+    "instructor": "Dr. Rupika Khanna",
+    "section": "D"
   },
   {
-    "dateKey": "2026-10-31",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "ENV",
-    "subject": "ENV 13(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-31",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 12(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-10-31",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "ESMM",
-    "subject": "ESMM 12(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-01",
-    "day": "Sunday",
+    "dateKey": "2026-12-21",
+    "day": "Monday",
     "slot": "08:45 - 10:00",
-    "courseId": "IMC",
-    "subject": "IMC 14(GRVF)",
+    "courseId": "SF",
+    "subject": "SF 3 A (SV)",
     "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
+    "instructor": "Dr Surbhi Verma",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-01",
-    "day": "Sunday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IMC",
-    "subject": "IMC 15(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-01",
-    "day": "Sunday",
-    "slot": "16:05 - 17:20",
-    "courseId": "IB",
-    "subject": "IB 13(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
     "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 17 (AY)",
+    "courseId": "FOW",
+    "subject": "FOW 2 A (KG)",
     "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
+    "instructor": "Prof. Koustab Ghosh",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
     "slot": "16:05 - 17:20",
-    "courseId": "IMC",
-    "subject": "IMC 16(GRVF)",
+    "courseId": "MMT Sec-A",
+    "subject": "MMT 3 A (SY)",
     "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
+    "instructor": "Dr. Shatrughan Yadav",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
     "slot": "17:40 - 18:55",
-    "courseId": "CSY",
-    "subject": "CSY 4(ACVF)",
+    "courseId": "ITCM Sec-A",
+    "subject": "ITCM 3 A (AA)",
     "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
+    "instructor": "Dr. Ayushi Agarwal",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
     "slot": "19:15 - 20:30",
-    "courseId": "CSY",
-    "subject": "CSY 5(ACVF)",
+    "courseId": "CGSR",
+    "subject": "CGSR 2 A (RC)",
     "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
+    "instructor": "Dr. Rubina Chakma",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-02",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "GSEC",
-    "subject": "GSEC 16(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-02",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "ENV",
-    "subject": "ENV 14(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
     "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 17 (AVT)",
+    "courseId": "P&P",
+    "subject": "P&P 3 B (MM)",
+    "room": "LR 07",
+    "instructor": "Dr. Madhurima Mishra",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-21",
+    "day": "Monday",
+    "slot": "14:30 - 15:45",
+    "courseId": "ME",
+    "subject": "ME 2 B (AVT)",
     "room": "LR 07",
     "instructor": "Dr. Archit V. Tapar",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SoM",
-    "subject": "SoM 17(MK)",
+    "slot": "16:05 - 17:20",
+    "courseId": "ITCM Sec-B",
+    "subject": "ITCM 3 B (AA)",
     "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
+    "instructor": "Dr. Ayushi Agarwal",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "M&A",
-    "subject": "M&A 16(DD)",
+    "slot": "17:40 - 18:55",
+    "courseId": "MMT Sec-B",
+    "subject": "MMT 3 B (SY)",
     "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
+    "instructor": "Dr. Shatrughan Yadav",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-02",
+    "dateKey": "2026-12-21",
     "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 17 (HS)",
+    "slot": "19:15 - 20:30",
+    "courseId": "AIBL",
+    "subject": "AIBL 2 B (SS)",
+    "room": "LR 07",
+    "instructor": "Dr. Sumeet Sharma",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-21",
+    "day": "Monday",
+    "slot": "16:05 - 17:20",
+    "courseId": "BeF",
+    "subject": "BeF 3 C (AP2)",
     "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Amit Pandey",
     "section": "C"
   },
   {
-    "dateKey": "2026-11-02",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 17 (AY)",
-    "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "CSY",
-    "subject": "CSY 6(ACVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-03",
+    "dateKey": "2026-12-22",
     "day": "Tuesday",
     "slot": "14:30 - 15:45",
-    "courseId": "MSD",
-    "subject": "MSD 13(AT)",
+    "courseId": "Caps Sec-A",
+    "subject": "Caps 3 A (HS)",
     "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 13(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "AAB",
-    "subject": "AAB 17(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 14 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 13(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 13(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "FORM",
-    "subject": "FORM 17(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SSM",
-    "subject": "SSM 15(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-03",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 14 (AVT)",
-    "room": "LR 07",
     "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "PFWM",
-    "subject": "PFWM 16(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 16(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
     "slot": "16:05 - 17:20",
-    "courseId": "TM",
-    "subject": "TM 12(LRM)",
+    "courseId": "RM",
+    "subject": "RM 4 A (MK)",
+    "room": "LR 02",
+    "instructor": "Dr. Mihir Kushwah",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "LD",
+    "subject": "LD 4 A (LRM)",
     "room": "LR 02",
     "instructor": "Dr. Lubna Rashid Malik",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "IB",
-    "subject": "IB 14(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
     "slot": "19:15 - 20:30",
-    "courseId": "SNAB",
-    "subject": "SNAB 15(PD)",
+    "courseId": "PF",
+    "subject": "PF 4 A (AR)",
     "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
+    "instructor": "Dr. Anamika Rana",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "FIS",
-    "subject": "FIS 18(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 14(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
     "slot": "08:45 - 10:00",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 16(CPG)",
+    "courseId": "Caps Sec-B",
+    "subject": "Caps 3 B (AK2)",
     "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
+    "instructor": "Dr. Ankit Kesharwani",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SM",
-    "subject": "SM 18(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-04",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "ESMM",
-    "subject": "ESMM 14(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
     "slot": "14:30 - 15:45",
-    "courseId": "ENV",
-    "subject": "ENV 15(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
+    "courseId": "DVM",
+    "subject": "DVM 3 B (SS)",
+    "room": "LR 07",
+    "instructor": "Dr. Sumeet Sharma",
+    "section": "B"
   },
   {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
     "slot": "16:05 - 17:20",
-    "courseId": "GSEC",
-    "subject": "GSEC 17(AK1)",
-    "room": "LR 02",
+    "courseId": "TATS",
+    "subject": "TATS 4 B (AKM)",
+    "room": "LR 07",
+    "instructor": "Dr Anand Kumar Mishra",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "OPC",
+    "subject": "OPC 4 B (AK1)",
+    "room": "LR 07",
     "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 18 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "M&A",
-    "subject": "M&A 17(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SoM",
-    "subject": "SoM 18(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
     "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 18 (AVT)",
+    "courseId": "HRA",
+    "subject": "HRA 4 B (RSY)",
     "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
+    "instructor": "Dr. Rama Shankar Yadav",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SSM",
-    "subject": "SSM 16(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 18 (HS)",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "14:30 - 15:45",
+    "courseId": "Caps Sec-C",
+    "subject": "Caps 3 C (AK2)",
     "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Ankit Kesharwani",
     "section": "C"
   },
   {
-    "dateKey": "2026-11-05",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 18 (AY)",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "16:05 - 17:20",
+    "courseId": "SECS",
+    "subject": "SECS 4 C (NS1)",
     "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "NPD",
-    "subject": "NPD 15(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSD",
-    "subject": "MSD 14(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 14(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TM",
-    "subject": "TM 13(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 15 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SNAB",
-    "subject": "SNAB 16(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "ESMM",
-    "subject": "ESMM 15(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 14(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-06",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 15 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "AAB",
-    "subject": "AAB 18(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 16 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "FIS",
-    "subject": "FIS 19(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "NPD",
-    "subject": "NPD 16(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MBFM",
-    "subject": "MBFM 15(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MBFM",
-    "subject": "MBFM 16(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "FORM",
-    "subject": "FORM 18(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 16 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SSM",
-    "subject": "SSM 17(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SM",
-    "subject": "SM 19(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-13",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ESMM",
-    "subject": "ESMM 16(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "ENV",
-    "subject": "ENV 16(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MBFM",
-    "subject": "MBFM 17(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSD",
-    "subject": "MSD 15(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 15(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "IB",
-    "subject": "IB 15(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "PFWM",
-    "subject": "PFWM 17(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 17(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 15(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-14",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 17(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IMC",
-    "subject": "IMC 17(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IMC",
-    "subject": "IMC 18(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TM",
-    "subject": "TM 14(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 17 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MSD",
-    "subject": "MSD 16(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 16(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SSM",
-    "subject": "SSM 18(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 17 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-17",
-    "day": "Tuesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 16(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IMC",
-    "subject": "IMC 19(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IMC",
-    "subject": "IMC 20(GRVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Garima Sharma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNAB",
-    "subject": "SNAB 17(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 19 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "IB",
-    "subject": "IB 16(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "GSEC",
-    "subject": "GSEC 18(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SoM",
-    "subject": "SoM 19(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 19 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 19 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
+    "instructor": "Dr. Nitin Sahu",
     "section": "C"
   },
   {
-    "dateKey": "2026-11-18",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 19 (AY)",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "CSY",
+    "subject": "CSY 4 C (PD)",
     "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "D"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Wednesday",
-    "slot": "08:45 - 10:00",
-    "courseId": "MSD",
-    "subject": "MSD 17(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Wednesday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 17(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Wednesday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PFWM",
-    "subject": "PFWM 18(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 18(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "GSEC",
-    "subject": "GSEC 19(AK1)",
-    "room": "LR 02",
-    "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TM",
-    "subject": "TM 15(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "NPD",
-    "subject": "NPD 17(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Thursday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 17(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 18(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Thursday",
-    "slot": "19:15 - 20:30",
-    "courseId": "M&A",
-    "subject": "M&A 18(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-19",
-    "day": "Thursday",
-    "slot": "22:25 - 23:40",
-    "courseId": "ESMM",
-    "subject": "ESMM 17(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IB",
-    "subject": "IB 17(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "14:30 - 15:45",
-    "courseId": "ENV",
-    "subject": "ENV 17(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 18 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "CSY",
-    "subject": "CSY 7(ACVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "MBFM",
-    "subject": "MBFM 18(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "22:25 - 23:40",
-    "courseId": "MBFM",
-    "subject": "MBFM 19(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 18 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-20",
-    "day": "Friday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SSM",
-    "subject": "SSM 19(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "FIS",
-    "subject": "FIS 20(AP2)",
-    "room": "LR 02",
-    "instructor": "Dr. Amit Pandey",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MBFM",
-    "subject": "MBFM 20(CSVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Charan Singh",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "CSY",
-    "subject": "CSY 8(ACVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "17:40 - 18:55",
-    "courseId": "CSY",
-    "subject": "CSY 9(ACVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNAB",
-    "subject": "SNAB 18(PD)",
-    "room": "LR 02",
     "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TM",
-    "subject": "TM 16(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "AAB",
-    "subject": "AAB 19(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "SM",
-    "subject": "SM 20(HS)",
-    "room": "LR 07",
-    "instructor": "HS",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-21",
-    "day": "Saturday",
-    "slot": "22:25 - 23:40",
-    "courseId": "FORM",
-    "subject": "FORM 19(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "08:45 - 10:00",
-    "courseId": "CSY",
-    "subject": "CSY 10(ACVF)",
-    "room": "LR 02",
-    "instructor": "Dr. Ankit Chaudhary",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-A",
-    "subject": "MSS 20 (AY)",
-    "room": "LR 02",
-    "instructor": "Dr. Abhishek Yadav",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "MSD",
-    "subject": "MSD 18(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 18(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "20:50 - 22:05",
-    "courseId": "ENV",
-    "subject": "ENV 18(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "22:25 - 23:40",
-    "courseId": "TM",
-    "subject": "TM 17(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SoM",
-    "subject": "SoM 20(MK)",
-    "room": "LR 07",
-    "instructor": "Dr. Manish Kumar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-B",
-    "subject": "MSS 20 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 18(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSS Sec-C",
-    "subject": "MSS 20 (HS)",
-    "room": "LR 06",
-    "instructor": "Dr. Harmanjit Singh",
     "section": "C"
   },
   {
-    "dateKey": "2026-11-23",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "MSS Sec-D",
-    "subject": "MSS 20 (AY)",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "19:15 - 20:30",
+    "courseId": "SOM",
+    "subject": "SOM 4 C (PP)",
     "room": "LR 06",
-    "instructor": "Dr. Abhishek Yadav",
+    "instructor": "Dr. Peeyush Pandey",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "08:45 - 10:00",
+    "courseId": "Caps Sec-D",
+    "subject": "Caps 3 D (HS)",
+    "room": "LR 06",
+    "instructor": "Dr. Harmanjit Singh",
     "section": "D"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-22",
+    "day": "Tuesday",
+    "slot": "14:30 - 15:45",
+    "courseId": "MITI",
+    "subject": "MITI 3 D (RK)",
+    "room": "LR 05",
+    "instructor": "Dr. Rupika Khanna",
+    "section": "D"
+  },
+  {
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
     "slot": "08:45 - 10:00",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 19(MM)",
+    "courseId": "DM Sec-A",
+    "subject": "DM 3 A (AK2)",
     "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
+    "instructor": "Dr. Ankit Kesharwani",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
     "slot": "14:30 - 15:45",
-    "courseId": "MSD",
-    "subject": "MSD 19(AT)",
+    "courseId": "ILM Sec-A",
+    "subject": "ILM 3 A (AT)",
     "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
+    "instructor": "Dr. Anurag Tiwari",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
     "slot": "16:05 - 17:20",
-    "courseId": "SNAB",
-    "subject": "SNAB 19(PD)",
-    "room": "LR 02",
-    "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-25",
-    "day": "Wednesday",
-    "slot": "17:40 - 18:55",
-    "courseId": "NPD",
-    "subject": "NPD 18(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-25",
-    "day": "Wednesday",
-    "slot": "19:15 - 20:30",
-    "courseId": "PFWM",
-    "subject": "PFWM 19(SV)",
+    "courseId": "SF",
+    "subject": "SF 4 A (SV)",
     "room": "LR 02",
     "instructor": "Dr Surbhi Verma",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 19(CPG)",
+    "slot": "17:40 - 18:55",
+    "courseId": "MMT Sec-A",
+    "subject": "MMT 4 A (SY)",
     "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
+    "instructor": "Dr. Shatrughan Yadav",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-23",
+    "day": "Wednesday",
+    "slot": "19:15 - 20:30",
+    "courseId": "ITCM Sec-A",
+    "subject": "ITCM 4 A (AA)",
+    "room": "LR 02",
+    "instructor": "Dr. Ayushi Agarwal",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-23",
+    "day": "Wednesday",
+    "slot": "08:45 - 10:00",
+    "courseId": "ILM Sec-B",
+    "subject": "ILM 3 B (AT)",
+    "room": "LR 07",
+    "instructor": "Dr. Anurag Tiwari",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
     "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 19(MM)",
+    "courseId": "DM Sec-B",
+    "subject": "DM 3 B (AK2)",
+    "room": "LR 07",
+    "instructor": "Dr. Ankit Kesharwani",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-23",
+    "day": "Wednesday",
+    "slot": "16:05 - 17:20",
+    "courseId": "P&P",
+    "subject": "P&P 4 B (MM)",
     "room": "LR 07",
     "instructor": "Dr. Madhurima Mishra",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
     "slot": "17:40 - 18:55",
-    "courseId": "ESMM",
-    "subject": "ESMM 18(AY)",
+    "courseId": "ITCM Sec-B",
+    "subject": "ITCM 4 B (AA)",
     "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
+    "instructor": "Dr. Ayushi Agarwal",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
     "slot": "19:15 - 20:30",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 19(CPG)",
+    "courseId": "MMT Sec-B",
+    "subject": "MMT 4 B (SY)",
     "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
+    "instructor": "Dr. Shatrughan Yadav",
     "section": "B"
   },
   {
-    "dateKey": "2026-11-25",
+    "dateKey": "2026-12-23",
     "day": "Wednesday",
-    "slot": "22:25 - 23:40",
-    "courseId": "M&A",
-    "subject": "M&A 19(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
+    "slot": "14:30 - 15:45",
+    "courseId": "WDI",
+    "subject": "WDI 3 C (LRM)",
+    "room": "LR 06",
+    "instructor": "Dr. Lubna Rashid Malik",
+    "section": "C"
   },
   {
-    "dateKey": "2026-11-26",
+    "dateKey": "2026-12-23",
+    "day": "Wednesday",
+    "slot": "17:40 - 18:55",
+    "courseId": "BeF",
+    "subject": "BeF 4 C (AP2)",
+    "room": "LR 06",
+    "instructor": "Dr. Amit Pandey",
+    "section": "C"
+  },
+  {
+    "dateKey": "2026-12-24",
     "day": "Thursday",
     "slot": "08:45 - 10:00",
-    "courseId": "ENV",
-    "subject": "ENV 19(RC)",
+    "courseId": "CGSR",
+    "subject": "CGSR 3 A (RC)",
     "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
+    "instructor": "Dr. Rubina Chakma",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-26",
+    "dateKey": "2026-12-24",
     "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 19 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-26",
-    "day": "Thursday",
-    "slot": "17:40 - 18:55",
-    "courseId": "TM",
-    "subject": "TM 18(LRM)",
+    "slot": "14:30 - 15:45",
+    "courseId": "LD",
+    "subject": "LD 5 A (LRM)",
     "room": "LR 02",
     "instructor": "Dr. Lubna Rashid Malik",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-26",
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
+    "slot": "16:05 - 17:20",
+    "courseId": "FOW",
+    "subject": "FOW 3 A (KG)",
+    "room": "LR 02",
+    "instructor": "Prof. Koustab Ghosh",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
+    "slot": "17:40 - 18:55",
+    "courseId": "PF",
+    "subject": "PF 5 A (AR)",
+    "room": "LR 02",
+    "instructor": "Dr. Anamika Rana",
+    "section": "A"
+  },
+  {
+    "dateKey": "2026-12-24",
     "day": "Thursday",
     "slot": "19:15 - 20:30",
-    "courseId": "IB",
-    "subject": "IB 18(VB)",
+    "courseId": "RM",
+    "subject": "RM 5 A (MK)",
     "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
+    "instructor": "Dr. Mihir Kushwah",
     "section": "A"
   },
   {
-    "dateKey": "2026-11-26",
+    "dateKey": "2026-12-24",
     "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "AAB",
-    "subject": "AAB 20(AK3)",
-    "room": "LR 02",
-    "instructor": "Dr. Anurag Kulshrestha",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-26",
-    "day": "Thursday",
-    "slot": "14:30 - 15:45",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 19 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-26",
-    "day": "Thursday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SSM",
-    "subject": "SSM 20(KG)",
-    "room": "LR 07",
-    "instructor": "Prof. K.K. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-26",
-    "day": "Thursday",
-    "slot": "20:50 - 22:05",
-    "courseId": "FORM",
-    "subject": "FORM 20(US)",
-    "room": "LR 07",
-    "instructor": "Dr. Ujjwal Sawarn",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
     "slot": "08:45 - 10:00",
-    "courseId": "PFWM",
-    "subject": "PFWM 20(SV)",
-    "room": "LR 02",
-    "instructor": "Dr Surbhi Verma",
-    "section": "A"
+    "courseId": "AIBL",
+    "subject": "AIBL 3 B (SS)",
+    "room": "LR 07",
+    "instructor": "Dr. Sumeet Sharma",
+    "section": "B"
   },
   {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
     "slot": "14:30 - 15:45",
-    "courseId": "TQMS Sec-A",
-    "subject": "TQMS 20(CPG)",
-    "room": "LR 02",
-    "instructor": "Dr. C.P. Garg",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "GSEC",
-    "subject": "GSEC 20(AK1)",
-    "room": "LR 02",
+    "courseId": "OPC",
+    "subject": "OPC 5 B (AK1)",
+    "room": "LR 07",
     "instructor": "Dr. Ashwani Kumar",
-    "section": "A"
+    "section": "B"
   },
   {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
+    "slot": "16:05 - 17:20",
+    "courseId": "ME",
+    "subject": "ME 3 B (AVT)",
+    "room": "LR 07",
+    "instructor": "Dr. Archit V. Tapar",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
     "slot": "17:40 - 18:55",
-    "courseId": "SNAB",
-    "subject": "SNAB 20(PD)",
-    "room": "LR 02",
+    "courseId": "HRA",
+    "subject": "HRA 5 B (RSY)",
+    "room": "LR 07",
+    "instructor": "Dr. Rama Shankar Yadav",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
+    "slot": "19:15 - 20:30",
+    "courseId": "TATS",
+    "subject": "TATS 5 B (AKM)",
+    "room": "LR 07",
+    "instructor": "Dr Anand Kumar Mishra",
+    "section": "B"
+  },
+  {
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
+    "slot": "14:30 - 15:45",
+    "courseId": "CSY",
+    "subject": "CSY 5 C (PD)",
+    "room": "LR 06",
     "instructor": "Dr. Pranav Dharmani",
-    "section": "A"
+    "section": "C"
   },
   {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "NPD",
-    "subject": "NPD 19(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
-    "slot": "20:50 - 22:05",
-    "courseId": "TM",
-    "subject": "TM 19(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
-    "slot": "08:45 - 10:00",
-    "courseId": "TQMS Sec-B",
-    "subject": "TQMS 20(CPG)",
-    "room": "LR 07",
-    "instructor": "Dr. C.P. Garg",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
-    "slot": "16:05 - 17:20",
-    "courseId": "M&A",
-    "subject": "M&A 20(DD)",
-    "room": "LR 07",
-    "instructor": "Dr. Deepali Dhingra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-27",
-    "day": "Friday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ESMM",
-    "subject": "ESMM 19(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-28",
-    "day": "Saturday",
-    "slot": "08:45 - 10:00",
-    "courseId": "IB",
-    "subject": "IB 19(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-28",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "MSD",
-    "subject": "MSD 20(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-28",
-    "day": "Saturday",
-    "slot": "16:05 - 17:20",
-    "courseId": "SNCM Sec-A",
-    "subject": "SNCM 20(MM)",
-    "room": "LR 02",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-28",
-    "day": "Saturday",
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
     "slot": "17:40 - 18:55",
-    "courseId": "PBM Sec-A",
-    "subject": "PBM 20 (AVT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
+    "courseId": "SOM",
+    "subject": "SOM 5 C (PP)",
+    "room": "LR 06",
+    "instructor": "Dr. Peeyush Pandey",
+    "section": "C"
   },
   {
-    "dateKey": "2026-11-28",
-    "day": "Saturday",
-    "slot": "14:30 - 15:45",
-    "courseId": "SNCM Sec-B",
-    "subject": "SNCM 20(MM)",
-    "room": "LR 07",
-    "instructor": "Dr. Madhurima Mishra",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-28",
-    "day": "Saturday",
+    "dateKey": "2026-12-24",
+    "day": "Thursday",
     "slot": "19:15 - 20:30",
-    "courseId": "PBM Sec-B",
-    "subject": "PBM 20 (AVT)",
-    "room": "LR 07",
-    "instructor": "Dr. Harmanjit Singh",
-    "section": "B"
-  },
-  {
-    "dateKey": "2026-11-30",
-    "day": "Monday",
-    "slot": "14:30 - 15:45",
-    "courseId": "IB",
-    "subject": "IB 20(VB)",
-    "room": "LR 02",
-    "instructor": "Dr. Vaneet Bhatia",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-30",
-    "day": "Monday",
-    "slot": "16:05 - 17:20",
-    "courseId": "TM",
-    "subject": "TM 20(LRM)",
-    "room": "LR 02",
-    "instructor": "Dr. Lubna Rashid Malik",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-30",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "NPD",
-    "subject": "NPD 20(AT)",
-    "room": "LR 02",
-    "instructor": "Dr. Archit V. Tapar",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-30",
-    "day": "Monday",
-    "slot": "19:15 - 20:30",
-    "courseId": "ENV",
-    "subject": "ENV 20(RC)",
-    "room": "LR 02",
-    "instructor": "Dr. Rupesh Chandra",
-    "section": "A"
-  },
-  {
-    "dateKey": "2026-11-30",
-    "day": "Monday",
-    "slot": "17:40 - 18:55",
-    "courseId": "ESMM",
-    "subject": "ESMM 20(AY)",
-    "room": "LR 07",
-    "instructor": "Dr. P.K. Sharma",
-    "section": "B"
+    "courseId": "SECS",
+    "subject": "SECS 5 C (NS1)",
+    "room": "LR 06",
+    "instructor": "Dr. Nitin Sahu",
+    "section": "C"
   }
 ];
 const WAZIR_MEMBERS = [
@@ -6745,7 +1875,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 async function loadStudentDatabase() {
   try {
-    const res = await fetch("student_db.json");
+    const res = await fetch("student_db.json?v=20261214v831");
     if (res.ok) {
       const data = await res.json();
       studentDatabase = data;
@@ -6976,7 +2106,7 @@ async function loadUserData() {
   initSupabase();
 
       // Load Timetable (attempt live sync from hardcoded sheet, otherwise use cached/default)
-  const TIMETABLE_CACHE_VERSION = "v830";
+  const TIMETABLE_CACHE_VERSION = "v831";
   const cachedVersion = storage.getItem(`iimr_timetable_version_${email}`);
   const cachedTimetable = storage.getItem(`iimr_timetable_${email}`);
   
@@ -6984,10 +2114,9 @@ async function loadUserData() {
   if (cachedTimetable && cachedVersion === TIMETABLE_CACHE_VERSION) {
     try {
       const parsed = JSON.parse(cachedTimetable);
-      // Valid cache must contain a complete schedule (>= 100 sessions) and zero Diwali conflicts
-      if (Array.isArray(parsed) && parsed.length >= 100) {
-        const diwaliConflicts = parsed.filter(s => s.dateKey >= '2026-11-07' && s.dateKey <= '2026-11-12');
-        if (diwaliConflicts.length === 0) validCache = true;
+      // Valid Term VI cache must contain at least 20 sessions starting from 2026-12-14
+      if (Array.isArray(parsed) && parsed.filter(s => (s.dateKey || '') >= '2026-12-14').length >= 20) {
+        validCache = true;
       }
     } catch(e) {}
   }
@@ -7298,21 +2427,20 @@ function isSessionConducted(session, now = getActualToday()) {
   return false;
 }
 
-// Academic Area Mapping for Term V Electives (Official PGP 16 Curriculum)
+// Academic Area Mapping for Term VI Electives (Official PGP 16 Curriculum)
 const COURSE_AREA_MAP = {
   // MIS (Management Information Systems)
-  "GSEC": "MIS", "CSY": "MIS", "AAB": "MIS", "ITPM": "MIS", "ABA": "MIS",
+  "AIBL": "MIS", "AI": "MIS", "DVM": "MIS", "GFO": "MIS", "ITCM": "MIS",
   // EPP (Economics and Public Policy)
-  "IT": "EPP", "EO": "EPP", "EHRM": "EPP", "FEAST": "EPP", "SE": "EPP",
+  "MITI": "EPP", "MITI+": "EPP",
   // F & A (Finance and Accounting)
-  "FIS": "FA", "FORM": "FA", "MBFM": "FA", "IB": "FA", "PFWM": "FA", "QAF": "FA", "FRM": "FA",
+  "ACFC": "FA", "BEF": "FA", "BeF": "FA", "PF": "FA", "SF": "FA", "TATS": "FA",
   // OB & HR (Organizational Behaviour & Human Resources)
-  "TM": "OBHR", "SNCM": "OBHR", "SSM": "OBHR", "SMW": "OBHR", "IHRM": "OBHR",
+  "FOW": "OBHR", "HRA": "OBHR", "LD": "OBHR", "MMT": "OBHR", "P&P": "OBHR", "WDI": "OBHR",
   // M & S (Marketing & Strategy)
-  "MSS": "MS", "IMC": "MS", "PBM": "MS", "SM": "MS", "M&A": "MS", "M & A": "MS",
-  "ENV": "MS", "ESMM": "MS", "GMS": "MS", "CIM": "MS", "SOM": "MS", "SNAB": "MS",
+  "CGSR": "MS", "CSY": "MS", "CAPS": "MS", "Caps": "MS", "DM": "MS", "MAM": "MS", "ME": "MS", "RM": "MS",
   // OM & QT (Operations Management & Quantitative Techniques)
-  "NPD": "OMQT", "MSD": "OMQT", "TQMS": "OMQT", "TQM": "OMQT", "DSC": "OMQT", "OSY": "OMQT"
+  "ILM": "OMQT", "OPC": "OMQT", "SECS": "OMQT", "SOM": "OMQT"
 };
 
 const AREA_LABELS = {
@@ -7329,27 +2457,18 @@ function getCourseCategoryClass(courseId, instructor) {
   if (!courseId) return "cat-default";
   const raw = String(courseId).trim().toUpperCase();
   const baseCode = raw.split(/[\s\-_]/)[0];
-  
+
   const areaKey = COURSE_AREA_MAP[baseCode] || COURSE_AREA_MAP[raw];
   if (areaKey && AREA_LABELS[areaKey]) {
     return AREA_LABELS[areaKey].class;
   }
 
-  // Fallback checks for composite names
-  if (raw.includes("TQMS") || raw.includes("NPD") || raw.includes("MSD")) return "cat-omqt";
-  if (raw.includes("MSS") || raw.includes("PBM") || raw.includes("SNAB") || raw.includes("IMC") || raw.includes("M&A") || raw.includes("ENV") || raw.includes("ESMM") || raw.includes("SOM")) return "cat-ms";
-  if (raw.includes("GSEC") || raw.includes("CSY") || raw.includes("AAB")) return "cat-mis";
-  if (raw.includes("FIS") || raw.includes("FORM") || raw.includes("MBFM") || raw.includes("IB") || raw.includes("PFWM")) return "cat-fa";
-  if (raw.includes("SNCM") || raw.includes("TM") || raw.includes("SSM")) return "cat-obhr";
-  if (raw === "IT" || raw.startsWith("IT ") || raw.includes("ECON")) return "cat-epp";
-
-  // Legacy mappings
-  if (raw.startsWith("BA")) return "cat-ba";
-  if (raw.startsWith("AIDMD")) return "cat-aidmd";
-  if (raw.startsWith("GBS")) return "cat-gbs";
-  if (raw.startsWith("B2B")) return "cat-b2b";
-  if (raw.startsWith("CW")) return "cat-cw";
-  if (raw.startsWith("CV") || raw.startsWith("IBS")) return "cat-cv";
+  if (raw.includes("ILM") || raw.includes("OPC") || raw.includes("SECS") || raw.includes("SOM")) return "cat-omqt";
+  if (raw.includes("CGSR") || raw.includes("CSY") || raw.includes("CAPS") || raw.includes("DM") || raw.includes("MAM") || raw.includes("ME") || raw.includes("RM")) return "cat-ms";
+  if (raw.includes("AIBL") || raw.includes("DVM") || raw.includes("GFO") || raw.includes("ITCM")) return "cat-mis";
+  if (raw.includes("ACFC") || raw.includes("BEF") || raw.includes("PF") || raw.includes("SF") || raw.includes("TATS")) return "cat-fa";
+  if (raw.includes("FOW") || raw.includes("HRA") || raw.includes("LD") || raw.includes("MMT") || raw.includes("P&P") || raw.includes("WDI")) return "cat-obhr";
+  if (raw.includes("MITI")) return "cat-epp";
 
   return "cat-default";
 }
@@ -7658,15 +2777,15 @@ function renderDashboard() {
   const announcementsContainer = document.getElementById("dashboard-announcements-list");
   if (announcementsContainer) {
     const wazirCourseMapping = {
-      "Niket": ["CSY", "IT", "FORM", "PBM Sec-A", "SNAB", "TQMS Sec-B", "MSS Sec-A"],
-      "Hidayrajsinh": ["GSEC", "FIS", "FORM", "IB", "SNCM Sec-B", "MSS Sec-C"],
-      "Aditya": ["GSEC", "AAB", "FIS", "IB", "SNCM Sec-A", "MSS Sec-A"],
-      "Prithivi": ["FORM", "IB", "PFWM", "PBM Sec-A", "MSS Sec-C", "Project Course"],
-      "Tanishtha": ["GSEC", "MBFM", "SM", "MSD", "TQMS Sec-B", "MSS Sec-D"],
-      "Akshita": ["SNCM Sec-A", "PBM Sec-B", "SNAB", "NPD", "TQMS Sec-A", "MSS Sec-A"],
-      "Mridul": ["AAB", "SNCM Sec-A", "PBM Sec-B", "SoM", "MSS Sec-B", "Project Course"],
-      "Divyanshi": ["GSEC", "CSY", "IT", "SNCM Sec-A", "IMC", "SM", "MSS Sec-B"],
-      "Raina": ["GSEC", "AAB", "FIS", "IB", "SNCM Sec-A", "MSS Sec-A"]
+      "Niket": ["ACFC", "CGSR", "DVM", "ITCM Sec-A", "ME", "SECS", "Caps Sec-B"],
+      "Hidayrajsinh": ["ACFC", "CGSR", "DVM", "ITCM Sec-A", "ME", "SECS", "Caps Sec-D"],
+      "Aditya": ["ACFC", "CGSR", "DVM", "ITCM Sec-A", "ME", "SECS", "Caps Sec-B"],
+      "Prithivi": ["ACFC", "CGSR", "DVM", "ITCM Sec-B", "ME", "SECS", "Caps Sec-D"],
+      "Tanishtha": ["ACFC", "CGSR", "DVM", "ME", "SECS", "Caps Sec-D"],
+      "Akshita": ["ACFC", "CGSR", "DVM", "ITCM Sec-B", "ME", "SECS", "Caps Sec-B"],
+      "Mridul": ["ACFC", "CGSR", "DVM", "ITCM Sec-A", "ME", "SECS", "Caps Sec-B"],
+      "Divyanshi": ["ITCM Sec-A", "ME", "MITI", "SECS", "SF", "Caps Sec-B"],
+      "Arjun": ["ACFC", "CGSR", "DVM", "ITCM Sec-A", "ME", "SECS", "Caps Sec-B"]
     };
 
     announcementsContainer.className = "wazir-announcement-container";
@@ -7675,7 +2794,7 @@ function renderDashboard() {
     // Header for the list
     const headerTitle = document.createElement("div");
     headerTitle.style.cssText = "font-size: 12px; font-weight: bold; color: var(--text-muted); margin-bottom: 6px; display: flex; align-items: center; gap: 6px;";
-    headerTitle.innerHTML = `<span class="material-symbols-outlined" style="font-size: 16px; color: #30b0c7;">campaign</span><span>Wazir Family Term V Course Choices</span>`;
+    headerTitle.innerHTML = `<span class="material-symbols-outlined" style="font-size: 16px; color: #30b0c7;">campaign</span><span>Wazir Family Term VI Course Choices</span>`;
     announcementsContainer.appendChild(headerTitle);
 
     Object.keys(wazirCourseMapping).forEach(name => {
@@ -8571,10 +3690,10 @@ function setupEventListeners() {
     if (grid) {
       grid.innerHTML = "";
       const termCourses = [
-        "GSEC", "CSY", "AAB", "IT", "FIS", "FORM", "MBFM", "IB", "PFWM", "TM",
-        "SNCM Sec-A", "SNCM Sec-B", "SSM", "MSS Sec-A", "MSS Sec-B", "MSS Sec-C", "MSS Sec-D",
-        "IMC", "PBM Sec-A", "PBM Sec-B", "SM", "M&A", "ENV", "ESMM", "SoM", "SNAB",
-        "NPD", "MSD", "TQMS Sec-A", "TQMS Sec-B", "Project Course"
+        "ACFC", "AIBL", "BeF", "CGSR", "CSY", "DM Sec-A", "DM Sec-B", "DVM", "FOW", "GFO", "HRA",
+        "ILM Sec-A", "ILM Sec-B", "ITCM Sec-A", "ITCM Sec-B", "LD", "MAM", "ME", "MITI",
+        "MMT Sec-A", "MMT Sec-B", "OPC", "P&P", "PF", "RM", "SECS", "SF", "SOM", "TATS", "WDI",
+        "Caps Sec-A", "Caps Sec-B", "Caps Sec-C", "Caps Sec-D"
       ];
       termCourses.forEach(cId => {
         const item = document.createElement("label");
@@ -8680,20 +3799,23 @@ function getCsvUrl(inputUrl) {
 function normalizeSlotTime(slotStr) {
   if (!slotStr) return "08:45 - 10:00";
   const str = String(slotStr).trim();
-  const rangeMatch = str.match(/(\d{1,2}:\d{2})\s*[\-–]\s*(\d{1,2}:\d{2})/);
+  const rangeMatch = str.match(/(\d{1,2}):(\d{2})\s*[\-–—]\s*(\d{1,2}):(\d{2})/);
   if (rangeMatch) {
-    const sH = rangeMatch[1].split(':')[0].padStart(2, '0');
-    const sM = rangeMatch[1].split(':')[1];
-    const eH = rangeMatch[2].split(':')[0].padStart(2, '0');
-    const eM = rangeMatch[2].split(':')[1];
-    return `${sH}:${sM} - ${eH}:${eM}`;
+    let sH = parseInt(rangeMatch[1], 10);
+    const sM = rangeMatch[2];
+    let eH = parseInt(rangeMatch[3], 10);
+    const eM = rangeMatch[4];
+    if (sH < 8) sH += 12;
+    if (eH < 8) eH += 12;
+    return `${String(sH).padStart(2, '0')}:${sM} - ${String(eH).padStart(2, '0')}:${eM}`;
   }
   
   const singleMatch = str.match(/(\d{1,2}:\d{2})/);
   if (singleMatch) {
     const parts = singleMatch[1].split(':');
-    const hr = parseInt(parts[0]);
-    const min = parseInt(parts[1]);
+    let hr = parseInt(parts[0], 10);
+    if (hr < 8) hr += 12;
+    const min = parseInt(parts[1], 10);
     const startH = String(hr).padStart(2, '0');
     const startM = String(min).padStart(2, '0');
     let endH = hr + 1;
@@ -8708,42 +3830,26 @@ function mergeTimetable(liveTimetable) {
   const normalizedLive = (liveTimetable || []).map(item => {
     if (!item) return null;
     let dKey = String(item.dateKey || item.date_key || "").trim();
-    if (dKey.startsWith("2001-")) {
-      dKey = "2026-" + dKey.substring(5);
-    }
-    if (dKey < "2026-09-12") return null;
+    if (dKey < "2026-12-14") return null;
 
     let slot = normalizeSlotTime(item.slot);
 
-    // Reject corrupt 12:30 & 13:30 slots from legacy sync
+    // Reject corrupt lunch slots
     if (slot.includes("12:30") || slot.includes("13:30")) {
       return null;
     }
 
     let cId = item.courseId || item.course_id || "";
     const subj = String(item.subject || "").toUpperCase();
+    const secLetter = item.section ? String(item.section).trim().toUpperCase() : "";
 
-    if (subj.includes("TQMS")) {
-      if (cId && cId.includes("Sec-")) { /* keep section */ }
-      else if (item.section) cId = "TQMS Sec-" + String(item.section).toUpperCase();
-      else if (subj.includes("CPG")) cId = "TQMS Sec-A";
-      else if (subj.includes("VKG")) cId = "TQMS Sec-B";
-    } else if (subj.includes("PBM")) {
-      if (cId && cId.includes("Sec-")) { /* keep section */ }
-      else if (item.section) cId = "PBM Sec-" + String(item.section).toUpperCase();
-      else if (subj.includes("AVT")) cId = "PBM Sec-A";
-      else if (subj.includes("HS")) cId = "PBM Sec-B";
-    } else if (subj.includes("SNCM")) {
-      if (cId && cId.includes("Sec-")) { /* keep section */ }
-      else if (item.section) cId = "SNCM Sec-" + String(item.section).toUpperCase();
-      else if (subj.includes("SEC-B") || subj.includes("SEC B")) cId = "SNCM Sec-B";
-      else cId = "SNCM Sec-A";
-    } else if (subj.includes("MSS")) {
-      if (cId && cId.includes("Sec-")) { /* keep section */ }
-      else if (item.section) cId = "MSS Sec-" + String(item.section).toUpperCase();
-      else if (subj.includes("AVT")) cId = "MSS Sec-B";
-      else if (subj.includes("HS")) cId = "MSS Sec-C";
-      else if (subj.includes("AY")) cId = "MSS Sec-A";
+    const sectionedPrefixes = ["DM", "ILM", "ITCM", "MMT", "CAPS"];
+    const baseCourseUpper = cId.split(' ')[0].toUpperCase();
+    if (sectionedPrefixes.includes(baseCourseUpper) && !cId.includes("Sec-")) {
+      const matchPrefix = cId.split(' ')[0];
+      if (secLetter && ["A", "B", "C", "D"].includes(secLetter)) {
+        cId = `${matchPrefix} Sec-${secLetter}`;
+      }
     }
 
     return {
@@ -8756,18 +3862,14 @@ function mergeTimetable(liveTimetable) {
   }).filter(Boolean);
 
   // The live Google Sheet (synced hourly into Supabase) is the single source of truth.
-  // DEFAULT_TIMETABLE is only a bootstrap placeholder for before the very first sync
-  // completes — once real live sessions exist, mixing the static guess back in would
-  // show stale/incorrect classes (wrong dates, rooms, or faculty) alongside the real ones.
-  // Live sync must contain a full Term V schedule (>= 200 sessions) to replace DEFAULT_TIMETABLE.
-  // This prevents legacy partial junk or scraped header rows from wiping out the real schedule.
-  const base = normalizedLive.length >= 200 ? normalizedLive : DEFAULT_TIMETABLE;
+  // Allow partial early-term schedules (>= 20 Term VI sessions) so live updates apply immediately.
+  const base = normalizedLive.length >= 20 ? normalizedLive : DEFAULT_TIMETABLE;
   const merged = deduplicateTimetable([...base, ...EXAMS_TIMETABLE]);
   const todayStr = formatDateKey(state.currentDate);
 
   // Keep custom logged past sessions that were manually added
   state.timetable.forEach(existingSession => {
-    if (existingSession.dateKey && existingSession.dateKey < todayStr && existingSession.dateKey >= "2026-09-12") {
+    if (existingSession.dateKey && existingSession.dateKey < todayStr && existingSession.dateKey >= "2026-12-14") {
       const isDefault = DEFAULT_TIMETABLE.some(def =>
         def.dateKey === existingSession.dateKey &&
         normalizeCourseId(def.courseId) === normalizeCourseId(existingSession.courseId) &&
@@ -8811,9 +3913,10 @@ async function autoSyncTimetable() {
           parsedTimetable = parseCsv(csvText);
         }
 
-        if (parsedTimetable && parsedTimetable.length >= 200) {
-          const merged = mergeTimetable(parsedTimetable);
-          if (merged && merged.length >= 200) {
+        const term6Sessions = (parsedTimetable || []).filter(s => ((s.dateKey || s.date_key || "") >= "2026-12-14"));
+        if (term6Sessions.length >= 20) {
+          const merged = mergeTimetable(term6Sessions);
+          if (merged && merged.length >= 20) {
             state.timetable = merged;
             saveTimetable();
             renderDashboard();
@@ -8821,7 +3924,7 @@ async function autoSyncTimetable() {
             if (document.getElementById("tab-today") && document.getElementById("tab-today").classList.contains("active")) {
               renderAttendanceTab();
             }
-            console.log(`Timetable successfully synced ${merged.length} sessions from Live Google Sheets Web App.`);
+            console.log(`Timetable successfully synced ${merged.length} Term VI sessions from Live Google Sheets Web App.`);
             synced = true;
           }
         }
@@ -8831,10 +3934,10 @@ async function autoSyncTimetable() {
     }
   }
 
-  // 2. Secondary: Direct fetch from Supabase REST API (if available and live sheet fallback needed)
+  // 2. Secondary: Direct fetch from Supabase REST API
   if (!synced && SUPABASE_URL && SUPABASE_KEY) {
     try {
-      const res = await fetch(`${SUPABASE_URL}/rest/v1/timetable?date_key=gte.2026-09-12&order=date_key.asc&limit=1000`, {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/timetable?date_key=gte.2026-12-14&order=date_key.asc&limit=2000`, {
         headers: {
           'apikey': SUPABASE_KEY,
           'Authorization': `Bearer ${SUPABASE_KEY}`
@@ -8842,7 +3945,7 @@ async function autoSyncTimetable() {
       });
       if (res.ok) {
         const data = await res.json();
-        if (data && data.length >= 200) {
+        if (data && data.length >= 20) {
           const parsed = data.map(s => ({
             dateKey: s.date_key,
             day: s.day,
@@ -8854,7 +3957,7 @@ async function autoSyncTimetable() {
             section: s.section
           }));
           const merged = mergeTimetable(parsed);
-          if (merged && merged.length >= 200) {
+          if (merged && merged.length >= 20) {
             state.timetable = merged;
             saveTimetable();
             renderDashboard();
@@ -8862,7 +3965,7 @@ async function autoSyncTimetable() {
             if (document.getElementById("tab-today") && document.getElementById("tab-today").classList.contains("active")) {
               renderAttendanceTab();
             }
-            console.log(`Timetable successfully loaded ${parsed.length} sessions from direct Supabase REST API.`);
+            console.log(`Timetable successfully loaded ${parsed.length} Term VI sessions from direct Supabase REST API.`);
             synced = true;
           }
         } else {
