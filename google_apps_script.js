@@ -374,6 +374,18 @@ function syncTimetableToSupabase() {
       "Prefer": "resolution=merge-duplicates"
     };
 
+    // Clear stale/rescheduled/duplicate Term VI rows before inserting fresh live snapshot
+    try {
+      var delResp = UrlFetchApp.fetch(url + "?date_key=gte." + TERM_START_DATE_KEY, {
+        "method": "delete",
+        "headers": headers,
+        "muteHttpExceptions": true
+      });
+      Logger.log("Cleared old Term VI rows (" + delResp.getResponseCode() + ")");
+    } catch (delErr) {
+      Logger.log("Warning clearing old Term VI rows: " + delErr.toString());
+    }
+
     var chunkSize = 50;
     for (var i = 0; i < sessions.length; i += chunkSize) {
       var chunk = sessions.slice(i, i + chunkSize);
